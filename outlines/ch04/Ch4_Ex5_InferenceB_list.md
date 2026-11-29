@@ -1,0 +1,4 @@
+- 1\) Ethics aren’t objective.
+    - Inference B
+        - 3\) If ethics were objective then we’d get a list of moral rules when we take a course in ethics. (Stopping Point)
+        - 4\) We don’t get a list of moral rules when we take a course in ethics. (Stopping Point)

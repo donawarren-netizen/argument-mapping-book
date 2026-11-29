@@ -1,0 +1,4 @@
+- ? (conclusion not yet identified)
+    - Inference C
+        - 5\) If all rational people agree in their moral judgments then ethics would be objective. (Stopping Point)
+        - 6\) Not all rational people agree in their moral judgments. (Stopping Point)

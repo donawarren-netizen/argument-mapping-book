@@ -1,0 +1,4 @@
+- 1\) Ethics aren’t objective.
+    - Inference C
+        - 5\) If (all rational people agree in their moral judgments) then \[ethics would be objective\]. If (FRONT) then \[BACK\] (Stopping Point)
+        - 6\) Not all rational people agree in their moral judgments. Opposite (FRONT) (Stopping Point)

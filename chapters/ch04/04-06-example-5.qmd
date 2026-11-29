@@ -1,0 +1,344 @@
+# 4.6 Example 5
+
+## Step 1 – Recognizing an Argument
+
+Let's consider the next passage. Does it contain an argument? Is it trying to convince us that something is true?
+
+> "Because objective facts can be taught as facts, if ethics were objective then we'd get a list of moral rules when we take a course in ethics. But, in fact, we don't get a list of moral rules when we take a course in ethics. Besides, if all rational people agree in their moral judgments then ethics would be objective, but not all rational people agree in their moral judgments. All this goes to show that ethics aren't objective."
+
+I'd say that this passage is trying to convince us of something. It's an argument.
+
+## Step 2 – Analyzing the Argument
+
+This passage is trying to convince us that ethics aren't objective, so that's the ultimate conclusion. (The "All this goes to show that" can help us to see this.)
+
+> "Because objective facts can be taught as facts, if ethics were objective then we'd get a list of moral rules when we take a course in ethics. But, in fact, we don't get a list of moral rules when we take a course in ethics. Besides, if all rational people agree in their moral judgments then ethics would be objective, but not all rational people agree in their moral judgments. **All this goes to show that** (1) ethics aren't objective."
+
+Returning to the beginning of the passage, we see that the first sentence begins with "because." That tells us that the two claims in that sentence are connected with an inference.
+
+> "**Because** (2) objective facts can be taught as facts, (3) if ethics were objective then we'd get a list of moral rules when we take a course in ethics. But, in fact, we don't get a list of moral rules when we take a course in ethics. Besides, if all rational people agree in their moral judgments then ethics would be objective, but not all rational people agree in their moral judgments. All this goes to show that (1) ethics aren't objective."
+
+![Map with Claim 2 as a reason for Claim 3.](/images/ch04/Ch4_Ex5_2to3.png){#fig-4-6-2to3 width=259px fig-alt="Argument map concluding: 3) If ethics were objective then we’d get a list of moral rules when we take a course in ethics, supported by Claim 2 through Inference A: Objective facts can be taught as facts. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-2to3"}
+{{< include /outlines/ch04/Ch4_Ex5_2to3_list.md >}}
+:::
+
+The second sentence gives us an important claim as well.
+
+> "Because (2) objective facts can be taught as facts, (3) if ethics were objective then we'd get a list of moral rules when we take a course in ethics. **But**, (4) in fact, we don't get a list of moral rules when we take a course in ethics. Besides, if all rational people agree in their moral judgments then ethics would be objective, but not all rational people agree in their moral judgments. All this goes to show that (1) ethics aren't objective."
+
+As we've seen, "but" often indicates that the claim following it will be a dependent reason. Using the Principle of Proximity, let's see if anything follows from Claims 3 and 4 taken together, using the Puzzle Piece Test.
+
+![Map with Claims 3 and 4 as dependent reasons for a conclusion not yet identified, shown as a question mark.](/images/ch04/Ch4_Ex5_3and4.png){#fig-4-6-3and4 width=457px fig-alt="Argument map with a question mark in place of the conclusion, supported by Claims 3 and 4 together through Inference B. Claim 3 is supported by Claim 2 through Inference A. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-3and4"}
+{{< include /outlines/ch04/Ch4_Ex5_3and4_list.md >}}
+:::
+
+Claims 3 and 4 have in common "We get a list of moral rules when we take a course in ethics." That gives us "Ethics are objective" as the unique concept from Claim 3 and something like "Not" as the unique concept from Claim 4. Putting these unique concepts together gives us "Ethics are not objective," and that's the ultimate conclusion!
+
+> "Because (2) objective facts can be taught as facts, (3) if ethics were objective then we'd get a list of moral rules when we take a course in ethics. **But**, (4) in fact, we don't get a list of moral rules when we take a course in ethics. Besides, if all rational people agree in their moral judgments then ethics would be objective, but not all rational people agree in their moral judgments. All this goes to show that (1) ethics aren't objective."
+
+![Map with Claims 3 and 4 as dependent reasons for Claim 1.](/images/ch04/Ch4_Ex5_3and4to1.png){#fig-4-6-3and4to1-1 width=457px fig-alt="Argument map concluding: 1) Ethics aren’t objective, supported by Claims 3 and 4 together through Inference B. Claim 3 is supported by Claim 2 through Inference A. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-3and4to1-1"}
+{{< include /outlines/ch04/Ch4_Ex5_3and4to1_list.md >}}
+:::
+
+The next sentence in this argument contains two claims connected with a "but."
+
+> "Because (2) objective facts can be taught as facts, (3) if ethics were objective then we'd get a list of moral rules when we take a course in ethics. But, (4) in fact, we don't get a list of moral rules when we take a course in ethics. Besides, (5) if all rational people agree in their moral judgments then ethics would be objective, **but** (6) not all rational people agree in their moral judgments. All this goes to show that (1) ethics aren't objective."
+
+![Map with Claims 3 and 4 as dependent reasons for Claim 1.](/images/ch04/Ch4_Ex5_3and4to1.png){#fig-4-6-3and4to1-2 width=457px fig-alt="Argument map concluding: 1) Ethics aren’t objective, supported by Claims 3 and 4 together through Inference B. Claim 3 is supported by Claim 2 through Inference A. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-3and4to1-2"}
+{{< include /outlines/ch04/Ch4_Ex5_3and4to1_list.md >}}
+:::
+
+As before, the "but" indicates that we might have dependent reasons, so let's see what follows from Claim 5 and Claim 6 when we take them together, using the Puzzle Piece Test.
+
+![Map with Claims 5 and 6 as dependent reasons for a conclusion not yet identified, shown as a question mark.](/images/ch04/Ch4_Ex5_5and6.png){#fig-4-6-5and6 width=460px fig-alt="Argument map with a question mark in place of the conclusion, supported by Claims 5 and 6 together through Inference C. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-5and6"}
+{{< include /outlines/ch04/Ch4_Ex5_5and6_list.md >}}
+:::
+
+Claims 5 and 6 have in common "All rational people agree in their moral judgments." That gives us "Ethics are objective" as the unique concept from Claim 5 and "Not" as the unique concept from Claim 6. Putting these unique concepts together gives us "Ethics are not objective," and once again—that's the ultimate conclusion! Claims 5 and 6 give us another line of reasoning. The author helped us to see that, by the way, by using the word "besides," which often introduces a new line.
+
+> "Because (2) objective facts can be taught as facts, (3) if ethics were objective then we'd get a list of moral rules when we take a course in ethics. But, (4) in fact, we don't get a list of moral rules when we take a course in ethics. **Besides**, (5) if all rational people agree in their moral judgments then ethics would be objective, but (6) not all rational people agree in their moral judgments. All this goes to show that (1) ethics aren't objective."
+
+![Complete map with two lines of reasoning for Claim 1.](/images/ch04/Ch4_Ex5.png){#fig-4-6-full-1 width=813px fig-alt="Argument map concluding: 1) Ethics aren’t objective, supported by Claims 3 and 4 together through Inference B and, separately, by Claims 5 and 6 together through Inference C. Claim 3 is supported by Claim 2 through Inference A. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-full-1"}
+{{< include /outlines/ch04/Ch4_Ex5_list.md >}}
+:::
+
+## Step 3 – Evaluating the Argument
+
+We're now in a position to evaluate this argument. Let's start with Inference B.
+
+> "Because (2) objective facts can be taught as facts, (3) if ethics were objective then we'd get a list of moral rules when we take a course in ethics. But, (4) in fact, we don't get a list of moral rules when we take a course in ethics. **Besides**, (5) if all rational people agree in their moral judgments then ethics would be objective, but (6) not all rational people agree in their moral judgments. All this goes to show that (1) ethics aren't objective."
+
+![Complete map with two lines of reasoning for Claim 1.](/images/ch04/Ch4_Ex5.png){#fig-4-6-full-2 width=813px fig-alt="Argument map concluding: 1) Ethics aren’t objective, supported by Claims 3 and 4 together through Inference B and, separately, by Claims 5 and 6 together through Inference C. Claim 3 is supported by Claim 2 through Inference A. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-full-2"}
+{{< include /outlines/ch04/Ch4_Ex5_list.md >}}
+:::
+
+It might be tempting to say, "Inference B is good. After all, we figured out that Claim 1 follows from Claims 3 and 4 using the Puzzle Piece Test." But that doesn't work because although the Puzzle Piece Test is pretty good at telling us what conclusion *naturally* follows from two dependent reasons, it doesn't tell us that the conclusion *should* follow. It helps us to see that two claims are dependent reasons and what the inference *is*. It can't tell us that the inference is *good*.
+
+We have three ways to evaluate an inference:
+
+1. The Gullible Person Test.
+2. The Missing Premise Method.
+3. Inference Forms.
+
+Which approach should we take to Inference B?
+
+![Inference B: Claims 3 and 4 as dependent reasons for Claim 1.](/images/ch04/Ch4_Ex5_InferenceB.png){#fig-4-6-infb width=457px fig-alt="Argument map concluding: 1) Ethics aren’t objective, supported through Inference B by Claim 3: If ethics were objective then we’d get a list of moral rules when we take a course in ethics; and Claim 4: We don’t get a list of moral rules when we take a course in ethics. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-infb"}
+{{< include /outlines/ch04/Ch4_Ex5_InferenceB_list.md >}}
+:::
+
+The Missing Premise Method is often reserved for when we have one reason supporting a conclusion. Here we have two.
+
+The Gullible Person Test is *always* an option, but as we noted in Example 4, it's prone to fail in predictable ways because it requires us to anticipate what a perfectly rational person will think and because we are predictably irrational. In particular, people often reason incorrectly about "if… then…" statements, which makes the Gullible Person Test an unreliable guide for inferences like Inference B.
+
+**When we have an inference that takes an "if… then…" sentence as a reason, it's a good idea to see if we can evaluate it by identifying its inference form.**
+
+So let's see if we can evaluate Inference B using the formal method.
+
+We have two inference forms:
+
+- *Modus Ponens*: If P then Q. P. Therefore Q.
+- Fallacy of Affirming the Consequent (Invalid): If P then Q. Q. Therefore P.
+
+Is Inference B one of those?
+
+To identify the form of an inference, we'll always start by looking at the "if… then…" because this tells us what the front and back are.
+
+Looking at Claim 3, we see that the front part is "Ethics are objective" and the back part is "We'd get a list of moral rules when we take a course in ethics."
+
+![Inference B with the front part of Claim 3 in parentheses and the back part in brackets.](/images/ch04/Ch4_Ex5_InferenceB_3.png){#fig-4-6-infb-3 width=466px fig-alt="Argument map concluding: 1) Ethics aren’t objective, supported through Inference B by Claim 3: If (ethics were objective) then [we’d get a list of moral rules when we take a course in ethics]. If (FRONT) then [BACK]; and Claim 4: We don’t get a list of moral rules when we take a course in ethics. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-infb-3"}
+{{< include /outlines/ch04/Ch4_Ex5_InferenceB_3_list.md >}}
+:::
+
+Next we'll look at the other reason, Claim 4, and see how it relates to the front and back of Claim 3.
+
+At first, we might think that Claim 4 is the same as the back part of Claim 3, but let's look closer. The back part of Claim 3 says, "We'd get a list of moral rules when we take a course in ethics." Claim 4 says, "We *don't* get a list of moral rules when we take a course in ethics." Claim 4 is the *opposite* of the back part of Claim 3.
+
+![Inference B with Claim 4 labeled as the opposite of the back part of Claim 3.](/images/ch04/Ch4_Ex5_InferenceB_4.png){#fig-4-6-infb-4 width=466px fig-alt="Argument map concluding: 1) Ethics aren’t objective, supported through Inference B by Claim 3: If (ethics were objective) then [we’d get a list of moral rules when we take a course in ethics]. If (FRONT) then [BACK]; and Claim 4: We don’t get a list of moral rules when we take a course in ethics. Opposite [BACK]. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-infb-4"}
+{{< include /outlines/ch04/Ch4_Ex5_InferenceB_4_list.md >}}
+:::
+
+Finally, we'll look at the conclusion of the inference and see how it relates to the front and back of Claim 3.
+
+Once again, we might think that Claim 1 is the same as the front part of Claim 3, but when we look closer, we see otherwise. The front part of Claim 3 says, "Ethics are objective." Claim 1 says, "Ethics *aren't* objective." Claim 1 is the *opposite* of the front part of Claim 3.
+
+![Inference B with Claim 1 labeled as the opposite of the front part of Claim 3.](/images/ch04/Ch4_Ex5_InferenceB_1.png){#fig-4-6-infb-1 width=466px fig-alt="Argument map concluding: 1) Ethics aren’t objective. Opposite (FRONT), supported through Inference B by Claim 3: If (ethics were objective) then [we’d get a list of moral rules when we take a course in ethics]. If (FRONT) then [BACK]; and Claim 4: We don’t get a list of moral rules when we take a course in ethics. Opposite [BACK]. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-infb-1"}
+{{< include /outlines/ch04/Ch4_Ex5_InferenceB_1_list.md >}}
+:::
+
+Inference B is neither *Modus Ponens* nor the Fallacy of Affirming the Consequent. It's this:
+
+- Mystery Form: If P then Q. Opposite Q. Therefore Opposite P.
+
+Is this mystery form valid or invalid? We've already seen how to figure it out!
+
+### Inference Form: Modus Tollens
+
+Remember Max? If Max is a poodle then Max is a dog. That's "If P then Q." Now suppose we learn that, whatever Max is, Max is *not* a dog. That's "Opposite Q." Can we safely conclude that Max is not a poodle? Absolutely! If Max isn't even a dog, Max would have a hard time being a poodle.
+
+We've just seen that "If P then Q. Opposite Q. Therefore Opposite P" is valid!
+
+Like *Modus Ponens*, this valid inference form is so common that it has a name, "***Modus Tollens***." "*Modus Tollens*" is a Latin term that means "In the way of denying" because it tells us that if we have an "if… then…" sentence, and deny the back part, we can conclude the denial of the front part.
+
+We can think of these two valid inferences as the Modus Twins.
+
+***Modus Ponens*: If P then Q. P. Therefore Q.**
+
+***Modus Tollens*: If P then Q. Opposite Q. Therefore Opposite P.**
+
+Because Inference B is *Modus Tollens*, it's valid.
+
+![Map with Inference B evaluated as valid (Modus Tollens).](/images/ch04/Ch4_Ex5_Eval1.png){#fig-4-6-eval1 width=813px fig-alt="Argument map concluding: 1) Ethics aren’t objective, supported by Claims 3 and 4 together through Inference B and, separately, by Claims 5 and 6 together through Inference C. Claim 3 is supported by Claim 2 through Inference A. Inference B is labeled Evaluation: Valid, Modus Tollens. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-eval1"}
+{{< include /outlines/ch04/Ch4_Ex5_Eval1_list.md >}}
+:::
+
+Now what about Inference A? This is an inference to an "if… then…" sentence. As we saw in Chapter 3, we can evaluate the inference by asking, "If a perfectly gullible but perfectly rational person (Gully) believes the claim(s) at the bottom of the inference line, and believes the front part of the 'If… then…' conclusion, how likely would that person be to believe the back part of the 'If… then…' conclusion?"
+
+In this case, if Gully believes that objective facts can be taught as facts (Claim 2), and believes that ethics are objective (the front part of Claim 3), how likely will Gully be to accept that we'll get a list of moral rules when we take a course in ethics (the back part of Claim 3)?
+
+Not very likely, I think.
+
+The most that follows from "objective facts can be taught as facts" and "ethics are objective" is "ethics can be taught as facts." That's a long way from saying that ethics *will* be taught as facts or that those facts would be a list of moral rules.
+
+Inference A is weak.
+
+![Map with Inference B evaluated as valid (Modus Tollens) and Inference A as weak.](/images/ch04/Ch4_Ex5_Eval2.png){#fig-4-6-eval2 width=813px fig-alt="Argument map concluding: 1) Ethics aren’t objective, supported by Claims 3 and 4 together through Inference B and, separately, by Claims 5 and 6 together through Inference C. Claim 3 is supported by Claim 2 through Inference A. Inference B is labeled Evaluation: Valid, Modus Tollens; Inference A, Evaluation: Weak. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-eval2"}
+{{< include /outlines/ch04/Ch4_Ex5_Eval2_list.md >}}
+:::
+
+This is enough for us to know that the line of reasoning on the left fails, but if the line of reasoning on the right is good, then the conclusion is supported and the argument is good.
+
+So, what about the line of reasoning on the right? Let's start with Inference C. Like Inference B, Inference C has an "if… then…" sentence as a reason. And we've seen that when we have an inference that takes an "if… then…" sentence as a reason, it's a good idea to see if we can evaluate it by identifying its inference form.
+
+We have identified three inference forms so far:
+
+- *Modus Ponens* (Valid): If P then Q. P. Therefore Q.
+- *Modus Tollens* (Valid): If P then Q. Opposite Q. Therefore Opposite P.
+- Fallacy of Affirming the Consequent (Invalid): If P then Q. Q. Therefore P.
+
+Is Inference C one of those?
+
+Once again, to identify the form of an inference, we'll start by looking at the "if… then…" because this tells us what the front and back are.
+
+Looking at Claim 5, we see that the front part is "All rational people agree in their moral judgments" and the back part is "Ethics are objective."
+
+![Inference C with the front part of Claim 5 in parentheses and the back part in brackets.](/images/ch04/Ch4_Ex5_InferenceC_5.png){#fig-4-6-infc-5 width=407px fig-alt="Argument map concluding: 1) Ethics aren’t objective, supported through Inference C by Claim 5: If (all rational people agree in their moral judgments) then [ethics would be objective]. If (FRONT) then [BACK]; and Claim 6: Not all rational people agree in their moral judgments. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-infc-5"}
+{{< include /outlines/ch04/Ch4_Ex5_InferenceC_5_list.md >}}
+:::
+
+Next we'll look at the other reason, Claim 6, and see how it relates to the front and back of Claim 5.
+
+At first, we might think that Claim 6 is the same as the front part of Claim 5, but let's look closer. The front part of Claim 5 says, "All rational people agree in their moral judgments." Claim 6 says, "*Not* all rational people agree in their moral judgments." Claim 6 is the *opposite* of the front part of Claim 5.
+
+![Inference C with Claim 6 labeled as the opposite of the front part of Claim 5.](/images/ch04/Ch4_Ex5_InferenceC_6.png){#fig-4-6-infc-6 width=407px fig-alt="Argument map concluding: 1) Ethics aren’t objective, supported through Inference C by Claim 5: If (all rational people agree in their moral judgments) then [ethics would be objective]. If (FRONT) then [BACK]; and Claim 6: Not all rational people agree in their moral judgments. Opposite (FRONT). A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-infc-6"}
+{{< include /outlines/ch04/Ch4_Ex5_InferenceC_6_list.md >}}
+:::
+
+Finally, we'll look at the conclusion of the inference and see how it relates to the front and back of Claim 5.
+
+Once again, we might think that Claim 1 is the same as the back part of Claim 5, but when we look closer, we see otherwise. The back part of Claim 5 says, "Ethics are objective." Claim 1 says, "Ethics *aren't* objective." Claim 1 is the *opposite* of the back part of Claim 5.
+
+![Inference C with Claim 1 labeled as the opposite of the back part of Claim 5.](/images/ch04/Ch4_Ex5_InferenceC_1.png){#fig-4-6-infc-1 width=407px fig-alt="Argument map concluding: 1) Ethics aren’t objective. Opposite [BACK], supported through Inference C by Claim 5: If (all rational people agree in their moral judgments) then [ethics would be objective]. If (FRONT) then [BACK]; and Claim 6: Not all rational people agree in their moral judgments. Opposite (FRONT). A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-infc-1"}
+{{< include /outlines/ch04/Ch4_Ex5_InferenceC_1_list.md >}}
+:::
+
+Inference C, then, is this form:
+
+- If P then Q. Opposite P. Therefore Opposite Q.
+
+We haven't seen that form yet. Is it valid or invalid? Let's "Poodle Dog" it!
+
+### Inference Form: Fallacy of Denying the Antecedent
+
+"If P then Q. Opposite P. Therefore Opposite Q," would be like saying "If Max is a poodle then Max is a dog. Max is *not* a poodle. Therefore Max is *not* a dog." Does that work? If I tell you, "There's an animal in the room next door. I can tell you that this animal is not a poodle," would you think, "Well clearly, then, the animal isn't a dog at all"? Surely not. The animal could be a beagle. Being a poodle is *one but not the only way* to be a dog.
+
+We've just seen that "If P then Q. Opposite P. Therefore Opposite Q" is invalid. Like the Fallacy of Affirming the Consequent, this reasoning error is so common that it has a name, "**The Fallacy of Denying the Antecedent**." "Antecedent" is the technical term for the front part of an "if… then…" sentence. The Fallacy of Denying the Antecedent says that it's a fallacy to take the denial of the front part of the "if… then…" as a dependent reason with the "if… then…" sentence itself.
+
+Because Inference C commits the Fallacy of Denying the Antecedent, it's invalid.
+
+![Map with Inference C evaluated as invalid (Fallacy of Denying the Antecedent).](/images/ch04/Ch4_Ex5_Eval3.png){#fig-4-6-eval3 width=813px fig-alt="Argument map concluding: 1) Ethics aren’t objective, supported by Claims 3 and 4 together through Inference B and, separately, by Claims 5 and 6 together through Inference C. Claim 3 is supported by Claim 2 through Inference A. Inference B is labeled Evaluation: Valid, Modus Tollens; Inference A, Evaluation: Weak; Inference C, Evaluation: Invalid, Fallacy of Denying the Antecedent. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-eval3"}
+{{< include /outlines/ch04/Ch4_Ex5_Eval3_list.md >}}
+:::
+
+And we can now say that the argument as a whole is bad. There is no line of reasoning that safely establishes that the ultimate conclusion is true.
+
+### Inference Form Summary
+
+In this chapter, we've seen four inference forms, two valid and two invalid:
+
+**Valid Inference Forms**
+
+- *Modus Ponens*: If P then Q. P. Therefore Q.
+- *Modus Tollens*: If P then Q. Opposite Q. Therefore Opposite P.
+
+**Invalid Inference Forms**
+
+- Fallacy of Affirming the Consequent: If P then Q. Q. Therefore P.
+- Fallacy of Denying the Antecedent: If P then Q. Opposite P. Therefore Opposite Q.
+
+If you think that the invalid inference forms look *dangerously like* the valid inference forms, you're right. They're like poisonous mushrooms that can look *dangerously like* edible mushrooms.
+
+Just as you wouldn't, I hope, eat any mushroom you happen to find in the woods because it bears some similarity to mushrooms you've eaten in the past, you shouldn't accept an inference because it looks rather like an inference you know is good. Take the time to think it through!
+
+Start with the "if… then…" sentence, *even if it isn't the first reason that's stated*, because that will tell you what the front and back parts are.
+
+Then look at the *other* reason to see if it's the front, the back, the opposite of the front or the opposite of the back.
+
+Finally, look at the conclusion to see if it's the front, the back, the opposite of the front or the opposite of the back.
+
+This will give you the inference form. Eventually, you'll just remember if the form is valid or invalid, but until then, you can use "If Max is a poodle then Max is a dog" to figure it out.
+
+## Summary of Example 5
+
+Example 5 presented us with this passage:
+
+> "Because objective facts can be taught as facts, if ethics were objective then we'd get a list of moral rules when we take a course in ethics. But, in fact, we don't get a list of moral rules when we take a course in ethics. Besides, if all rational people agree in their moral judgments then ethics would be objective, but not all rational people agree in their moral judgments. All this goes to show that ethics aren't objective."
+
+### Step 1 – Recognizing an Argument
+
+We decided that this passage is trying to convince us that something is true. It contains an argument.
+
+### Step 2 – Analyzing the Argument
+
+We identified the ultimate conclusion as "Ethics aren't objective," and we mapped the inference between the two claims in the first sentence.
+
+> "**Because** (2) objective facts can be taught as facts, (3) if ethics were objective then we'd get a list of moral rules when we take a course in ethics. But, in fact, we don't get a list of moral rules when we take a course in ethics. Besides, if all rational people agree in their moral judgments then ethics would be objective, but not all rational people agree in their moral judgments. All this goes to show that (1) ethics aren't objective."
+
+![Map with Claim 2 as a reason for Claim 3.](/images/ch04/Ch4_Ex5_2to3.png){#fig-4-6-2to3-s width=259px fig-alt="Argument map concluding: 3) If ethics were objective then we’d get a list of moral rules when we take a course in ethics, supported by Claim 2 through Inference A: Objective facts can be taught as facts. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-2to3-s"}
+{{< include /outlines/ch04/Ch4_Ex5_2to3_list.md >}}
+:::
+
+The second sentence gave us another important claim. When we took it as a dependent reason with Claim 3, we noted that they led directly to the ultimate conclusion.
+
+> "Because (2) objective facts can be taught as facts, (3) if ethics were objective then we'd get a list of moral rules when we take a course in ethics. **But**, (4) in fact, we don't get a list of moral rules when we take a course in ethics. Besides, if all rational people agree in their moral judgments then ethics would be objective, but not all rational people agree in their moral judgments. All this goes to show that (1) ethics aren't objective."
+
+![Map with Claims 3 and 4 as dependent reasons for Claim 1.](/images/ch04/Ch4_Ex5_3and4to1.png){#fig-4-6-3and4to1-s width=457px fig-alt="Argument map concluding: 1) Ethics aren’t objective, supported by Claims 3 and 4 together through Inference B. Claim 3 is supported by Claim 2 through Inference A. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-3and4to1-s"}
+{{< include /outlines/ch04/Ch4_Ex5_3and4to1_list.md >}}
+:::
+
+The next sentence gave us a second line of reasoning composed of two more dependent reasons.
+
+> "Because (2) objective facts can be taught as facts, (3) if ethics were objective then we'd get a list of moral rules when we take a course in ethics. But, (4) in fact, we don't get a list of moral rules when we take a course in ethics. Besides, (5) if all rational people agree in their moral judgments then ethics would be objective, but (6) not all rational people agree in their moral judgments. All this goes to show that (1) ethics aren't objective."
+
+![Complete map with two lines of reasoning for Claim 1.](/images/ch04/Ch4_Ex5.png){#fig-4-6-full-s width=813px fig-alt="Argument map concluding: 1) Ethics aren’t objective, supported by Claims 3 and 4 together through Inference B and, separately, by Claims 5 and 6 together through Inference C. Claim 3 is supported by Claim 2 through Inference A. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-full-s"}
+{{< include /outlines/ch04/Ch4_Ex5_list.md >}}
+:::
+
+### Step 3 – Evaluating the Argument
+
+We saw that Inference B is an instance of a new valid inference form, ***Modus Tollens***. But because we decided that Inference A is weak, we saw that the line of reasoning on the left fails.
+
+![Map with Inference B evaluated as valid (Modus Tollens) and Inference A as weak.](/images/ch04/Ch4_Ex5_Eval2.png){#fig-4-6-eval2-s width=813px fig-alt="Argument map concluding: 1) Ethics aren’t objective, supported by Claims 3 and 4 together through Inference B and, separately, by Claims 5 and 6 together through Inference C. Claim 3 is supported by Claim 2 through Inference A. Inference B is labeled Evaluation: Valid, Modus Tollens; Inference A, Evaluation: Weak. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-eval2-s"}
+{{< include /outlines/ch04/Ch4_Ex5_Eval2_list.md >}}
+:::
+
+Inference C is an instance of a new fallacy, **the Fallacy of Denying the Antecedent**, so the line of reasoning on the right fails as well.
+
+![Map with Inference C evaluated as invalid (Fallacy of Denying the Antecedent).](/images/ch04/Ch4_Ex5_Eval3.png){#fig-4-6-eval3-s width=813px fig-alt="Argument map concluding: 1) Ethics aren’t objective, supported by Claims 3 and 4 together through Inference B and, separately, by Claims 5 and 6 together through Inference C. Claim 3 is supported by Claim 2 through Inference A. Inference B is labeled Evaluation: Valid, Modus Tollens; Inference A, Evaluation: Weak; Inference C, Evaluation: Invalid, Fallacy of Denying the Antecedent. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-eval3-s"}
+{{< include /outlines/ch04/Ch4_Ex5_Eval3_list.md >}}
+:::
+
+Because there is no other line of reasoning in this argument to support the ultimate conclusion, this argument is bad overall.

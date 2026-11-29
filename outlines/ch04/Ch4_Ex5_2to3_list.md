@@ -1,0 +1,3 @@
+- 3\) If ethics were objective then we’d get a list of moral rules when we take a course in ethics.
+    - Inference A
+        - 2\) Objective facts can be taught as facts. (Stopping Point)
