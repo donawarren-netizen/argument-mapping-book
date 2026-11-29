@@ -50,12 +50,6 @@ The next sentence in this argument contains two claims connected with a "but."
 
 > "Because (2) objective facts can be taught as facts, (3) if ethics were objective then we'd get a list of moral rules when we take a course in ethics. But, (4) in fact, we don't get a list of moral rules when we take a course in ethics. Besides, (5) if all rational people agree in their moral judgments then ethics would be objective, **but** (6) not all rational people agree in their moral judgments. All this goes to show that (1) ethics aren't objective."
 
-![Map with Claims 3 and 4 as dependent reasons for Claim 1.](/images/ch04/Ch4_Ex5_3and4to1.png){#fig-4-6-3and4to1-2 width=457px fig-alt="Argument map concluding: 1) Ethics aren’t objective, supported by Claims 3 and 4 together through Inference B. Claim 3 is supported by Claim 2 through Inference A. A full text description is provided."}
-
-::: {.map-outline fig="fig-4-6-3and4to1-2"}
-{{< include /outlines/ch04/Ch4_Ex5_3and4to1_list.md >}}
-:::
-
 As before, the "but" indicates that we might have dependent reasons, so let's see what follows from Claim 5 and Claim 6 when we take them together, using the Puzzle Piece Test.
 
 ![Map with Claims 5 and 6 as dependent reasons for a conclusion not yet identified, shown as a question mark.](/images/ch04/Ch4_Ex5_5and6.png){#fig-4-6-5and6 width=460px fig-alt="Argument map with a question mark in place of the conclusion, supported by Claims 5 and 6 together through Inference C. A full text description is provided."}
@@ -78,7 +72,7 @@ Claims 5 and 6 have in common "All rational people agree in their moral judgment
 
 We're now in a position to evaluate this argument. Let's start with Inference B.
 
-> "Because (2) objective facts can be taught as facts, (3) if ethics were objective then we'd get a list of moral rules when we take a course in ethics. But, (4) in fact, we don't get a list of moral rules when we take a course in ethics. **Besides**, (5) if all rational people agree in their moral judgments then ethics would be objective, but (6) not all rational people agree in their moral judgments. All this goes to show that (1) ethics aren't objective."
+> "Because (2) objective facts can be taught as facts, (3) if ethics were objective then we'd get a list of moral rules when we take a course in ethics. But, (4) in fact, we don't get a list of moral rules when we take a course in ethics. Besides, (5) if all rational people agree in their moral judgments then ethics would be objective, but (6) not all rational people agree in their moral judgments. All this goes to show that (1) ethics aren't objective."
 
 ![Complete map with two lines of reasoning for Claim 1.](/images/ch04/Ch4_Ex5.png){#fig-4-6-full-2 width=813px fig-alt="Argument map concluding: 1) Ethics aren’t objective, supported by Claims 3 and 4 together through Inference B and, separately, by Claims 5 and 6 together through Inference C. Claim 3 is supported by Claim 2 through Inference A. A full text description is provided."}
 
