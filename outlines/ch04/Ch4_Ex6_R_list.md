@@ -1,0 +1,10 @@
+- 1\) Cultural relativism is wrong.
+    - Inference H
+        - 7\) We can correctly criticize the ethical stance of our own culture.
+            - Inference E
+                - 8\) Americans before the Civil War were correct when they criticized the practice of slavery. (Stopping Point)
+            - Inference F
+                - 9\) Americans before the passage of the 19th amendment were correct when they criticized women’s inability to vote. (Stopping Point)
+        - 10\) If cultural relativism is right then we can never correctly criticize our own culture’s ethical stance.
+            - Inference G
+                - 5\) According to cultural relativism, whatever a culture says is ethically right is ethically right for that culture. (Stopping Point)

@@ -1,0 +1,5 @@
+- 2\) We can correctly criticize another culture’s ethics.
+    - Inference A
+        - 3\) We were correct to criticize Nazi Germany. (Stopping Point)
+    - Inference B
+        - 4\) We were correct to criticize the apartheid of South Africa. (Stopping Point)

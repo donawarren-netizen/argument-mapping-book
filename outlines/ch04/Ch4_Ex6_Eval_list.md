@@ -1,0 +1,19 @@
+- 1\) Cultural relativism is wrong.
+    - Inference D \[Valid. Modus Tollens\]
+        - 2\) We can correctly criticize another culture’s ethics.
+            - Inference A \[Good Inference\]
+                - 3\) We were correct to criticize Nazi Germany. (Stopping Point)
+            - Inference B \[Good Inference\]
+                - 4\) We were correct to criticize the apartheid of South Africa. (Stopping Point)
+        - 6\) If cultural relativism is right then we can never correctly criticize another culture’s ethical stance.
+            - Inference C \[Good Inference\]
+                - 5\) According to cultural relativism, whatever a culture says is ethically right is ethically right for that culture. \[Good Premise\] (Stopping Point)
+    - Inference H \[Valid. Modus Tollens\]
+        - 7\) We can correctly criticize the ethical stance of our own culture.
+            - Inference E \[Good Inference\]
+                - 8\) Americans before the Civil War were correct when they criticized the practice of slavery. (Stopping Point)
+            - Inference F \[Good Inference\]
+                - 9\) Americans before the passage of the 19th amendment were correct when they criticized women’s inability to vote. (Stopping Point)
+        - 10\) If cultural relativism is right then we can never correctly criticize our own culture’s ethical stance.
+            - Inference G \[Good Inference\]
+                - 5\) According to cultural relativism, whatever a culture says is ethically right is ethically right for that culture. \[Good Premise\] (Stopping Point)

@@ -58,6 +58,7 @@ book:
         - chapters/ch04/04-04-example-3.qmd
         - chapters/ch04/04-05-example-4.qmd
         - chapters/ch04/04-06-example-5.qmd
+        - chapters/ch04/04-07-example-6.qmd
     - part: "Chapter 5: Missing Conclusions"
       chapters:
         - chapters/ch05/05-01-introduction.qmd

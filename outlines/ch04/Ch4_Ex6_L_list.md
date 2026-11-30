@@ -1,0 +1,10 @@
+- 1\) Cultural relativism is wrong.
+    - Inference D
+        - 2\) We can correctly criticize another culture’s ethics.
+            - Inference A
+                - 3\) We were correct to criticize Nazi Germany. (Stopping Point)
+            - Inference B
+                - 4\) We were correct to criticize the apartheid of South Africa. (Stopping Point)
+        - 6\) If cultural relativism is right then we can never correctly criticize another culture’s ethical stance.
+            - Inference C
+                - 5\) According to cultural relativism, whatever a culture says is ethically right is ethically right for that culture. (Stopping Point)

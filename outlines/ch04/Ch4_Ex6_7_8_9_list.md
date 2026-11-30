@@ -1,0 +1,5 @@
+- 7\) We can correctly criticize the ethical stance of our own culture.
+    - Inference E
+        - 8\) Americans before the Civil War were correct when they criticized the practice of slavery. (Stopping Point)
+    - Inference F
+        - 9\) Americans before the passage of the 19th amendment were correct when they criticized women’s inability to vote. (Stopping Point)

@@ -1,0 +1,3 @@
+- 6\) If cultural relativism is right then we can never correctly criticize another culture’s ethical stance.
+    - Inference C
+        - 5\) According to cultural relativism, whatever a culture says is ethically right is ethically right for that culture. (Stopping Point)
