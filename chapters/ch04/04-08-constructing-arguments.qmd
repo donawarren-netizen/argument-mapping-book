@@ -115,7 +115,7 @@ More than anything else, we should make sure that our passage is well-organized!
 
 Let's apply these new observations to the communication of our argument by keeping the first line of reasoning exactly as we wrote it up in Chapter 3, introducing the new line of reasoning with "There's another way to see this, too," and using inference indicator expressions only where we think they're needed.
 
-> "(1) We shouldn't aspire to be as independent and autonomous as possible. After all, (3) gratitude and forgiveness require interdependence so (2) some virtues require a level of interdependence. And (4) we shouldn't aspire to anything that interferes with our attainment of virtue because (5) attaining virtues will bring us happiness since (6) virtues will attract friends to us. There's another way to see this, too. (9) Social animals shouldn't aspire to be as independent as possible, and (8) human beings are social animals. (10) Our closest non-human relatives are social animals because (11) chimpanzees are social creatures and (12) they are our closest non-human relatives."
+> "(1) We shouldn't aspire to be as independent and autonomous as possible. After all, (3) gratitude and forgiveness require interdependence so (2) some virtues require a level of interdependence. And (4) we shouldn't aspire to anything that interferes with our attainment of virtue because (5) attaining virtues will bring us happiness since (6) virtues will attract friends to us. There's another way to see this, too. (9) Social animals shouldn't aspire to be as independent and autonomous as possible, and (8) human beings are social animals. (10) Our closest nonhuman relatives are social animals because (11) chimpanzees are our closest nonhuman relatives and (12) they are social animals."
 
 ![The completed argument, with two independent lines of reasoning for Claim 1.](/images/ch04/Independent_Reason_11_12.png){#fig-4-8-full-2 width=961px fig-alt="Argument map concluding: 1) We shouldn't aspire to be as independent and autonomous as possible. Claim 1 is supported by Claims 2 and 4 together through Inference A, and separately by Claims 8 and 9 together through Inference E. Claim 2 is supported by Claim 3 through Inference B, Claim 4 is supported by Claim 5 through Inference C, and Claim 5 is supported by Claims 6 and 7 together through Inference D; Claim 7 is highlighted and marked Leave Unstated. Claim 8 is supported by Claim 10 through Inference F, and Claim 10 is supported by Claims 11 and 12 together through Inference G. A full text description is provided."}
 
@@ -138,7 +138,7 @@ By saying Claim 9 first, we communicate the line of reasoning on the right in a 
 
 In general, **the order in which we communicate an argument might differ from the order in which we constructed an argument**. Mapping an argument before we write it gives us the chance to make strategic decisions about the order in which we state our claims.
 
-## Summary of Communicating and Constructing Arguments
+## Summary of Constructing Arguments
 
 In this chapter, we refined our ability to construct our own arguments. In particular, we learned:
 

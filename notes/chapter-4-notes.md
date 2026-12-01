@@ -80,3 +80,4 @@
 - Other fixes: section number in the title; figures moved out of block quotes; empty nbsp lines and empty block quote dropped; Word image sizes removed.
 - 4.8 mentions Chapters 2 and 3 (add to the renumbering list).
 - Checks: render with no warnings; axe 0 violations light/dark, desktop/phone; no sideways scrolling; Word file has 4.8 after 4.7, Figures 1–6, and Section 4.8, Figures 1–6 in the Chapter 4 appendix, before Chapter 5.
+- Dona asked for the text to match the maps (Dec 1): the written-up passage now reads "(9) Social animals shouldn't aspire to be as independent and autonomous as possible, … (10) Our closest nonhuman relatives are social animals because (11) chimpanzees are our closest nonhuman relatives and (12) they are social animals." Summary heading now "Summary of Constructing Arguments", as in 3.9. Typo fixes kept.
