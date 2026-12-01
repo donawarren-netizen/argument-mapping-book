@@ -156,6 +156,7 @@ body.quarto-dark .nav-page-text {
     background: #fff !important;
   }
   a { color: #000 !important; text-decoration: none !important; }
+  .new-label, .new-label strong { color: #A4161A !important; }
   figure, .quarto-float, img { break-inside: avoid; page-break-inside: avoid; }
   h1, h2, h3, h4 { break-after: avoid; page-break-after: avoid; }
   .print-pointer p { font-style: italic; margin-top: 0.25rem; }
@@ -166,3 +167,10 @@ body.quarto-dark .nav-page-text {
 
 /* An extra blank line before a list, where Dona asks for one (2.10 handbook). */
 .blank-line-before { padding-top: 1.5em; }
+
+/* Handbooks: the "NEW:" label in dark red (Dona, Dec 1; filters/new-label.lua).
+   #A4161A on white is 7.8:1; #FF8A80 on the dark theme's #222 is 7:1. The
+   word "NEW:" stays, so color is never the only cue. Print uses the light red
+   (see @media print above). */
+.new-label, .new-label strong { color: #A4161A; }
+body.quarto-dark .new-label, body.quarto-dark .new-label strong { color: #FF8A80; }

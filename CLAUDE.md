@@ -113,6 +113,9 @@ base name), and any other images (e.g. flattened illustrations).
   with a bold "NEW:" label only (`**NEW:** text`); the rest of the item is not
   bold. In headings, plain "NEW: " in the heading text. Her Word highlight on
   "NEW" is dropped (not announced; contrast). A note under the title says so.
+  The label shows in dark red (Dona, Dec 1): filters/new-label.lua colors
+  `**NEW:**` and heading "NEW:" automatically; keep writing them as plain
+  Markdown.
   (Replaces the Nov 6 "whole item bold, New:" convention.)
 - Wording Dona wants in all handbooks (Nov 10): Constructing step 2 is
   "Research answers."; claim order is "Lead with the conclusion unless it would

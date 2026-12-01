@@ -23,6 +23,8 @@ number-sections: false
 filters:
   - path: filters/map-outline.lua
     at: pre-quarto
+  - path: filters/new-label.lua
+    at: pre-quarto
   - path: filters/docx-figure-numbers.lua
     at: post-quarto
   - path: filters/docx-alt-text.lua
