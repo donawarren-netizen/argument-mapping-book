@@ -119,14 +119,14 @@ fundamentally flawed.
 ### Flawed Questions
 
 How can a question be flawed? Many flawed questions presuppose things
-that aren't true. For example, suppose I ask you, "Have you stopped
-stealing your neighbor's mail?"
+that aren't true. For example, suppose I ask you, "Who is the smartest
+person in the room?"
 
 No matter how you answer this question, you buy into the assumption
-that at one time you *did* steal your neighbor's mail. If this
-assumption is true then the question is fine. But if this assumption is
-untrue (as I suspect it is), this question shouldn't be answered. It
-should be *unasked*.
+that there is a smartest person in the room. If this assumption is true
+then the question is fine. But if this assumption is untrue (as I
+suspect it will be most of the time because there are many ways to be
+"smart"), this question shouldn't be answered. It should be *unasked*.
 
 Many of the most profound insights have been achieved by realizing that
 the very question with which one began trapped one into making certain
