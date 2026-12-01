@@ -95,6 +95,10 @@ format:
     # Right-hand contents list shows headings down to level 4, always expanded
     toc-depth: 4
     toc-expand: true
+    # External links open in a new tab, with Quarto's arrow icon (Dona, Dec 1);
+    # search-label.html adds "(opens in a new tab)" for screen readers
+    link-external-newwindow: true
+    link-external-icon: true
     fig-align: center
   docx:
     toc: true

@@ -12,3 +12,17 @@
   obs.observe(document.documentElement, { childList: true, subtree: true });
 })();
 </script>
+<script>
+// External links open in a new tab (link-external-newwindow in _quarto.yml;
+// Quarto sets target="_blank" when the page loads). Tell screen-reader users,
+// so the new tab isn't a surprise (WCAG 3.2.5 advisory; Dona, Dec 1).
+window.addEventListener('load', function () {
+  document.querySelectorAll('a.external[target="_blank"]').forEach(function (a) {
+    if (a.querySelector('.new-tab-note')) return;
+    var s = document.createElement('span');
+    s.className = 'visually-hidden new-tab-note';
+    s.textContent = ' (opens in a new tab)';
+    a.appendChild(s);
+  });
+});
+</script>
