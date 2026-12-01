@@ -1,6 +1,47 @@
 # Preface {.unnumbered}
 
-## Reading the argument maps
+## Welcome!
+
+This textbook will teach you how to take arguments presented in prose,
+map their logical structure, and use those maps to evaluate the strength
+of the reasoning. It will also teach you how to construct, evaluate, and
+communicate your own arguments.
+
+Each chapter will introduce a new argument structure so by the end of
+the book, you'll have a set of tools that will allow you to map,
+evaluate, and construct virtually any argument.
+
+## Maps and AI
+
+There are, of course, [AI assistants that can map arguments for
+you](https://ai.philmaps.com/). It's likely that these assistants will
+improve over time, and eventually, they might be able to map virtually
+any argument we want to analyze.
+
+Given that AI might be able to take over the cognitively taxing job of
+mapping the arguments we encounter, should you bother to learn how to
+map arguments yourself? Absolutely.
+
+The value in learning to map arguments lies *partly* in being able to
+uncover the structure of an argument for the purpose of evaluating it,
+but it resides *primarily* in sharpening the way you *think*. The
+ability to map arguments will help you to identify important claims and
+see how those claims connect to each other, and *this* will strengthen
+your ability to process information when you listen to a podcast, think
+through a problem, discuss a controversial issue, and participate in
+countless other everyday activities.
+
+If all you need is the map of an argument (and sometimes that *could* be
+all you need), it might make sense to have AI generate it. But if you
+want to improve your ability to think and communicate, you'll want to be
+able to map arguments yourself.
+
+## Maps and Accessibility
+
+No special tool is needed to map arguments, but sometimes a tool makes
+it easier. The maps in this textbook were produced in
+[*Because*](https://app.philmaps.com/), a free, online argument mapping
+program.
 
 Every argument map in this book comes with a full text description.
 
@@ -14,6 +55,12 @@ Every argument map in this book comes with a full text description.
   screen reader's heading navigation.
 
 A claim marked "(Stopping Point)" has nothing further supporting or objecting to it.
+
+## Contact Me
+
+If you spot an error in the text, have a question, or want to share an
+idea, I would love to hear from you! You can reach me at
+[Dona Warren](mailto:dwarren@uwsp.edu).
 
 ## License
 
