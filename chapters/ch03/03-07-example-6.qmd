@@ -84,13 +84,13 @@ We see that there's a "but" between Claims 3 and 4 in the passage. "But" sometim
 {{< include /outlines/ch03/Ch3_Ex6_3and4_list.md >}}
 :::
 
-### Inference Form: Disjunctive Syllogism
+### Sneak Peek: Inference Forms
 
 Inference C is actually an instance of an **inference form**. That means we can talk about it very abstractly, regardless of the content of the sentences. We'll be officially introduced to inference forms later on, but there's no reason why we can't take a sneak peek now.
 
 Suppose we're told "Either P or Q is true," and then we learn "Q isn't true." What can we conclude? P must be true! (By the way, that's called the "Disjunctive Syllogism" if you want to impress your friends.)
 
-![The general form of the Disjunctive Syllogism.](/images/ch03/DS.png){#fig-3-7-ds-1 width=175px fig-alt="Argument map concluding: P, supported by two claims together through an inference labeled Disjunctive Syllogism: P or Q, and Not Q. A full text description is provided."}
+![The general form of this inference: from "P or Q" and "Not Q," conclude P.](/images/ch03/DS.png){#fig-3-7-ds-1 width=175px fig-alt="Argument map concluding: P, supported by two claims together through an inference labeled Disjunctive Syllogism: P or Q, and Not Q. A full text description is provided."}
 
 ::: {.map-outline fig="fig-3-7-ds-1"}
 {{< include /outlines/ch03/DS_list.md >}}
@@ -126,7 +126,7 @@ Now let's evaluate this argument. Even if we think it's good, where might someon
 {{< include /outlines/ch03/Ch3_Ex6_list.md >}}
 :::
 
-Inference C is very strong. It's the Disjunctive Syllogism.
+Inference C is very strong. It fits the inference form we took a sneak peek at above.
 
 Claims 3 and 4 are subconclusions so we won't evaluate them separately.
 
