@@ -60,7 +60,7 @@ A claim marked "(Stopping Point)" has nothing further supporting or objecting to
 
 If you spot an error in the text, have a question, or want to share an
 idea, I would love to hear from you! You can reach me at
-[Dona Warren](mailto:dwarren@uwsp.edu).
+[Dona Warren](mailto:dwarren@uwsp.edu) (dwarren@uwsp.edu).
 
 ## License
 
