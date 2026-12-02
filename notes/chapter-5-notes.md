@@ -12,3 +12,4 @@
 - Other fixes: section number in the title; Step heading dashes (en dashes); Word line breaks after "how good is this argument?" made a paragraph break; "if… then…" ellipsis; figures moved out of block quotes; empty nbsp line dropped; Word image sizes removed.
 - 5.2 mentions no other chapters or examples.
 - Checks: render with no warnings; axe 0 violations light/dark, desktop/phone (also 3.5, 3.6, 4.3 after the outline fix); no sideways scrolling; Word file has 5.2 after 5.1, Figures 1–10, and "Appendix to Chapter 5" with Section 5.2, Figures 1–10, letters a) and b) shown.
+- Dona approved the map fixes, including the outline letter fix in 3.5, 3.6 and 4.3 (Dec 2). "George is not rational" in the left-over-concept sentence kept. At her request, Claims 3 and 4 are now numbered in the last Step 3 passage and the Summary's Step 3 passage. Typo fixes kept.

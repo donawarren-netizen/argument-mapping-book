@@ -180,8 +180,8 @@ matter).
 > "I heard that you're supporting George's candidacy to be the next
 > president of the college. (1) Our college president will be called
 > upon to make difficult decisions and so (2) \[our college president\]
-> should be as rational as possible. George isn't rational. I know this
-> because he's very emotional."
+> should be as rational as possible. (3) George isn't rational. I know
+> this because (4) he's very emotional."
 
 ![Evaluated map: missing premise b and Inference B are questionable.](/images/ch05/Ch5_Ex1_Eval3.png){#fig-5-2-eval3-1 width=631px fig-alt="Argument map concluding: a) George shouldn’t be college president, supported by Claims 2 and 3 together through Inference C. Claim 2 is supported by Claim 1 through Inference A. Claim 3 is supported through Inference B by Claim 4 together with missing premise b: People who are very emotional aren’t rational, evaluated as questionable. Inference B is evaluated as presupposing a questionable assumption. A full text description is provided."}
 
@@ -237,8 +237,8 @@ Inference B is questionable as well.
 > "I heard that you're supporting George's candidacy to be the next
 > president of the college. (1) Our college president will be called
 > upon to make difficult decisions and so (2) \[our college president\]
-> should be as rational as possible. George isn't rational. I know this
-> because he's very emotional."
+> should be as rational as possible. (3) George isn't rational. I know
+> this because (4) he's very emotional."
 
 ![Evaluated map: missing premise b and Inference B are questionable.](/images/ch05/Ch5_Ex1_Eval3.png){#fig-5-2-eval3-2 width=631px fig-alt="Argument map concluding: a) George shouldn’t be college president, supported by Claims 2 and 3 together through Inference C. Claim 2 is supported by Claim 1 through Inference A. Claim 3 is supported through Inference B by Claim 4 together with missing premise b: People who are very emotional aren’t rational, evaluated as questionable. Inference B is evaluated as presupposing a questionable assumption. A full text description is provided."}
 
