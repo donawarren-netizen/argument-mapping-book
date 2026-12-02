@@ -1,0 +1,3 @@
+- 2\) Our college president should be as rational as possible.
+    - Inference A
+        - 1\) Our college president will be called upon to make difficult decisions. (Stopping Point)

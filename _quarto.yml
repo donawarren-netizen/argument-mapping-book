@@ -64,6 +64,7 @@ book:
     - part: "Chapter 5: Missing Conclusions"
       chapters:
         - chapters/ch05/05-01-introduction.qmd
+        - chapters/ch05/05-02-example-1.qmd
 
 lang: en
 license: "CC BY-NC-SA"

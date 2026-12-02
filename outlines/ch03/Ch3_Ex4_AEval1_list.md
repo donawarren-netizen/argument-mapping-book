@@ -4,4 +4,4 @@
         - 4\) Justice demands that the murderer’s own life be taken.
             - Inference A
                 - 3\) Murder involves taking another person’s life. \[Evaluation: This premise is good.\] (Stopping Point)
-                - a) If murder involves taking another person's life then justice demands that the murderer's own life be taken. (Stopping Point)
+                - a\) If murder involves taking another person's life then justice demands that the murderer's own life be taken. (Stopping Point)

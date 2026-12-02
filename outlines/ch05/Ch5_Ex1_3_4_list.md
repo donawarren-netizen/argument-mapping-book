@@ -1,0 +1,3 @@
+- 3\) George isn’t rational.
+    - Inference B
+        - 4\) George is very emotional. (Stopping Point)

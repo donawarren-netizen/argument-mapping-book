@@ -5,4 +5,4 @@
             - Inference A
                 - 4\) People will realize that killing someone might result in their own execution. (Stopping Point)
                 - 5\) Nobody wants to be executed. (Stopping Point)
-        - b) The death penalty is among the best ways to deter potential murderers. (Doing M is among the best ways to get E.) \[Evaluation: This missing premise could be false.\] (Stopping Point)
+        - b\) The death penalty is among the best ways to deter potential murderers. (Doing M is among the best ways to get E.) \[Evaluation: This missing premise could be false.\] (Stopping Point)

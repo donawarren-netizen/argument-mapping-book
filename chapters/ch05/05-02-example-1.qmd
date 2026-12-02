@@ -1,0 +1,247 @@
+# 5.2 Example 1
+
+## Step 1 – Recognizing an Argument
+
+What about this passage? Does it contain an argument?
+
+> "I heard that you're supporting George's candidacy to be the next
+> president of the college. Our college president will be called upon to
+> make difficult decisions and so should be as rational as possible.
+> George isn't rational. I know this because he's very emotional."
+
+It looks like this passage is trying to convince us of something. It's
+an argument! So let's map it.
+
+## Step 2 – Analyzing the Argument
+
+What is the ultimate conclusion here, or the main claim that the
+argument is trying to get us to believe? It might be hard to tell, so
+let's map it by numbering the claims in the order that they appear and
+seeing where we end up.
+
+It can be difficult to decide if a claim is part of the argument without
+knowing for sure what the ultimate conclusion is, but the first sentence
+in this passage doesn't feel important so let's ignore it.
+
+The next sentence conveys two claims (because we need to divide around
+the "and so") and tells us how those claims are related to each other
+(because the "and so" is a conclusion indicator expression). Let's map
+that part of the argument.
+
+> "I heard that you're supporting George's candidacy to be the next
+> president of the college. (1) Our college president will be called
+> upon to make difficult decisions **and so** (2) \[our college
+> president\] should be as rational as possible. George isn't rational.
+> I know this because he's very emotional."
+
+![Map with Claim 1 as a reason for Claim 2.](/images/ch05/Ch5_Ex1_1_2.png){#fig-5-2-1-2 width=266px fig-alt="Argument map concluding: 2) Our college president should be as rational as possible, supported by Claim 1 through Inference A: Our college president will be called upon to make difficult decisions. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-2-1-2"}
+{{< include /outlines/ch05/Ch5_Ex1_1_2_list.md >}}
+:::
+
+The last two sentences convey two important claims and tell us how those
+claims are related to each other: the "I know this because" is a reason
+indicator expression. Let's map that part of the argument next.
+
+> "I heard that you're supporting George's candidacy to be the next
+> president of the college. (1) Our college president will be called
+> upon to make difficult decisions and so (2) \[our college president\]
+> should be as rational as possible. (3) George isn't rational. **I know
+> this because** (4) he's very emotional."
+
+![Map with Claim 4 as a reason for Claim 3.](/images/ch05/Ch5_Ex1_3_4.png){#fig-5-2-3-4 width=232px fig-alt="Argument map concluding: 3) George isn’t rational, supported by Claim 4 through Inference B: George is very emotional. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-2-3-4"}
+{{< include /outlines/ch05/Ch5_Ex1_3_4_list.md >}}
+:::
+
+Now, how are those parts of the argument related to each other? Claim 2,
+"Our college president should be as rational as possible," and Claim 3,
+"George isn't rational" have "rational" in common, so maybe they fit
+together like puzzle pieces, as dependent reasons. Let's see what
+follows from them.
+
+![Map with Claims 2 and 3 as dependent reasons for a conclusion not yet identified, shown as a question mark.](/images/ch05/Ch5_Ex1_2and3.png){#fig-5-2-2and3 width=464px fig-alt="Argument map with a question mark in place of the conclusion, supported by Claims 2 and 3 together through Inference C. Claim 2 is supported by Claim 1 through Inference A, and Claim 3 by Claim 4 through Inference B. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-2-2and3"}
+{{< include /outlines/ch05/Ch5_Ex1_2and3_list.md >}}
+:::
+
+Because the common concept is "rational," the left-over concept from
+Claim 2, "Our college president should be as rational as possible," is
+"our college president should," and the left-over concept from Claim 3,
+"George is not rational," is "George is not."
+
+The claim that would follow from these claims taken as dependent reasons
+is "Our college president should be not George," or, more naturally put,
+"George shouldn't be college president."
+
+![Map with Claims 2 and 3 as dependent reasons for "George shouldn't be college president."](/images/ch05/Ch5_Ex1.png){#fig-5-2-unstated width=464px fig-alt="Argument map concluding: George shouldn’t be college president, supported by Claims 2 and 3 together through Inference C. Claim 2 is supported by Claim 1 through Inference A, and Claim 3 by Claim 4 through Inference B. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-2-unstated"}
+{{< include /outlines/ch05/Ch5_Ex1_list.md >}}
+:::
+
+### Unstated Ultimate Conclusions
+
+"George shouldn't be college president," isn't stated in the argument,
+but it's surely what the argument is getting at. It's an unstated
+ultimate conclusion!
+
+Occasionally, authors do leave their conclusions unstated in this way.
+Sometimes, it's an accidental omission, but often it's an intentional
+decision. We'll talk more about the conditions under which you might
+want to leave your ultimate conclusion unstated when we discuss argument
+construction.
+
+Because we've identified the conclusions that follow from dependent
+reasons all along, supplying conclusions that aren't explicitly stated
+isn't anything very new.
+
+We'll give missing conclusions lowercase letters instead of numbers, as
+we did for missing premises.
+
+> "I heard that you're supporting George's candidacy to be the next
+> president of the college. (1) Our college president will be called
+> upon to make difficult decisions and so (2) \[our college president\]
+> should be as rational as possible. (3) George isn't rational. I know
+> this because (4) he's very emotional."
+
+![Map with the unstated ultimate conclusion, a, supported by Claims 2 and 3.](/images/ch05/Ch5_Ex1_a.png){#fig-5-2-a-1 width=464px fig-alt="Argument map concluding: a) George shouldn’t be college president, supported by Claims 2 and 3 together through Inference C. Claim 2 is supported by Claim 1 through Inference A, and Claim 3 by Claim 4 through Inference B. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-2-a-1"}
+{{< include /outlines/ch05/Ch5_Ex1_a_list.md >}}
+:::
+
+## Step 3 – Evaluating the Argument
+
+Now, how good is this argument?
+
+We've seen that if a claim or connection strikes us as confusing or
+incorrect, it's a good idea to start our evaluation there. So far, our
+critical attention has been captured by claims, but in this argument,
+Inference B might strike us as questionable.
+
+Because it's usually easier to spot problems with claims than with
+connections, let's evaluate Inference B by identifying the missing
+premise that it assumes.
+
+![Map with a question mark, b, as a missing premise for Inference B.](/images/ch05/Ch5_Ex1_Eval1.png){#fig-5-2-eval1 width=518px fig-alt="Argument map concluding: a) George shouldn’t be college president, supported by Claims 2 and 3 together through Inference C. Claim 2 is supported by Claim 1 through Inference A. Claim 3 is supported through Inference B by Claim 4 together with a missing premise, b, shown as a question mark. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-2-eval1"}
+{{< include /outlines/ch05/Ch5_Ex1_Eval1_list.md >}}
+:::
+
+As usual, we'll start with the "if… then…" sentence that takes
+Claim 4 (George is very emotional) as the front part and Claim 3 (George
+isn't rational) as the back part.
+
+-   "If George is very emotional then George isn't rational."
+
+Because the author probably has a more general claim in mind, let's
+replace "George" with a broader concept.
+
+-   "If someone is very emotional then that person isn't rational."
+
+And finally, if we want, we can express that claim more naturally.
+
+-   "People who are very emotional aren't rational."
+
+That gives us this map:
+
+> "I heard that you're supporting George's candidacy to be the next
+> president of the college. (1) Our college president will be called
+> upon to make difficult decisions and so (2) \[our college president\]
+> should be as rational as possible. (3) George isn't rational. I know
+> this because (4) he's very emotional."
+
+![Map with the missing premise b, "People who are very emotional aren't rational," as a dependent reason for Claim 3.](/images/ch05/Ch5_Ex1_Eval2.png){#fig-5-2-eval2 width=628px fig-alt="Argument map concluding: a) George shouldn’t be college president, supported by Claims 2 and 3 together through Inference C. Claim 2 is supported by Claim 1 through Inference A. Claim 3 is supported through Inference B by Claim 4 together with missing premise b: People who are very emotional aren’t rational. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-2-eval2"}
+{{< include /outlines/ch05/Ch5_Ex1_Eval2_list.md >}}
+:::
+
+What should we say of this unstated assumption? I think it's
+questionable. What does "very emotional" mean here?
+
+Although strong emotions do have the potential to disrupt logical
+processing, they can also provide us with useful information that helps
+us to reason better. Reacting angrily to an injustice, for example, can
+help us to understand that injustice in ways that we wouldn't have
+otherwise been able to grasp. Emotionally intelligent people are aware
+of their emotional reactions and able to utilize these reactions without
+being overwhelmed by them.
+
+Unless we know what the speaker means by "very emotional," it's hard to
+know what to make of the missing premise (or of Claim 4, for that
+matter).
+
+> "I heard that you're supporting George's candidacy to be the next
+> president of the college. (1) Our college president will be called
+> upon to make difficult decisions and so (2) \[our college president\]
+> should be as rational as possible. George isn't rational. I know this
+> because he's very emotional."
+
+![Evaluated map: missing premise b and Inference B are questionable.](/images/ch05/Ch5_Ex1_Eval3.png){#fig-5-2-eval3-1 width=631px fig-alt="Argument map concluding: a) George shouldn’t be college president, supported by Claims 2 and 3 together through Inference C. Claim 2 is supported by Claim 1 through Inference A. Claim 3 is supported through Inference B by Claim 4 together with missing premise b: People who are very emotional aren’t rational, evaluated as questionable. Inference B is evaluated as presupposing a questionable assumption. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-2-eval3-1"}
+{{< include /outlines/ch05/Ch5_Ex1_Eval3_list.md >}}
+:::
+
+Sometimes, it's more appropriate to note what questions need to be asked
+next than it is to decide if the argument, as it stands, is good or bad.
+
+## Summary of Example 1
+
+Example 1 presented us with this passage:
+
+> "I heard that you're supporting George's candidacy to be the next
+> president of the college. Our college president will be called upon to
+> make difficult decisions and so should be as rational as possible.
+> George isn't rational. I know this because he's very emotional."
+
+### Step 1 – Recognizing an Argument
+
+We decided that this passage does contain an argument.
+
+### Step 2 – Analyzing the Argument
+
+Because it was hard to find the ultimate conclusion, we decided to map
+the argument and see where we end up.
+
+Claims 2 and 3, taken together, led us to conclude that George shouldn't
+be college president—the argument's unstated ultimate conclusion.
+
+> "I heard that you're supporting George's candidacy to be the next
+> president of the college. (1) Our college president will be called
+> upon to make difficult decisions and so (2) \[our college president\]
+> should be as rational as possible. (3) George isn't rational. I know
+> this because (4) he's very emotional."
+
+![Map with the unstated ultimate conclusion, a, supported by Claims 2 and 3.](/images/ch05/Ch5_Ex1_a.png){#fig-5-2-a-2 width=464px fig-alt="Argument map concluding: a) George shouldn’t be college president, supported by Claims 2 and 3 together through Inference C. Claim 2 is supported by Claim 1 through Inference A, and Claim 3 by Claim 4 through Inference B. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-2-a-2"}
+{{< include /outlines/ch05/Ch5_Ex1_a_list.md >}}
+:::
+
+### Step 3 – Evaluating the Argument
+
+Inference B caught our attention and we decided to evaluate it with the
+Missing Premise Method.
+
+We saw that Inference B assumes the premise "People who are very
+emotional aren't rational." And because that premise is questionable,
+Inference B is questionable as well.
+
+> "I heard that you're supporting George's candidacy to be the next
+> president of the college. (1) Our college president will be called
+> upon to make difficult decisions and so (2) \[our college president\]
+> should be as rational as possible. George isn't rational. I know this
+> because he's very emotional."
+
+![Evaluated map: missing premise b and Inference B are questionable.](/images/ch05/Ch5_Ex1_Eval3.png){#fig-5-2-eval3-2 width=631px fig-alt="Argument map concluding: a) George shouldn’t be college president, supported by Claims 2 and 3 together through Inference C. Claim 2 is supported by Claim 1 through Inference A. Claim 3 is supported through Inference B by Claim 4 together with missing premise b: People who are very emotional aren’t rational, evaluated as questionable. Inference B is evaluated as presupposing a questionable assumption. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-2-eval3-2"}
+{{< include /outlines/ch05/Ch5_Ex1_Eval3_list.md >}}
+:::

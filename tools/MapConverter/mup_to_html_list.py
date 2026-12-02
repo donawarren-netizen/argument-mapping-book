@@ -77,12 +77,13 @@ def outline_to_markdown(outline):
     lines = []
     for entry in outline:
         text = MD_SPECIAL.sub(r"\\\1", entry["text"])
-        # "(1) ..." or "1. ..." at the start would be read as list numbering
-        # and the claim number dropped, so escape it.
+        # "(1) ...", "1. ..." or "a) ..." at the start would be read as list
+        # numbering and the claim number or letter dropped, so escape it.
         if text.startswith("("):
             text = "\\" + text
         else:
-            text = re.sub(r"^(\d+)([.)])", r"\1\\\2", text)
+            text = re.sub(r"^(\d+|[A-Za-z]|[ivxlcdm]+|[IVXLCDM]+)([.)])",
+                          r"\1\\\2", text)
         lines.append("    " * (entry["level"] - 1) + "- " + text)
     return "\n".join(lines) + "\n"
 

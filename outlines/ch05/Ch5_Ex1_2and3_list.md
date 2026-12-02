@@ -1,0 +1,8 @@
+- ? (conclusion not yet identified)
+    - Inference C
+        - 2\) Our college president should be as rational as possible.
+            - Inference A
+                - 1\) Our college president will be called upon to make difficult decisions. (Stopping Point)
+        - 3\) George isn’t rational.
+            - Inference B
+                - 4\) George is very emotional. (Stopping Point)
