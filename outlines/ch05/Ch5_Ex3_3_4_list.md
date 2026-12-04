@@ -1,0 +1,3 @@
+- 3\) George isn’t as emotional as he seems to be.
+    - Inference A
+        - 4\) George never sheds any tears when he cries. (Stopping Point)

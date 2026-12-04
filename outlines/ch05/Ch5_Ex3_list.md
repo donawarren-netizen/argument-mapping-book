@@ -1,0 +1,9 @@
+- 1\) We shouldn’t hire George.
+    - Inference C
+        - a\) George is trying to fool us.
+            - Inference B
+                - 2\) Either George is as emotional as he seems to be or he’s trying to fool us. (Stopping Point)
+                - 3\) George isn’t as emotional as he seems to be.
+                    - Inference A
+                        - 4\) George never sheds any tears when he cries. (Stopping Point)
+        - 5\) We shouldn’t hire someone who is trying to fool us. (Stopping Point)
