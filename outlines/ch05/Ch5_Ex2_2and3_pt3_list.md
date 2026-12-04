@@ -1,0 +1,4 @@
+- a\) If someone has deep emotional responses then they’ll be a good leader.
+    - Inference A
+        - 2\) If someone has deep emotional responses then they care about people. (Stopping Point)
+        - 3\) If someone cares about people then they’ll be a good leader. (Stopping Point)
