@@ -14,7 +14,7 @@ The ultimate conclusion is the first sentence, "We shouldn't hire George."
 
 > "(1) We shouldn't hire George. After all, either he's as emotional as he seems to be or he's trying to fool us. I don't think that he is as emotional as he seems to be, though, because he never sheds any tears when he cries. Clearly, we shouldn't hire someone who is trying to fool us."
 
-"After all" is a reason indicator expression, but because it is connected to the ultimate conclusion, we won't pay much attention to it. It does, however, show us that the following sentence, "Either \[George\] is as emotional as he seems to be or else he's trying to fool us," is part of the argument, and because we know that we can't divide around "or" we keep that sentence complete.
+"After all" is a reason indicator expression, but because it is connected to the ultimate conclusion, we won't pay much attention to it. It does, however, show us that the following sentence, "Either \[George\] is as emotional as he seems to be or he's trying to fool us," is part of the argument, and because we know that we can't divide around "or" we keep that sentence complete.
 
 > "(1) We shouldn't hire George. After all, (2) either he's as emotional as he seems to be or he's trying to fool us. I don't think that he is as emotional as he seems to be, though, because he never sheds any tears when he cries. Clearly, we shouldn't hire someone who is trying to fool us."
 
@@ -86,7 +86,7 @@ Inference B fits that pattern, so it's valid.
 {{< include /outlines/ch05/Ch5_Ex3_Eval_pt2_list.md >}}
 :::
 
-(By the way, at this point it's natural to think "No, that doesn't work because 'Opposite P' is the opposite of the *front* part and we know that the Fallacy of Negating the Antecedent is invalid." If you thought that, good for you! It means you're starting to see inference forms. But this inference is not, in fact, the Fallacy of Negating the Antecedent because the Fallacy of Negating the Antecedent uses an "if… then…" sentence and our inference uses an "or" sentence. If we're given an "or" sentence and then told the opposite of *either one* of the things "or"-ed, we can conclude the *other* thing "or"-ed. Fronts and backs don't matter for "or"s.)
+(By the way, at this point it's natural to think "No, that doesn't work because 'Opposite P' is the opposite of the *front* part and we know that the Fallacy of Denying the Antecedent is invalid." If you thought that, good for you! It means you're starting to see inference forms. But this inference is not, in fact, the Fallacy of Denying the Antecedent because the Fallacy of Denying the Antecedent uses an "if… then…" sentence and our inference uses an "or" sentence. If we're given an "or" sentence and then told the opposite of *either one* of the things "or"-ed, we can conclude the *other* thing "or"-ed. Fronts and backs don't matter for "or"s.)
 
 I think we can accept Claim 2 for the sake of discussion and turn our attention to Inference A. What about that inference? If someone accepts that George never sheds any tears when he cries, is it reasonable to conclude that George isn't as emotional as he seems? I don't think so. Some medical conditions and medications might interfere with tear production, so it's risky to conclude too much from their absence. Also, even if George is pretending to cry, it doesn't follow that he isn't as emotional as he's trying to project. People express their emotions in different ways. I'd say that Inference A is weak.
 
@@ -144,6 +144,8 @@ The final claim in the argument works with this missing subconclusion to support
 
 We decided that Inference C and Claim 5 are both fine.
 
+> "(1) We shouldn't hire George. After all, (2) either he's as emotional as he seems to be or he's trying to fool us. I don't think that he is as emotional as he seems to be, though, \[(3) George isn't as emotional as he seems to be\] because (4) he never sheds any tears when he cries. Clearly, (5) we shouldn't hire someone who is trying to fool us."
+
 ![Inference C is strong and Claim 5 is fine.](/images/ch05/Ch5_Ex3_Eval_pt1.png){#fig-5-4-eval1-2 width=599px fig-alt="Argument map concluding: 1) We shouldn’t hire George, supported through Inference C, evaluated as strong, by Claim ‘a’ together with Claim 5: We shouldn’t hire someone who is trying to fool us, evaluated as fine. Claim ‘a’, George is trying to fool us, is supported by Claims 2 and 3 together through Inference B. Claim 2: Either George is as emotional as he seems to be or he’s trying to fool us. Claim 3: George isn’t as emotional as he seems to be, which is supported through Inference A by Claim 4: George never sheds any tears when he cries. A full text description is provided."}
 
 ::: {.map-outline fig="fig-5-4-eval1-2"}
@@ -153,6 +155,8 @@ We decided that Inference C and Claim 5 are both fine.
 Inference B is an instance of a newly introduced valid inference form, the Disjunctive Syllogism:
 
 **Disjunctive Syllogism: P or Q. Opposite P. Therefore Q. / P or Q. Opposite Q. Therefore P.**
+
+> "(1) We shouldn't hire George. After all, (2) either he's as emotional as he seems to be or he's trying to fool us. I don't think that he is as emotional as he seems to be, though, \[(3) George isn't as emotional as he seems to be\] because (4) he never sheds any tears when he cries. Clearly, (5) we shouldn't hire someone who is trying to fool us."
 
 ![Inference B evaluated as Disjunctive Syllogism, valid, with the form of each claim marked.](/images/ch05/Ch5_Ex3_Eval_pt2.png){#fig-5-4-eval2-2 width=599px fig-alt="Argument map concluding: 1) We shouldn’t hire George, supported through Inference C, strong, by Claim ‘a’ together with Claim 5, which is fine. Claim ‘a’, George is trying to fool us, has the form Q. It is supported through Inference B, Disjunctive Syllogism, valid, by Claims 2 and 3. Claim 2, Either George is as emotional as he seems to be or he’s trying to fool us, has the form P or Q; Claim 3, George isn’t as emotional as he seems to be, has the form Opposite P. Claim 3 is supported through Inference A by Claim 4: George never sheds any tears when he cries. A full text description is provided."}
 
