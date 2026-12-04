@@ -61,6 +61,9 @@ base name), and any other images (e.g. flattened illustrations).
 - Match each map image to its outline by file name.
 - Capital C when the text refers to a specific claim in an argument ("Claim 2",
   "Claims 2 and 3"), in body text, captions and alt text (Dona, Nov 4).
+- Letters of missing (unstated) conclusions, ultimate or sub-, go in single
+  quotes in body text, captions and alt text ("Claim 'a'", "the unstated
+  subconclusion, 'a',"); missing premises don't (Dona, Dec 4).
 - Flag (don't silently fix) wording differences between the text and the maps,
   and anything Claude invented (captions, alt text, titles).
 
