@@ -1,6 +1,6 @@
 - 1\) George would be a good leader.
     - Inference B
-        - b\) George caress about people.
+        - b\) George cares about people.
             - Inference A
                 - 2\) If someone has deep emotional responses then they care about people. (Stopping Point)
                 - 4\) George has deep emotional responses. (Stopping Point)

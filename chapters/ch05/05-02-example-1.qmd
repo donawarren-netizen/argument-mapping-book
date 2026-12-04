@@ -108,7 +108,7 @@ we did for missing premises.
 > should be as rational as possible. (3) George isn't rational. I know
 > this because (4) he's very emotional."
 
-![Map with the unstated ultimate conclusion, a, supported by Claims 2 and 3.](/images/ch05/Ch5_Ex1_a.png){#fig-5-2-a-1 width=464px fig-alt="Argument map concluding: a) George shouldn’t be college president, supported by Claims 2 and 3 together through Inference C. Claim 2 is supported by Claim 1 through Inference A, and Claim 3 by Claim 4 through Inference B. A full text description is provided."}
+![Map with the unstated ultimate conclusion, 'a', supported by Claims 2 and 3.](/images/ch05/Ch5_Ex1_a.png){#fig-5-2-a-1 width=464px fig-alt="Argument map concluding: a) George shouldn’t be college president, supported by Claims 2 and 3 together through Inference C. Claim 2 is supported by Claim 1 through Inference A, and Claim 3 by Claim 4 through Inference B. A full text description is provided."}
 
 ::: {.map-outline fig="fig-5-2-a-1"}
 {{< include /outlines/ch05/Ch5_Ex1_a_list.md >}}
@@ -219,7 +219,7 @@ be college president—the argument's unstated ultimate conclusion.
 > should be as rational as possible. (3) George isn't rational. I know
 > this because (4) he's very emotional."
 
-![Map with the unstated ultimate conclusion, a, supported by Claims 2 and 3.](/images/ch05/Ch5_Ex1_a.png){#fig-5-2-a-2 width=464px fig-alt="Argument map concluding: a) George shouldn’t be college president, supported by Claims 2 and 3 together through Inference C. Claim 2 is supported by Claim 1 through Inference A, and Claim 3 by Claim 4 through Inference B. A full text description is provided."}
+![Map with the unstated ultimate conclusion, 'a', supported by Claims 2 and 3.](/images/ch05/Ch5_Ex1_a.png){#fig-5-2-a-2 width=464px fig-alt="Argument map concluding: a) George shouldn’t be college president, supported by Claims 2 and 3 together through Inference C. Claim 2 is supported by Claim 1 through Inference A, and Claim 3 by Claim 4 through Inference B. A full text description is provided."}
 
 ::: {.map-outline fig="fig-5-2-a-2"}
 {{< include /outlines/ch05/Ch5_Ex1_a_list.md >}}

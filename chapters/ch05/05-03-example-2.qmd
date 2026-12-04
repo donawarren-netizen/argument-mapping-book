@@ -48,7 +48,7 @@ Just like authors occasionally leave their ultimate conclusions unstated, they s
 
 > "(2) If someone has deep emotional responses then they care about people. (3) If someone cares about people then they'll be a good leader. George has deep emotional responses, so obviously (1) he'd be a good leader."
 
-![Map with the unstated subconclusion, a, supported by Claims 2 and 3.](/images/ch05/Ch5_Ex2_2and3_pt3.png){#fig-5-3-a-1 width=431px fig-alt="Argument map concluding: a) If someone has deep emotional responses then they’ll be a good leader, supported by Claims 2 and 3 together through Inference A. Claim 2: If someone has deep emotional responses then they care about people. Claim 3: If someone cares about people then they’ll be a good leader. A full text description is provided."}
+![Map with the unstated subconclusion, 'a', supported by Claims 2 and 3.](/images/ch05/Ch5_Ex2_2and3_pt3.png){#fig-5-3-a-1 width=431px fig-alt="Argument map concluding: a) If someone has deep emotional responses then they’ll be a good leader, supported by Claims 2 and 3 together through Inference A. Claim 2: If someone has deep emotional responses then they care about people. Claim 3: If someone cares about people then they’ll be a good leader. A full text description is provided."}
 
 ::: {.map-outline fig="fig-5-3-a-1"}
 {{< include /outlines/ch05/Ch5_Ex2_2and3_pt3_list.md >}}
@@ -58,7 +58,7 @@ The next claim in this argument is "George has deep emotional responses." It's p
 
 > "(2) If someone has deep emotional responses then they care about people. (3) If someone cares about people then they'll be a good leader. (4) George has deep emotional responses, so obviously (1) he'd be a good leader."
 
-![Map with the unstated subconclusion, a, supported by Claims 2 and 3.](/images/ch05/Ch5_Ex2_2and3_pt3.png){#fig-5-3-a-2 width=431px fig-alt="Argument map concluding: a) If someone has deep emotional responses then they’ll be a good leader, supported by Claims 2 and 3 together through Inference A. Claim 2: If someone has deep emotional responses then they care about people. Claim 3: If someone cares about people then they’ll be a good leader. A full text description is provided."}
+![Map with the unstated subconclusion, 'a', supported by Claims 2 and 3.](/images/ch05/Ch5_Ex2_2and3_pt3.png){#fig-5-3-a-2 width=431px fig-alt="Argument map concluding: a) If someone has deep emotional responses then they’ll be a good leader, supported by Claims 2 and 3 together through Inference A. Claim 2: If someone has deep emotional responses then they care about people. Claim 3: If someone cares about people then they’ll be a good leader. A full text description is provided."}
 
 ::: {.map-outline fig="fig-5-3-a-2"}
 {{< include /outlines/ch05/Ch5_Ex2_2and3_pt3_list.md >}}
@@ -66,7 +66,7 @@ The next claim in this argument is "George has deep emotional responses." It's p
 
 Claim 4 has the same "emotional responses" theme as the part of the argument that we've already mapped, so it's probably not a new line of reasoning. I don't see how Claim 4 follows from Claim 'a' or supports Claim 'a,' so it's likely that Claim 4 works with Claim 'a' as a dependent reason. Let's see what follows if Claims 'a' and 4 are combined in this way.
 
-![Map with Claim a and Claim 4 as dependent reasons for a conclusion not yet identified, shown as a question mark.](/images/ch05/Ch5_Ex2_4_pt1.png){#fig-5-3-4-q width=528px fig-alt="Argument map with a question mark in place of the conclusion, supported through Inference B by Claim a together with Claim 4: George has deep emotional responses. Claim a, If someone has deep emotional responses then they’ll be a good leader, is supported by Claims 2 and 3 together through Inference A. A full text description is provided."}
+![Map with Claim 'a' and Claim 4 as dependent reasons for a conclusion not yet identified, shown as a question mark.](/images/ch05/Ch5_Ex2_4_pt1.png){#fig-5-3-4-q width=528px fig-alt="Argument map with a question mark in place of the conclusion, supported through Inference B by Claim ‘a’ together with Claim 4: George has deep emotional responses. Claim ‘a’, If someone has deep emotional responses then they’ll be a good leader, is supported by Claims 2 and 3 together through Inference A. A full text description is provided."}
 
 ::: {.map-outline fig="fig-5-3-4-q"}
 {{< include /outlines/ch05/Ch5_Ex2_4_pt1_list.md >}}
@@ -74,7 +74,7 @@ Claim 4 has the same "emotional responses" theme as the part of the argument tha
 
 Claims 'a' and 4 have in common the idea of having deep emotional responses. The left-over concept from Claim 'a' is "they'll be a good leader" and the left-over concept from Claim 4 is "George." Putting those concepts together, we get "George will be a good leader."
 
-![Map with Claim a and Claim 4 as dependent reasons for "George will be a good leader."](/images/ch05/Ch5_Ex2_4_pt2.png){#fig-5-3-4-will width=528px fig-alt="Argument map concluding: George will be a good leader, supported through Inference B by Claim a together with Claim 4: George has deep emotional responses. Claim a, If someone has deep emotional responses then they’ll be a good leader, is supported by Claims 2 and 3 together through Inference A. A full text description is provided."}
+![Map with Claim 'a' and Claim 4 as dependent reasons for "George will be a good leader."](/images/ch05/Ch5_Ex2_4_pt2.png){#fig-5-3-4-will width=528px fig-alt="Argument map concluding: George will be a good leader, supported through Inference B by Claim ‘a’ together with Claim 4: George has deep emotional responses. Claim ‘a’, If someone has deep emotional responses then they’ll be a good leader, is supported by Claims 2 and 3 together through Inference A. A full text description is provided."}
 
 ::: {.map-outline fig="fig-5-3-4-will"}
 {{< include /outlines/ch05/Ch5_Ex2_4_pt2_list.md >}}
@@ -84,7 +84,7 @@ Claims 'a' and 4 have in common the idea of having deep emotional responses. The
 
 > "(2) If someone has deep emotional responses then they care about people. (3) If someone cares about people then they'll be a good leader. (4) George has deep emotional responses, so obviously (1) he'd be a good leader."
 
-![The completed map, with Claim a and Claim 4 as dependent reasons for Claim 1.](/images/ch05/Ch5_Ex2_4_pt3.png){#fig-5-3-full-1 width=528px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B by Claim a together with Claim 4: George has deep emotional responses. Claim a, If someone has deep emotional responses then they’ll be a good leader, is supported by Claims 2 and 3 together through Inference A. A full text description is provided."}
+![The completed map, with Claim 'a' and Claim 4 as dependent reasons for Claim 1.](/images/ch05/Ch5_Ex2_4_pt3.png){#fig-5-3-full-1 width=528px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B by Claim ‘a’ together with Claim 4: George has deep emotional responses. Claim ‘a’, If someone has deep emotional responses then they’ll be a good leader, is supported by Claims 2 and 3 together through Inference A. A full text description is provided."}
 
 ::: {.map-outline fig="fig-5-3-full-1"}
 {{< include /outlines/ch05/Ch5_Ex2_4_pt3_list.md >}}
@@ -94,9 +94,9 @@ A quick note before we continue: Is this the only way that we could have added a
 
 > "(2) If someone has deep emotional responses then they care about people. (3) If someone cares about people then they'll be a good leader. (4) George has deep emotional responses, so obviously (1) he'd be a good leader."
 
-![Another way to map the argument: a missing subconclusion, b, drawn from Claims 2 and 4.](/images/ch05/Ch5_Ex2_alternate.png){#fig-5-3-alternate-1 width=518px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B by Claim b together with Claim 3: If someone cares about people then they’ll be a good leader. Claim b, George caress about people, is supported through Inference A by Claim 2, If someone has deep emotional responses then they care about people, together with Claim 4, George has deep emotional responses. A full text description is provided."}
+![Another way to map the argument: a missing subconclusion, 'b', drawn from Claims 2 and 4.](/images/ch05/Ch5_Ex2_alternate.png){#fig-5-3-alternate width=518px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B by Claim ‘b’ together with Claim 3: If someone cares about people then they’ll be a good leader. Claim ‘b’, George cares about people, is supported through Inference A by Claim 2, If someone has deep emotional responses then they care about people, together with Claim 4, George has deep emotional responses. A full text description is provided."}
 
-::: {.map-outline fig="fig-5-3-alternate-1"}
+::: {.map-outline fig="fig-5-3-alternate"}
 {{< include /outlines/ch05/Ch5_Ex2_alternate_list.md >}}
 :::
 
@@ -110,7 +110,7 @@ Now that we have this argument mapped, we can evaluate it. Let's start at the to
 
 > "(2) If someone has deep emotional responses then they care about people. (3) If someone cares about people then they'll be a good leader. (4) George has deep emotional responses, so obviously (1) he'd be a good leader."
 
-![The completed map, with Claim a and Claim 4 as dependent reasons for Claim 1.](/images/ch05/Ch5_Ex2_4_pt3.png){#fig-5-3-full-2 width=528px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B by Claim a together with Claim 4: George has deep emotional responses. Claim a, If someone has deep emotional responses then they’ll be a good leader, is supported by Claims 2 and 3 together through Inference A. A full text description is provided."}
+![The completed map, with Claim 'a' and Claim 4 as dependent reasons for Claim 1.](/images/ch05/Ch5_Ex2_4_pt3.png){#fig-5-3-full-2 width=528px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B by Claim ‘a’ together with Claim 4: George has deep emotional responses. Claim ‘a’, If someone has deep emotional responses then they’ll be a good leader, is supported by Claims 2 and 3 together through Inference A. A full text description is provided."}
 
 ::: {.map-outline fig="fig-5-3-full-2"}
 {{< include /outlines/ch05/Ch5_Ex2_4_pt3_list.md >}}
@@ -118,7 +118,7 @@ Now that we have this argument mapped, we can evaluate it. Let's start at the to
 
 Did you notice that Inference B might be an inference form? Claim 'a' is an "if… then…" sentence. Looking at Claim 4, we can see that it's the front part of the "if… then…" sentence, and looking at Claim 1, we can see that it's the back part of the "if… then…" sentence. Inference B is *Modus Ponens,* "If P then Q. P. Therefore Q." And *Modus Ponens* is valid, so Inference B is perfect!
 
-![Inference B evaluated as Modus Ponens, valid.](/images/ch05/Ch5_Ex2_Eval_pt1.png){#fig-5-3-eval1 width=528px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B by Claim a together with Claim 4: George has deep emotional responses. Inference B is evaluated as Modus Ponens, valid. Claim a, If someone has deep emotional responses then they’ll be a good leader, is supported by Claims 2 and 3 together through Inference A. A full text description is provided."}
+![Inference B evaluated as Modus Ponens, valid.](/images/ch05/Ch5_Ex2_Eval_pt1.png){#fig-5-3-eval1 width=528px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B by Claim ‘a’ together with Claim 4: George has deep emotional responses. Inference B is evaluated as Modus Ponens, valid. Claim ‘a’, If someone has deep emotional responses then they’ll be a good leader, is supported by Claims 2 and 3 together through Inference A. A full text description is provided."}
 
 ::: {.map-outline fig="fig-5-3-eval1"}
 {{< include /outlines/ch05/Ch5_Ex2_Eval_pt1_list.md >}}
@@ -126,7 +126,7 @@ Did you notice that Inference B might be an inference form? Claim 'a' is an "if�
 
 We can assume that Premise 4 is true, and I think it could be accepted by someone who doesn't already accept the ultimate conclusion. Premise 4 is fine.
 
-![Inference B is Modus Ponens, valid, and Premise 4 is fine.](/images/ch05/Ch5_Ex2_Eval_pt2.png){#fig-5-3-eval2-1 width=528px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B by Claim a together with Claim 4: George has deep emotional responses, evaluated as fine. Inference B is evaluated as Modus Ponens, valid. Claim a, If someone has deep emotional responses then they’ll be a good leader, is supported by Claims 2 and 3 together through Inference A. A full text description is provided."}
+![Inference B is Modus Ponens, valid, and Premise 4 is fine.](/images/ch05/Ch5_Ex2_Eval_pt2.png){#fig-5-3-eval2-1 width=528px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B by Claim ‘a’ together with Claim 4: George has deep emotional responses, evaluated as fine. Inference B is evaluated as Modus Ponens, valid. Claim ‘a’, If someone has deep emotional responses then they’ll be a good leader, is supported by Claims 2 and 3 together through Inference A. A full text description is provided."}
 
 ::: {.map-outline fig="fig-5-3-eval2-1"}
 {{< include /outlines/ch05/Ch5_Ex2_Eval_pt2_list.md >}}
@@ -145,7 +145,7 @@ How likely will Gully be to accept, on this basis, the conclusion of Inference A
 
 -   "If someone has deep emotional responses then they'll be a good leader." (Claim 'a')
 
-I think Gully would be absolutely likely! Inference A is valid. Not only is Inference A valid, but it also fits a form that's fairly common and worth learning. So what is the form of Inference A?
+I think Gully would be absolutely likely to accept the conclusion of the inference! Inference A is valid. Not only is Inference A valid, but it also fits a form that's fairly common and worth learning. So what is the form of Inference A?
 
 The first thing we might notice is that Claims 2 and 3 are both "if… then…" statements and that the back part of Claim 2 is the same as the front part of Claim 3. When we snap these claims together at their shared concepts, we get another "if… then…" claim that has the front part of Claim 2 and the back part of Claim 3.
 
@@ -153,7 +153,7 @@ This inference form is called the **"Hypothetical Syllogism"** because "if… th
 
 > "(2) If someone has deep emotional responses then they care about people. (3) If someone cares about people then they'll be a good leader. (4) George has deep emotional responses, so obviously (1) he'd be a good leader."
 
-![Inference A evaluated as Hypothetical Syllogism, valid, with the form of each claim marked.](/images/ch05/Ch5_Ex2_Eval_pt3.png){#fig-5-3-eval3-1 width=535px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B, Modus Ponens, valid, by Claim a together with Claim 4, which is fine. Claim a, If someone has deep emotional responses then they’ll be a good leader, has the form If P then R. It is supported through Inference A, Hypothetical Syllogism, valid, by Claims 2 and 3. Claim 2, If someone has deep emotional responses then they care about people, has the form If P then Q; Claim 3, If someone cares about people then they’ll be a good leader, has the form If Q then R. A full text description is provided."}
+![Inference A evaluated as Hypothetical Syllogism, valid, with the form of each claim marked.](/images/ch05/Ch5_Ex2_Eval_pt3.png){#fig-5-3-eval3-1 width=535px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B, Modus Ponens, valid, by Claim ‘a’ together with Claim 4, which is fine. Claim ‘a’, If someone has deep emotional responses then they’ll be a good leader, has the form If P then R. It is supported through Inference A, Hypothetical Syllogism, valid, by Claims 2 and 3. Claim 2, If someone has deep emotional responses then they care about people, has the form If P then Q; Claim 3, If someone cares about people then they’ll be a good leader, has the form If Q then R. A full text description is provided."}
 
 ::: {.map-outline fig="fig-5-3-eval3-1"}
 {{< include /outlines/ch05/Ch5_Ex2_Eval_pt3_list.md >}}
@@ -171,7 +171,7 @@ So far, we've evaluated our way down to Claims 2 and 3. What should we say about
 
 > "(2) If someone has deep emotional responses then they care about people. (3) If someone cares about people then they'll be a good leader. (4) George has deep emotional responses, so obviously (1) he'd be a good leader."
 
-![Inference A evaluated as Hypothetical Syllogism, valid, with the form of each claim marked.](/images/ch05/Ch5_Ex2_Eval_pt3.png){#fig-5-3-eval3-2 width=535px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B, Modus Ponens, valid, by Claim a together with Claim 4, which is fine. Claim a, If someone has deep emotional responses then they’ll be a good leader, has the form If P then R. It is supported through Inference A, Hypothetical Syllogism, valid, by Claims 2 and 3. Claim 2, If someone has deep emotional responses then they care about people, has the form If P then Q; Claim 3, If someone cares about people then they’ll be a good leader, has the form If Q then R. A full text description is provided."}
+![Inference A evaluated as Hypothetical Syllogism, valid, with the form of each claim marked.](/images/ch05/Ch5_Ex2_Eval_pt3.png){#fig-5-3-eval3-2 width=535px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B, Modus Ponens, valid, by Claim ‘a’ together with Claim 4, which is fine. Claim ‘a’, If someone has deep emotional responses then they’ll be a good leader, has the form If P then R. It is supported through Inference A, Hypothetical Syllogism, valid, by Claims 2 and 3. Claim 2, If someone has deep emotional responses then they care about people, has the form If P then Q; Claim 3, If someone cares about people then they’ll be a good leader, has the form If Q then R. A full text description is provided."}
 
 ::: {.map-outline fig="fig-5-3-eval3-2"}
 {{< include /outlines/ch05/Ch5_Ex2_Eval_pt3_list.md >}}
@@ -181,7 +181,7 @@ I think we would be wise to doubt Claims 2 and 3. Mightn't someone have deep emo
 
 > "(2) If someone has deep emotional responses then they care about people. (3) If someone cares about people then they'll be a good leader. (4) George has deep emotional responses, so obviously (1) he'd be a good leader."
 
-![Evaluated map: Claims 2 and 3 are quite possibly false.](/images/ch05/Ch5_Ex2_Eval_pt4.png){#fig-5-3-eval4-1 width=535px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B, Modus Ponens, valid, by Claim a together with Claim 4, which is fine. Claim a, If someone has deep emotional responses then they’ll be a good leader, is supported through Inference A, Hypothetical Syllogism, valid, by Claims 2 and 3. Claim 2, If someone has deep emotional responses then they care about people, and Claim 3, If someone cares about people then they’ll be a good leader, are each evaluated as quite possibly false. A full text description is provided."}
+![Evaluated map: Claims 2 and 3 are quite possibly false.](/images/ch05/Ch5_Ex2_Eval_pt4.png){#fig-5-3-eval4-1 width=535px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B, Modus Ponens, valid, by Claim ‘a’ together with Claim 4, which is fine. Claim ‘a’, If someone has deep emotional responses then they’ll be a good leader, is supported through Inference A, Hypothetical Syllogism, valid, by Claims 2 and 3. Claim 2, If someone has deep emotional responses then they care about people, and Claim 3, If someone cares about people then they’ll be a good leader, are each evaluated as quite possibly false. A full text description is provided."}
 
 ::: {.map-outline fig="fig-5-3-eval4-1"}
 {{< include /outlines/ch05/Ch5_Ex2_Eval_pt4_list.md >}}
@@ -209,7 +209,7 @@ The argument, however, doesn't explicitly state that if someone has deep emotion
 
 > "(2) If someone has deep emotional responses then they care about people. (3) If someone cares about people then they'll be a good leader. George has deep emotional responses, so obviously (1) he'd be a good leader."
 
-![Map with the unstated subconclusion, a, supported by Claims 2 and 3.](/images/ch05/Ch5_Ex2_2and3_pt3.png){#fig-5-3-a-3 width=431px fig-alt="Argument map concluding: a) If someone has deep emotional responses then they’ll be a good leader, supported by Claims 2 and 3 together through Inference A. Claim 2: If someone has deep emotional responses then they care about people. Claim 3: If someone cares about people then they’ll be a good leader. A full text description is provided."}
+![Map with the unstated subconclusion, 'a', supported by Claims 2 and 3.](/images/ch05/Ch5_Ex2_2and3_pt3.png){#fig-5-3-a-3 width=431px fig-alt="Argument map concluding: a) If someone has deep emotional responses then they’ll be a good leader, supported by Claims 2 and 3 together through Inference A. Claim 2: If someone has deep emotional responses then they care about people. Claim 3: If someone cares about people then they’ll be a good leader. A full text description is provided."}
 
 ::: {.map-outline fig="fig-5-3-a-3"}
 {{< include /outlines/ch05/Ch5_Ex2_2and3_pt3_list.md >}}
@@ -219,17 +219,17 @@ The next important claim was "George has deep emotional responses." We decided t
 
 > "(2) If someone has deep emotional responses then they care about people. (3) If someone cares about people then they'll be a good leader. (4) George has deep emotional responses, so obviously (1) he'd be a good leader."
 
-![Another way to map the argument: a missing subconclusion, b, drawn from Claims 2 and 4.](/images/ch05/Ch5_Ex2_alternate.png){#fig-5-3-alternate-2 width=518px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B by Claim b together with Claim 3: If someone cares about people then they’ll be a good leader. Claim b, George caress about people, is supported through Inference A by Claim 2, If someone has deep emotional responses then they care about people, together with Claim 4, George has deep emotional responses. A full text description is provided."}
+![The completed map, with Claim 'a' and Claim 4 as dependent reasons for Claim 1.](/images/ch05/Ch5_Ex2_4_pt3.png){#fig-5-3-full-3 width=528px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B by Claim ‘a’ together with Claim 4: George has deep emotional responses. Claim ‘a’, If someone has deep emotional responses then they’ll be a good leader, is supported by Claims 2 and 3 together through Inference A. A full text description is provided."}
 
-::: {.map-outline fig="fig-5-3-alternate-2"}
-{{< include /outlines/ch05/Ch5_Ex2_alternate_list.md >}}
+::: {.map-outline fig="fig-5-3-full-3"}
+{{< include /outlines/ch05/Ch5_Ex2_4_pt3_list.md >}}
 :::
 
 ### Step 3 – Evaluating the Argument
 
 We noted that Inference B is *Modus Ponens* and we granted the argument Premise 4.
 
-![Inference B is Modus Ponens, valid, and Premise 4 is fine.](/images/ch05/Ch5_Ex2_Eval_pt2.png){#fig-5-3-eval2-2 width=528px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B by Claim a together with Claim 4: George has deep emotional responses, evaluated as fine. Inference B is evaluated as Modus Ponens, valid. Claim a, If someone has deep emotional responses then they’ll be a good leader, is supported by Claims 2 and 3 together through Inference A. A full text description is provided."}
+![Inference B is Modus Ponens, valid, and Premise 4 is fine.](/images/ch05/Ch5_Ex2_Eval_pt2.png){#fig-5-3-eval2-2 width=528px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B by Claim ‘a’ together with Claim 4: George has deep emotional responses, evaluated as fine. Inference B is evaluated as Modus Ponens, valid. Claim ‘a’, If someone has deep emotional responses then they’ll be a good leader, is supported by Claims 2 and 3 together through Inference A. A full text description is provided."}
 
 ::: {.map-outline fig="fig-5-3-eval2-2"}
 {{< include /outlines/ch05/Ch5_Ex2_Eval_pt2_list.md >}}
@@ -237,7 +237,7 @@ We noted that Inference B is *Modus Ponens* and we granted the argument Premise 
 
 Inference A illustrated a new valid inference form – **Hypothetical Syllogism** ("If P then Q. If Q then R. Therefore if P then R") – so it's perfect.
 
-![Inference A evaluated as Hypothetical Syllogism, valid, with the form of each claim marked.](/images/ch05/Ch5_Ex2_Eval_pt3.png){#fig-5-3-eval3-3 width=535px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B, Modus Ponens, valid, by Claim a together with Claim 4, which is fine. Claim a, If someone has deep emotional responses then they’ll be a good leader, has the form If P then R. It is supported through Inference A, Hypothetical Syllogism, valid, by Claims 2 and 3. Claim 2, If someone has deep emotional responses then they care about people, has the form If P then Q; Claim 3, If someone cares about people then they’ll be a good leader, has the form If Q then R. A full text description is provided."}
+![Inference A evaluated as Hypothetical Syllogism, valid, with the form of each claim marked.](/images/ch05/Ch5_Ex2_Eval_pt3.png){#fig-5-3-eval3-3 width=535px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B, Modus Ponens, valid, by Claim ‘a’ together with Claim 4, which is fine. Claim ‘a’, If someone has deep emotional responses then they’ll be a good leader, has the form If P then R. It is supported through Inference A, Hypothetical Syllogism, valid, by Claims 2 and 3. Claim 2, If someone has deep emotional responses then they care about people, has the form If P then Q; Claim 3, If someone cares about people then they’ll be a good leader, has the form If Q then R. A full text description is provided."}
 
 ::: {.map-outline fig="fig-5-3-eval3-3"}
 {{< include /outlines/ch05/Ch5_Ex2_Eval_pt3_list.md >}}
@@ -247,7 +247,7 @@ Claims 2 and 3, however, are open to challenge, so the argument as a whole is to
 
 > "(2) If someone has deep emotional responses then they care about people. (3) If someone cares about people then they'll be a good leader. (4) George has deep emotional responses, so obviously (1) he'd be a good leader."
 
-![Evaluated map: Claims 2 and 3 are quite possibly false.](/images/ch05/Ch5_Ex2_Eval_pt4.png){#fig-5-3-eval4-2 width=535px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B, Modus Ponens, valid, by Claim a together with Claim 4, which is fine. Claim a, If someone has deep emotional responses then they’ll be a good leader, is supported through Inference A, Hypothetical Syllogism, valid, by Claims 2 and 3. Claim 2, If someone has deep emotional responses then they care about people, and Claim 3, If someone cares about people then they’ll be a good leader, are each evaluated as quite possibly false. A full text description is provided."}
+![Evaluated map: Claims 2 and 3 are quite possibly false.](/images/ch05/Ch5_Ex2_Eval_pt4.png){#fig-5-3-eval4-2 width=535px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B, Modus Ponens, valid, by Claim ‘a’ together with Claim 4, which is fine. Claim ‘a’, If someone has deep emotional responses then they’ll be a good leader, is supported through Inference A, Hypothetical Syllogism, valid, by Claims 2 and 3. Claim 2, If someone has deep emotional responses then they care about people, and Claim 3, If someone cares about people then they’ll be a good leader, are each evaluated as quite possibly false. A full text description is provided."}
 
 ::: {.map-outline fig="fig-5-3-eval4-2"}
 {{< include /outlines/ch05/Ch5_Ex2_Eval_pt4_list.md >}}
