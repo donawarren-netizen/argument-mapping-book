@@ -1,5 +1,7 @@
 # Chapter 4 conversion notes
 
+Entries written before Dec 4 use the old section numbers (introduction N.1, Example 1 N.2, …). On Dec 4 the whole book was renumbered (Dona): introductions are N.0, Example k is N.k, and Constructing Arguments and the Handbook moved down one; see the end of textbook-platform-plan.md.
+
 ## 4.1 Introduction (Nov 24)
 - New part "Chapter 4: Arguments with Independent Reasons" between Chapters 3 and 5. No renumbering needed. The Word document had no chapter title; the part name is Claude's, modeled on "Chapter 3: Arguments with Dependent Reasons" (flagged to Dona).
 - What you'll learn: recognizing arguments without inference indicator expressions; multiple sentences conveying the same claim; mapping, evaluating (inference forms) and constructing arguments with independent reasons. Then the boulder pictures for Chapters 1–3 and the new "multiple routes" picture introducing independent reasons.

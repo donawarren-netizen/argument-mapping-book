@@ -1,0 +1,229 @@
+# 4.6 Example 6
+
+## Step 1 – Recognizing an Argument
+
+Let's take a look at one more passage. Does it contain an argument? Is it trying to convince us that something is true?
+
+> "I think it's pretty clear that cultural relativism is wrong. After all, we can correctly criticize another culture's ethics. Weren't we correct to criticize Nazi Germany? The apartheid of South Africa? According to cultural relativism, though, whatever a culture says is ethically right *is* ethically right for that culture so if cultural relativism is right then we can never correctly criticize another culture's ethical stance. Consequently, cultural relativism must be wrong. Furthermore, we can correctly criticize the ethical stance of our own culture, too. Americans before the Civil War were correct when they criticized the practice of slavery. Americans before the passage of the 19^th^ amendment were correct when they criticized women's inability to vote. But, as we've seen, according to cultural relativism, whatever a culture says is ethically right *is* ethically right for that culture so if cultural relativism is right then we can never correctly criticize our own culture's ethical stance either."
+
+This certainly looks like an argument to me, so let's analyze it!
+
+## Step 2 – Analyzing the Argument
+
+As always, we'll start by identifying the ultimate conclusion. In this case, it's "cultural relativism is wrong."
+
+> "I think it's pretty clear that (1) cultural relativism is wrong. After all, we can correctly criticize another culture's ethics. Weren't we correct to criticize Nazi Germany? The apartheid of South Africa? According to cultural relativism, though, whatever a culture says is ethically right *is* ethically right for that culture so if cultural relativism is right then we can never correctly criticize another culture's ethical stance. Consequently, cultural relativism must be wrong. Furthermore, we can correctly criticize the ethical stance of our own culture, too. Americans before the Civil War were correct when they criticized the practice of slavery. Americans before the passage of the 19^th^ amendment were correct when they criticized women's inability to vote. But, as we've seen, according to cultural relativism, whatever a culture says is ethically right *is* ethically right for that culture so if cultural relativism is right then we can never correctly criticize our own culture's ethical stance either."
+
+The next sentence gives us an important claim. It starts with the reason indicator "after all," too. That's good to notice but we won't address that inference right now because it's connected to the ultimate conclusion. Instead, we'll look for the next important claim.
+
+> "I think it's pretty clear that (1) cultural relativism is wrong. **After all**, (2) we can correctly criticize another culture's ethics. Weren't we correct to criticize Nazi Germany? The apartheid of South Africa? According to cultural relativism, though, whatever a culture says is ethically right *is* ethically right for that culture so if cultural relativism is right then we can never correctly criticize another culture's ethical stance. Consequently, cultural relativism must be wrong. Furthermore, we can correctly criticize the ethical stance of our own culture, too. Americans before the Civil War were correct when they criticized the practice of slavery. Americans before the passage of the 19^th^ amendment were correct when they criticized women's inability to vote. But, as we've seen, according to cultural relativism, whatever a culture says is ethically right *is* ethically right for that culture so if cultural relativism is right then we can never correctly criticize our own culture's ethical stance either."
+
+Reading the next two sentences, I see them as statement questions that convey the claims "We were correct to criticize Nazi Germany" and "We were correct to criticize the apartheid of South Africa," respectively.
+
+It looks like these claims are being offered in support of Claim 2, and because even *one* instance of a correct criticism would be enough to establish that we can correctly criticize, let's take Claims 3 and 4 as independent reasons in support of Claim 2.
+
+> "I think it's pretty clear that (1) cultural relativism is wrong. After all, (2) we can correctly criticize another culture's ethics. Weren't we correct to criticize Nazi Germany? \[(3) We were correct to criticize Nazi Germany.\] The apartheid of South Africa? \[(4) We were correct to criticize the apartheid of South Africa.\] According to cultural relativism, though, whatever a culture says is ethically right *is* ethically right for that culture so if cultural relativism is right then we can never correctly criticize another culture's ethical stance. Consequently, cultural relativism must be wrong. Furthermore, we can correctly criticize the ethical stance of our own culture, too. Americans before the Civil War were correct when they criticized the practice of slavery. Americans before the passage of the 19^th^ amendment were correct when they criticized women's inability to vote. But, as we've seen, according to cultural relativism, whatever a culture says is ethically right *is* ethically right for that culture so if cultural relativism is right then we can never correctly criticize our own culture's ethical stance either."
+
+![Map with Claims 3 and 4 as independent reasons for Claim 2.](/images/ch04/Ch4_Ex6_2_3_4.png){#fig-4-6-2-3-4-1 width=407px fig-alt="Argument map concluding: 2) We can correctly criticize another culture’s ethics, supported, separately, by Claim 3 through Inference A: We were correct to criticize Nazi Germany, and by Claim 4 through Inference B: We were correct to criticize the apartheid of South Africa. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-2-3-4-1"}
+{{< include /outlines/ch04/Ch4_Ex6_2_3_4_list.md >}}
+:::
+
+(Note that independent reasons aren't restricted to the ultimate conclusion. Just like dependent reasons can support subconclusions, independent reasons can support subconclusions, too.)
+
+The next sentence contains two claims connected with the conclusion indicator "so," so let's map that part of the argument right away.
+
+> "I think it's pretty clear that (1) cultural relativism is wrong. After all, (2) we can correctly criticize another culture's ethics. Weren't we correct to criticize Nazi Germany? \[(3) We were correct to criticize Nazi Germany.\] The apartheid of South Africa? \[(4) We were correct to criticize the apartheid of South Africa.\] (5) According to cultural relativism, though, whatever a culture says is ethically right *is* ethically right for that culture **so** (6) if cultural relativism is right then we can never correctly criticize another culture's ethical stance. Consequently, cultural relativism must be wrong. Furthermore, we can correctly criticize the ethical stance of our own culture, too. Americans before the Civil War were correct when they criticized the practice of slavery. Americans before the passage of the 19^th^ amendment were correct when they criticized women's inability to vote. But, as we've seen, according to cultural relativism, whatever a culture says is ethically right *is* ethically right for that culture so if cultural relativism is right then we can never correctly criticize our own culture's ethical stance either."
+
+![Map with Claim 5 as a reason for Claim 6.](/images/ch04/Ch4_Ex6_5_6.png){#fig-4-6-5-6-1 width=246px fig-alt="Argument map concluding: 6) If cultural relativism is right then we can never correctly criticize another culture’s ethical stance, supported by Claim 5 through Inference C: According to cultural relativism, whatever a culture says is ethically right is ethically right for that culture. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-5-6-1"}
+{{< include /outlines/ch04/Ch4_Ex6_5_6_list.md >}}
+:::
+
+### Keeping the Attribution
+
+Here's a quick question before we ask how those two parts of the argument are related to each other: When we identified the ultimate conclusion in the first sentence, we didn't include the "I think it's pretty clear that." So, instead of taking Claim 5 to be "*According to cultural relativism,* whatever a culture says is ethically right is ethically right for that culture," couldn't we just take Claim 5 to be "Whatever a culture says is ethically right *is* ethically right for that culture"?
+
+No. It's *very* important that we preserve the attribution in Claim 5 because the argument itself isn't claiming that whatever a culture says is ethically right *is* ethically right for that culture. Instead, in Claim 5, the argument is simply noting that *cultural relativism* maintains that position – which the argument itself will go on to *refute*.
+
+**In general, when we encounter a claim like, "Position or person P asserts that A is true," we shouldn't simply take that to mean "A is true" because, of course, the position or person P could be mistaken. Never strip the attribution**.
+
+So now, how is the "2, 3, 4" part of the argument related to the "5, 6" part?
+
+> "I think it's pretty clear that (1) cultural relativism is wrong. After all, (2) we can correctly criticize another culture's ethics. Weren't we correct to criticize Nazi Germany? \[(3) We were correct to criticize Nazi Germany.\] The apartheid of South Africa? \[(4) We were correct to criticize the apartheid of South Africa.\] (5) According to cultural relativism, though, whatever a culture says is ethically right *is* ethically right for that culture so (6) if cultural relativism is right then we can never correctly criticize another culture's ethical stance. Consequently, cultural relativism must be wrong. Furthermore, we can correctly criticize the ethical stance of our own culture, too. Americans before the Civil War were correct when they criticized the practice of slavery. Americans before the passage of the 19^th^ amendment were correct when they criticized women's inability to vote. But, as we've seen, according to cultural relativism, whatever a culture says is ethically right *is* ethically right for that culture so if cultural relativism is right then we can never correctly criticize our own culture's ethical stance either."
+
+![Map with Claims 3 and 4 as independent reasons for Claim 2.](/images/ch04/Ch4_Ex6_2_3_4.png){#fig-4-6-2-3-4-2 width=407px fig-alt="Argument map concluding: 2) We can correctly criticize another culture’s ethics, supported, separately, by Claim 3 through Inference A: We were correct to criticize Nazi Germany, and by Claim 4 through Inference B: We were correct to criticize the apartheid of South Africa. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-2-3-4-2"}
+{{< include /outlines/ch04/Ch4_Ex6_2_3_4_list.md >}}
+:::
+
+![Map with Claim 5 as a reason for Claim 6.](/images/ch04/Ch4_Ex6_5_6.png){#fig-4-6-5-6-2 width=246px fig-alt="Argument map concluding: 6) If cultural relativism is right then we can never correctly criticize another culture’s ethical stance, supported by Claim 5 through Inference C: According to cultural relativism, whatever a culture says is ethically right is ethically right for that culture. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-5-6-2"}
+{{< include /outlines/ch04/Ch4_Ex6_5_6_list.md >}}
+:::
+
+They don't seem to be independent lines of reasoning because they share the same "criticizing another culture" theme. There doesn't seem to be a relationship of inferential support between them either, so they are probably dependent reasons. But how exactly are they connected? What claim is working with what claim?
+
+Well, Claims 2 and 6 seem to have a lot in common so let's check that out.
+
+Claim 2 says, "We can correctly criticize another culture's ethics."
+
+Claim 6 says, "If cultural relativism is right then we can never correctly criticize another culture's ethical stance."
+
+Can you see that Claims 2 and 6 fit an inference form that we've studied? Claim 2 is the opposite of the back part of Claim 6. *Modus Tollens* tells us that we can conclude the opposite of the front part of Claim 6, which is "Cultural relativism is wrong." And that's the ultimate conclusion of our argument!
+
+> "I think it's pretty clear that (1) cultural relativism is wrong. After all, (2) we can correctly criticize another culture's ethics. Weren't we correct to criticize Nazi Germany? \[(3) We were correct to criticize Nazi Germany.\] The apartheid of South Africa? \[(4) We were correct to criticize the apartheid of South Africa.\] (5) According to cultural relativism, though, whatever a culture says is ethically right *is* ethically right for that culture so (6) if cultural relativism is right then we can never correctly criticize another culture's ethical stance. Consequently, cultural relativism must be wrong. Furthermore, we can correctly criticize the ethical stance of our own culture, too. Americans before the Civil War were correct when they criticized the practice of slavery. Americans before the passage of the 19^th^ amendment were correct when they criticized women's inability to vote. But, as we've seen, according to cultural relativism, whatever a culture says is ethically right *is* ethically right for that culture so if cultural relativism is right then we can never correctly criticize our own culture's ethical stance either."
+
+![Map with Claims 2 and 6 as dependent reasons for Claim 1.](/images/ch04/Ch4_Ex6_L.png){#fig-4-6-l width=642px fig-alt="Argument map concluding: 1) Cultural relativism is wrong, supported by Claims 2 and 6 together through Inference D. Claim 2 is supported, separately, by Claim 3 through Inference A and by Claim 4 through Inference B. Claim 6 is supported by Claim 5 through Inference C. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-l"}
+{{< include /outlines/ch04/Ch4_Ex6_L_list.md >}}
+:::
+
+(Note that when inference forms are introduced and recorded, they are usually presented with the "if… then…" first. That's because it's often easier to understand the inference forms when the "if… then…" sentence is *read* first. So, we say that *Modus Tollens* is "If P then Q. Opposite Q. Therefore Opposite P." When an inference form appears in an argument, though, the reasons can show up in any order that the author wants. In this argument, as we've seen, *Modus Tollens* appears as "Opposite Q. If P then Q. Therefore Opposite P." It's still the same inference form. And it's still probably easier to understand if you read the "if… then…" reason first.)
+
+The next sentence in the passage is simply a repetition of the ultimate conclusion so we don't need to worry about it.
+
+The sentence after that, "Furthermore, we can correctly criticize the ethical stance of our own culture," seems to be part of the argument *and* appears to be starting a new line of reasoning because it's introducing the new theme of "criticizing our own culture." (It also begins with "furthermore," which can have the effect of starting a new line of reasoning, *and* it's after the repeated ultimate conclusion. As we've seen, ultimate conclusions in the middle of an argument often divide lines of reasoning.)
+
+> "I think it's pretty clear that (1) cultural relativism is wrong. After all, (2) we can correctly criticize another culture's ethics. Weren't we correct to criticize Nazi Germany? \[(3) We were correct to criticize Nazi Germany.\] The apartheid of South Africa? \[(4) We were correct to criticize the apartheid of South Africa.\] (5) According to cultural relativism, though, whatever a culture says is ethically right *is* ethically right for that culture so (6) if cultural relativism is right then we can never correctly criticize another culture's ethical stance. Consequently, (1) cultural relativism must be wrong. **Furthermore**, (7) we can correctly criticize the ethical stance of our own culture, too. Americans before the Civil War were correct when they criticized the practice of slavery. Americans before the passage of the 19^th^ amendment were correct when they criticized women's inability to vote. But, as we've seen, according to cultural relativism, whatever a culture says is ethically right *is* ethically right for that culture so if cultural relativism is right then we can never correctly criticize our own culture's ethical stance either."
+
+The next two sentences are instances supporting Claim 7, just like Claims 3 and 4 supported Claim 2, so let's map that.
+
+> "I think it's pretty clear that (1) cultural relativism is wrong. After all, (2) we can correctly criticize another culture's ethics. Weren't we correct to criticize Nazi Germany? \[(3) We were correct to criticize Nazi Germany.\] The apartheid of South Africa? \[(4) We were correct to criticize the apartheid of South Africa.\] (5) According to cultural relativism, though, whatever a culture says is ethically right *is* ethically right for that culture so (6) if cultural relativism is right then we can never correctly criticize another culture's ethical stance. Consequently, (1) cultural relativism must be wrong. Furthermore, (7) we can correctly criticize the ethical stance of our own culture, too. (8) Americans before the Civil War were correct when they criticized the practice of slavery. (9) Americans before the passage of the 19^th^ amendment were correct when they criticized women's inability to vote. But, as we've seen, according to cultural relativism, whatever a culture says is ethically right *is* ethically right for that culture so if cultural relativism is right then we can never correctly criticize our own culture's ethical stance either."
+
+![Map with Claims 8 and 9 as independent reasons for Claim 7.](/images/ch04/Ch4_Ex6_7_8_9.png){#fig-4-6-7-8-9 width=467px fig-alt="Argument map concluding: 7) We can correctly criticize the ethical stance of our own culture, supported, separately, by Claim 8 through Inference E: Americans before the Civil War were correct when they criticized the practice of slavery, and by Claim 9 through Inference F: Americans before the passage of the 19th amendment were correct when they criticized women’s inability to vote. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-7-8-9"}
+{{< include /outlines/ch04/Ch4_Ex6_7_8_9_list.md >}}
+:::
+
+The last sentence in the argument is "According to cultural relativism, whatever a culture says is ethically right *is* ethically right for that culture so if cultural relativism is right then we can never correctly criticize our own culture's ethical stance either." We'll want to divide that sentence into two claims around the "so" and represent that inference right away. And because "According to cultural relativism, whatever a culture says is ethically right *is* ethically right for that culture" is a repeated claim, we'll give it the same number that we gave it earlier (i.e. number 5).
+
+> "I think it's pretty clear that (1) cultural relativism is wrong. After all, (2) we can correctly criticize another culture's ethics. Weren't we correct to criticize Nazi Germany? \[(3) We were correct to criticize Nazi Germany.\] The apartheid of South Africa? \[(4) We were correct to criticize the apartheid of South Africa.\] (5) According to cultural relativism, though, whatever a culture says is ethically right *is* ethically right for that culture so (6) if cultural relativism is right then we can never correctly criticize another culture's ethical stance. Consequently, (1) cultural relativism must be wrong. Furthermore, (7) we can correctly criticize the ethical stance of our own culture, too. (8) Americans before the Civil War were correct when they criticized the practice of slavery. (9) Americans before the passage of the 19^th^ amendment were correct when they criticized women's inability to vote. But, as we've seen, (5) according to cultural relativism, whatever a culture says is ethically right *is* ethically right for that culture **so** (10) if cultural relativism is right then we can never correctly criticize our own culture's ethical stance either."
+
+![Map with Claim 5 as a reason for Claim 10.](/images/ch04/Ch4_Ex6_5_10.png){#fig-4-6-5-10 width=246px fig-alt="Argument map concluding: 10) If cultural relativism is right then we can never correctly criticize our own culture’s ethical stance, supported by Claim 5 through Inference G: According to cultural relativism, whatever a culture says is ethically right is ethically right for that culture. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-5-10"}
+{{< include /outlines/ch04/Ch4_Ex6_5_10_list.md >}}
+:::
+
+Now, how is the "7, 8, 9" part of the argument related to the "5, 10" part? Exactly as Claims 2 and 6 are dependent reasons in support of Claim 1, it looks like Claims 7 and 10 are dependent reasons in support of Claim 1.
+
+![Map with Claims 7 and 10 as dependent reasons for Claim 1.](/images/ch04/Ch4_Ex6_R.png){#fig-4-6-r width=702px fig-alt="Argument map concluding: 1) Cultural relativism is wrong, supported by Claims 7 and 10 together through Inference H. Claim 7 is supported, separately, by Claim 8 through Inference E and by Claim 9 through Inference F. Claim 10 is supported by Claim 5 through Inference G. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-r"}
+{{< include /outlines/ch04/Ch4_Ex6_R_list.md >}}
+:::
+
+We've now mapped the entire argument!
+
+> "I think it's pretty clear that (1) cultural relativism is wrong. After all, (2) we can correctly criticize another culture's ethics. Weren't we correct to criticize Nazi Germany? \[(3) We were correct to criticize Nazi Germany.\] The apartheid of South Africa? \[(4) We were correct to criticize the apartheid of South Africa.\] (5) According to cultural relativism, though, whatever a culture says is ethically right *is* ethically right for that culture so (6) if cultural relativism is right then we can never correctly criticize another culture's ethical stance. Consequently, (1) cultural relativism must be wrong. Furthermore, (7) we can correctly criticize the ethical stance of our own culture, too. (8) Americans before the Civil War were correct when they criticized the practice of slavery. (9) Americans before the passage of the 19^th^ amendment were correct when they criticized women's inability to vote. But, as we've seen, (5) according to cultural relativism, whatever a culture says is ethically right *is* ethically right for that culture so (10) if cultural relativism is right then we can never correctly criticize our own culture's ethical stance either."
+
+![Complete map with two lines of reasoning for Claim 1.](/images/ch04/Ch4_Ex6.png){#fig-4-6-full-1 width=961px fig-alt="Argument map concluding: 1) Cultural relativism is wrong, supported by two lines of reasoning: Claims 2 and 6 together through Inference D, and Claims 7 and 10 together through Inference H. Claim 2 is supported, separately, by Claim 3 through Inference A and by Claim 4 through Inference B; Claim 6 by Claim 5 through Inference C. Claim 7 is supported, separately, by Claim 8 through Inference E and by Claim 9 through Inference F; Claim 10 by Claim 5 through Inference G. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-full-1"}
+{{< include /outlines/ch04/Ch4_Ex6_list.md >}}
+:::
+
+As we've seen, some claims are repeated in this argument. The ultimate conclusion is among the most likely claims to be repeated, but premises can be used more than once and premises like Claim 5 – premises that define, describe, or categorize something – are often candidates for this kind of recycling. This is because many different facts can follow from a single definition, description, or category. If I tell you that Georgiana is an athlete, for instance, you can conclude that she's probably in shape *and* that she probably works out *and* that she probably watches her diet. Similarly, the definition of cultural relativism tells us *both* that if cultural relativism is right then we can't criticize another culture *and* that if cultural relativism is right then we can't criticize our own culture.
+
+## Step 3 – Evaluating the Argument
+
+With our map in hand, we may evaluate the argument.
+
+> "I think it's pretty clear that (1) cultural relativism is wrong. After all, (2) we can correctly criticize another culture's ethics. Weren't we correct to criticize Nazi Germany? \[(3) We were correct to criticize Nazi Germany.\] The apartheid of South Africa? \[(4) We were correct to criticize the apartheid of South Africa.\] (5) According to cultural relativism, though, whatever a culture says is ethically right *is* ethically right for that culture so (6) if cultural relativism is right then we can never correctly criticize another culture's ethical stance. Consequently, (1) cultural relativism must be wrong. Furthermore, (7) we can correctly criticize the ethical stance of our own culture, too. (8) Americans before the Civil War were correct when they criticized the practice of slavery. (9) Americans before the passage of the 19^th^ amendment were correct when they criticized women's inability to vote. But, as we've seen, (5) according to cultural relativism, whatever a culture says is ethically right *is* ethically right for that culture so (10) if cultural relativism is right then we can never correctly criticize our own culture's ethical stance either."
+
+![Complete map with two lines of reasoning for Claim 1.](/images/ch04/Ch4_Ex6.png){#fig-4-6-full-2 width=961px fig-alt="Argument map concluding: 1) Cultural relativism is wrong, supported by two lines of reasoning: Claims 2 and 6 together through Inference D, and Claims 7 and 10 together through Inference H. Claim 2 is supported, separately, by Claim 3 through Inference A and by Claim 4 through Inference B; Claim 6 by Claim 5 through Inference C. Claim 7 is supported, separately, by Claim 8 through Inference E and by Claim 9 through Inference F; Claim 10 by Claim 5 through Inference G. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-full-2"}
+{{< include /outlines/ch04/Ch4_Ex6_list.md >}}
+:::
+
+Let's narrow things down a bit.
+
+Inference D and Inference H are both *Modus Tollens*, so they're fine.
+
+Inferences A, B, E, and F look good, too. If the specific moral judgments in Claims 3 and 4 are correct then surely we can criticize another culture (Claim 2), and if the specific moral judgments in Claims 8 and 9 are correct, then surely we can correctly criticize the ethical stance of our own culture (Claim 7).
+
+Inference C has an "if… then…" conclusion, so we'll imagine our perfectly gullible, perfectly rational friend Gully believing Claim 5 ("According to cultural relativism, whatever a culture says is ethically right is ethically right for that culture") and the front part of the conclusion ("Cultural relativism is right") and ask how likely Gully would be to accept the back part of the conclusion ("We can never correctly criticize another culture's ethical stance"). Well, from "According to cultural relativism, whatever a culture says is ethically right is ethically right for that culture" and "Cultural relativism is right," Gully would conclude "Whatever a culture says is ethically right is ethically right for that culture" and from that "We can never correctly criticize another culture's ethical stance" seems to immediately follow. Inference C looks good.
+
+Inference G is strikingly similar. It has an "if… then…" conclusion, so we'll imagine our perfectly gullible, perfectly rational friend Gully believing Claim 5 ("According to cultural relativism, whatever a culture says is ethically right is ethically right for that culture") and the front part of the conclusion ("Cultural relativism is right") and ask how likely Gully would be to accept the back part of the conclusion ("We can never correctly criticize our own culture's ethical stance"). Well, from "According to cultural relativism, whatever a culture says is ethically right is ethically right for that culture" and "Cultural relativism is right," Gully would conclude "Whatever a culture says is ethically right is ethically right for that culture" and from that "We can never correctly criticize our own culture's ethical stance" seems to immediately follow. Inference G looks good.
+
+Claim 5 is true; it's basically the definition of cultural relativism. Can it be believed by someone who doesn't already accept the ultimate conclusion? The ultimate conclusion asserts that cultural relativism is wrong, so can Claim 5 be accepted by someone who doesn't already reject cultural relativism? Sure. Claim 5 is the definition of cultural relativism. That's accepted by all parties.
+
+It looks like the strength of this argument will hinge on Claims 3, 4, 8, and 9. If even *one* of those claims is a good premise, the ultimate conclusion will be supported.
+
+![Complete map evaluated: all inferences good, Claim 5 a good premise, and Claims 3, 4, 8 and 9 highlighted.](/images/ch04/Ch4_Ex6_Eval.png){#fig-4-6-eval width=961px fig-alt="Argument map concluding: 1) Cultural relativism is wrong, supported by two lines of reasoning: Claims 2 and 6 together through Inference D, and Claims 7 and 10 together through Inference H. Claim 2 is supported, separately, by Claim 3 through Inference A and by Claim 4 through Inference B; Claim 6 by Claim 5 through Inference C. Claim 7 is supported, separately, by Claim 8 through Inference E and by Claim 9 through Inference F; Claim 10 by Claim 5 through Inference G. Inferences D and H are labeled Valid, Modus Tollens; Inferences A, B, C, E, F and G, Good Inference; both appearances of Claim 5, Good Premise. Claims 3, 4, 8 and 9 are highlighted. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-eval"}
+{{< include /outlines/ch04/Ch4_Ex6_Eval_list.md >}}
+:::
+
+Well, are these claims true? I certainly think so. I think that we justifiably criticized Nazi Germany (Claim 3), that we justifiably criticized the apartheid of South Africa (Claim 4), that Americans before the Civil War were right to criticize the practice of slavery (Claim 8), and that Americans before the passage of the 19^th^ amendment in 1920 were right to criticize women's inability to vote (Claim 9).
+
+But can someone who doesn't already accept the ultimate conclusion – someone who thinks that cultural relativism is right, or at least *might* be right – accept these premises? That's doubtful.
+
+Someone who thinks that cultural relativism is right, or at least *might* be right, will *not* accept that we justifiably criticized Nazi Germany because such a person would maintain that what Nazi Germany did was correct according to the standards of Nazi Germany and that there is no more to ethics than that. Similarly, such a person won't accept that we justifiably criticized the apartheid of South Africa, that Americans before the Civil War were right to criticize the practice of slavery, or that Americans before the passage of the 19^th^ amendment in 1920 were right to criticize women's inability to vote.
+
+Claims 3, 4, 8, and 9 appear to assume the conclusion. But something much more interesting than that is going on here.
+
+### Theory and Data
+
+A theory is a general framework that allows us to interpret, explain, or predict things. Data are facts that stand to be interpreted, explained, or predicted by the theory. The goal of a theory is to fit the data as neatly and as thoroughly as possible.
+
+We see this pattern in many disciplines, including natural science, history, social science, and ethics.
+
+By showing that certain ethical judgments (the data) are incompatible with cultural relativism (the theory), this argument is forcing a choice between embracing that theory and accepting those moral judgments. We can't *both* hold that Nazi Germany was objectively wrong *and* accept cultural relativism, for instance, because if we think that Nazi Germany was objectively wrong then we need to reject cultural relativism and if we accept cultural relativism then we need to abandon our conviction that Nazi Germany was objectively wrong.
+
+Many people think that it's more reasonable to accept the particular ethical judgments and reject the ethical theory than it is to accept the ethical theory and reject the particular judgments. But that isn't *logically forced*. Someone *could* accept the theory and reject the judgment. It simply seems to many of us that we are more justified in our strong and particular moral judgments than we are in our acceptance of an abstract ethical theory.
+
+## Summary of Example 6
+
+Example 6 presented us with this passage:
+
+> "I think it's pretty clear that cultural relativism is wrong. After all, we can correctly criticize another culture's ethics. Weren't we correct to criticize Nazi Germany? The apartheid of South Africa? According to cultural relativism, though, whatever a culture says is ethically right *is* ethically right for that culture so if cultural relativism is right then we can never correctly criticize another culture's ethical stance. Consequently, cultural relativism must be wrong. Furthermore, we can correctly criticize the ethical stance of our own culture, too. Americans before the Civil War were correct when they criticized the practice of slavery. Americans before the passage of the 19^th^ amendment were correct when they criticized women's inability to vote. But, as we've seen, according to cultural relativism, whatever a culture says is ethically right *is* ethically right for that culture so if cultural relativism is right then we can never correctly criticize our own culture's ethical stance either."
+
+### Step 1 – Recognizing an Argument
+
+We decided that this passage does contain an argument.
+
+### Step 2 – Analyzing the Argument
+
+We determined that the ultimate conclusion of this argument is "cultural relativism is wrong," that Claims 3 and 4 independently support Claim 2, that Claim 5 supports Claim 6, and that Claims 2 and 6 are dependent reasons for the ultimate conclusion.
+
+> "I think it's pretty clear that (1) cultural relativism is wrong. After all, (2) we can correctly criticize another culture's ethics. Weren't we correct to criticize Nazi Germany? \[(3) We were correct to criticize Nazi Germany.\] The apartheid of South Africa? \[(4) We were correct to criticize the apartheid of South Africa.\] (5) According to cultural relativism, though, whatever a culture says is ethically right *is* ethically right for that culture so (6) if cultural relativism is right then we can never correctly criticize another culture's ethical stance. Consequently, cultural relativism must be wrong. Furthermore, we can correctly criticize the ethical stance of our own culture, too. Americans before the Civil War were correct when they criticized the practice of slavery. Americans before the passage of the 19^th^ amendment were correct when they criticized women's inability to vote. But, as we've seen, according to cultural relativism, whatever a culture says is ethically right *is* ethically right for that culture so if cultural relativism is right then we can never correctly criticize our own culture's ethical stance either."
+
+![Map with Claims 2 and 6 as dependent reasons for Claim 1.](/images/ch04/Ch4_Ex6_L.png){#fig-4-6-l-s width=642px fig-alt="Argument map concluding: 1) Cultural relativism is wrong, supported by Claims 2 and 6 together through Inference D. Claim 2 is supported, separately, by Claim 3 through Inference A and by Claim 4 through Inference B. Claim 6 is supported by Claim 5 through Inference C. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-l-s"}
+{{< include /outlines/ch04/Ch4_Ex6_L_list.md >}}
+:::
+
+We then noticed that Claim 7 introduces a new line of reasoning, that Claims 8 and 9 independently support Claim 7, that Claim 5 is repeated to support Claim 10, and that Claims 7 and 10 are dependent reasons for the ultimate conclusion.
+
+At this point, our map of the argument was finished!
+
+> "I think it's pretty clear that (1) cultural relativism is wrong. After all, (2) we can correctly criticize another culture's ethics. Weren't we correct to criticize Nazi Germany? \[(3) We were correct to criticize Nazi Germany.\] The apartheid of South Africa? \[(4) We were correct to criticize the apartheid of South Africa.\] (5) According to cultural relativism, though, whatever a culture says is ethically right *is* ethically right for that culture so (6) if cultural relativism is right then we can never correctly criticize another culture's ethical stance. Consequently, (1) cultural relativism must be wrong. Furthermore, (7) we can correctly criticize the ethical stance of our own culture, too. (8) Americans before the Civil War were correct when they criticized the practice of slavery. (9) Americans before the passage of the 19^th^ amendment were correct when they criticized women's inability to vote. But, as we've seen, (5) according to cultural relativism, whatever a culture says is ethically right *is* ethically right for that culture so (10) if cultural relativism is right then we can never correctly criticize our own culture's ethical stance either."
+
+![Complete map with two lines of reasoning for Claim 1.](/images/ch04/Ch4_Ex6.png){#fig-4-6-full-s width=961px fig-alt="Argument map concluding: 1) Cultural relativism is wrong, supported by two lines of reasoning: Claims 2 and 6 together through Inference D, and Claims 7 and 10 together through Inference H. Claim 2 is supported, separately, by Claim 3 through Inference A and by Claim 4 through Inference B; Claim 6 by Claim 5 through Inference C. Claim 7 is supported, separately, by Claim 8 through Inference E and by Claim 9 through Inference F; Claim 10 by Claim 5 through Inference G. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-full-s"}
+{{< include /outlines/ch04/Ch4_Ex6_list.md >}}
+:::
+
+### Step 3 – Evaluating the Argument
+
+We saw that all the inferences in this argument are good, and that Premise 5 is fine. The strength of the argument relies upon Premises 3, 4, 8, and 9.
+
+![Complete map evaluated: all inferences good, Claim 5 a good premise, and Claims 3, 4, 8 and 9 highlighted.](/images/ch04/Ch4_Ex6_Eval.png){#fig-4-6-eval-s width=961px fig-alt="Argument map concluding: 1) Cultural relativism is wrong, supported by two lines of reasoning: Claims 2 and 6 together through Inference D, and Claims 7 and 10 together through Inference H. Claim 2 is supported, separately, by Claim 3 through Inference A and by Claim 4 through Inference B; Claim 6 by Claim 5 through Inference C. Claim 7 is supported, separately, by Claim 8 through Inference E and by Claim 9 through Inference F; Claim 10 by Claim 5 through Inference G. Inferences D and H are labeled Valid, Modus Tollens; Inferences A, B, C, E, F and G, Good Inference; both appearances of Claim 5, Good Premise. Claims 3, 4, 8 and 9 are highlighted. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-6-eval-s"}
+{{< include /outlines/ch04/Ch4_Ex6_Eval_list.md >}}
+:::
+
+We noted that these premises appear to assume the conclusion. However, this argument can be understood as forcing a choice between accepting an ethical theory (cultural relativism) and accepting what we can think of as bits of ethical data (the specific moral judgments in Claims 3, 4, 8, and 9). Viewed in this light, with that purpose in mind, the premises are okay.

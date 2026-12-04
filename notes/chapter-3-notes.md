@@ -1,5 +1,7 @@
 # Textbook: Chapter 3 conversion notes
 
+Entries written before Dec 4 use the old section numbers (introduction N.1, Example 1 N.2, …). On Dec 4 the whole book was renumbered (Dona): introductions are N.0, Example k is N.k, and Constructing Arguments and the Handbook moved down one; see the end of textbook-platform-plan.md.
+
 Companion to `textbook-platform-plan.md` (workflow, decisions, conventions). Entries for 3.1, 3.2 and 3.4 were never written at the time; they were reconstructed on Nov 22 from git history and the session transcripts, so they're less detailed than the others.
 
 ## 3.1 Introduction (Nov 11; reconstructed)

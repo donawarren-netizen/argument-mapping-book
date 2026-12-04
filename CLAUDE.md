@@ -7,6 +7,8 @@ base name), and any other images (e.g. flattened illustrations).
 ## Structure
 - One Quarto book. Each chapter is a `part:` in `_quarto.yml`; each section is its
   own .qmd file: `chapters/chNN/NN-SS-short-name.qmd`, title `# N.S Title`.
+  Each chapter's introduction is N.0, so Example k is Section N.k (renumbered
+  Dec 4 at Dona's request; notes before then use the old numbers, intro N.1).
   (Quarto drops part titles from Word, so the section number in the title is
   what identifies the chapter there.)
 - Images in `images/chNN/`, outlines in `outlines/chNN/`. Use root-relative
@@ -106,7 +108,7 @@ base name), and any other images (e.g. flattened illustrations).
   branch.
 
 ## Handbook pages (one per chapter, its last section)
-- Front matter `handbook: true` (first: 1.10 Chapter 1 Handbook). Under the
+- Front matter `handbook: true` (first: 1.9 Chapter 1 Handbook). Under the
   title, an HTML-only box links `/downloads/Chapter-N-Handbook.docx`.
 - Structure (rebuilt Nov 10 from Dona's new handbooks): kinds of claims and
   connections are headings (Ultimate Conclusion, Premise, Inference…), with
@@ -129,7 +131,7 @@ base name), and any other images (e.g. flattened illustrations).
   claims (from Chapter 2) → Make the connections clear (Chapter 1). So Ch1:
   1) Make the connections clear; Ch2: 1) Decide in what order…, 2) Make the
   connections clear.
-- Extra blank line where Dona asks for one (e.g. 2.10's Analyzing section): wrap
+- Extra blank line where Dona asks for one (e.g. 2.9's Analyzing section): wrap
   the block in `::: {.blank-line-before}` (styles.css pads it on web/print) and
   put an empty raw-openxml paragraph before it for Word:
   ```` ```{=openxml} ```` / `<w:p><w:pPr><w:spacing w:before="0" w:after="0"/></w:pPr></w:p>`.

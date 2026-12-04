@@ -1,5 +1,7 @@
 # Chapter 5 conversion notes
 
+Entries written before Dec 4 use the old section numbers (introduction N.1, Example 1 N.2, …). On Dec 4 the whole book was renumbered (Dona): introductions are N.0, Example k is N.k, and Constructing Arguments and the Handbook moved down one; see the end of textbook-platform-plan.md.
+
 5.1 Introduction was converted in October, before per-chapter notes; see notes/textbook-platform-plan.md.
 
 ## 5.2 Example 1 (Dec 2)

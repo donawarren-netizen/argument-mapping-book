@@ -1,0 +1,175 @@
+# 5.3 Example 3
+
+## Step 1 – Recognizing an Argument
+
+Here's another passage. Does it contain an argument? Is it trying to convince us of something?
+
+> "We shouldn't hire George. After all, either he's as emotional as he seems to be or he's trying to fool us. I don't think that he is as emotional as he seems to be, though, because he never sheds any tears when he cries. Clearly, we shouldn't hire someone who is trying to fool us."
+
+This looks like an argument, so let's analyze it!
+
+## Step 2 – Analyzing the Argument
+
+The ultimate conclusion is the first sentence, "We shouldn't hire George."
+
+> "(1) We shouldn't hire George. After all, either he's as emotional as he seems to be or he's trying to fool us. I don't think that he is as emotional as he seems to be, though, because he never sheds any tears when he cries. Clearly, we shouldn't hire someone who is trying to fool us."
+
+"After all" is a reason indicator expression, but because it is connected to the ultimate conclusion, we won't pay much attention to it. It does, however, show us that the following sentence, "Either \[George\] is as emotional as he seems to be or he's trying to fool us," is part of the argument, and because we know that we can't divide around "or" we keep that sentence complete.
+
+> "(1) We shouldn't hire George. After all, (2) either he's as emotional as he seems to be or he's trying to fool us. I don't think that he is as emotional as he seems to be, though, because he never sheds any tears when he cries. Clearly, we shouldn't hire someone who is trying to fool us."
+
+The following sentence contains two claims connected with "because," so we'll divide that sentence into its parts. We'll rephrase Claim 3 since the author doesn't intend to be speaking to what the author does or doesn't believe but intends to say that George is *not*, in fact, as emotional as he seems. And we'll represent the relationship between Claims 3 and 4 right away.
+
+> "(1) We shouldn't hire George. After all, (2) either he's as emotional as he seems to be or he's trying to fool us. I don't think that he is as emotional as he seems to be, though, \[(3) George isn't as emotional as he seems to be\] **because** (4) he never sheds any tears when he cries. Clearly, we shouldn't hire someone who is trying to fool us."
+
+![Claim 4 supports Claim 3 through Inference A.](/images/ch05/Ch5_Ex3_3_4.png){#fig-5-3-34-1 width=242px fig-alt="Argument map concluding: 3) George isn’t as emotional as he seems to be, supported through Inference A by Claim 4: George never sheds any tears when he cries. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-3-34-1"}
+{{< include /outlines/ch05/Ch5_Ex3_3_4_list.md >}}
+:::
+
+Now how is Claim 2 related to this part of the argument?
+
+Well, Claim 2 says, "Either George is as emotional as he seems to be or he's trying to fool us." Claim 3 says, "George isn't as emotional as he seems to be." If both of those claims are true, it follows that George must be trying to fool us. "George is trying to fool us," isn't stated in the argument, but it is a subconclusion nonetheless, so we'll give it a letter and fill it in.
+
+> "(1) We shouldn't hire George. After all, (2) either he's as emotional as he seems to be or he's trying to fool us. I don't think that he is as emotional as he seems to be, though, \[(3) George isn't as emotional as he seems to be\] because (4) he never sheds any tears when he cries. Clearly, we shouldn't hire someone who is trying to fool us."
+
+![Claims 2 and 3 as dependent reasons for the unstated subconclusion, 'a'.](/images/ch05/Ch5_Ex3_2_3_4_a.png){#fig-5-3-a-1 width=457px fig-alt="Argument map concluding: a) George is trying to fool us, supported by Claims 2 and 3 together through Inference B. Claim 2: Either George is as emotional as he seems to be or he’s trying to fool us. Claim 3: George isn’t as emotional as he seems to be, which is supported through Inference A by Claim 4: George never sheds any tears when he cries. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-3-a-1"}
+{{< include /outlines/ch05/Ch5_Ex3_2_3_4_a_list.md >}}
+:::
+
+The next claim in the passage is "We shouldn't hire someone who is trying to fool us."
+
+> "(1) We shouldn't hire George. After all, (2) either he's as emotional as he seems to be or he's trying to fool us. I don't think that he is as emotional as he seems to be, though, \[(3) George isn't as emotional as he seems to be\] because (4) he never sheds any tears when he cries. Clearly, (5) we shouldn't hire someone who is trying to fool us."
+
+It looks like that works very nicely with our missing subconclusion to support the ultimate conclusion, and we've mapped the entire argument!
+
+> "(1) We shouldn't hire George. After all, (2) either he's as emotional as he seems to be or he's trying to fool us. I don't think that he is as emotional as he seems to be, though, \[(3) George isn't as emotional as he seems to be\] because (4) he never sheds any tears when he cries. Clearly, (5) we shouldn't hire someone who is trying to fool us."
+
+![The complete map: the unstated subconclusion, 'a', and Claim 5 together support the ultimate conclusion.](/images/ch05/Ch5_Ex3.png){#fig-5-3-full-1 width=599px fig-alt="Argument map concluding: 1) We shouldn’t hire George, supported through Inference C by Claim ‘a’ together with Claim 5: We shouldn’t hire someone who is trying to fool us. Claim ‘a’, George is trying to fool us, is supported by Claims 2 and 3 together through Inference B. Claim 2: Either George is as emotional as he seems to be or he’s trying to fool us. Claim 3: George isn’t as emotional as he seems to be, which is supported through Inference A by Claim 4: George never sheds any tears when he cries. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-3-full-1"}
+{{< include /outlines/ch05/Ch5_Ex3_list.md >}}
+:::
+
+## Step 3 – Evaluating the Argument
+
+Inference C looks strong. If it's true that George is trying to fool us, and true that we shouldn't hire someone who is trying to fool us, it would be safe to conclude that we shouldn't hire George.
+
+Claim 5, a premise, looks fine too. It's probably true and it could be accepted by someone who wasn't already convinced of the ultimate conclusion.
+
+> "(1) We shouldn't hire George. After all, (2) either he's as emotional as he seems to be or he's trying to fool us. I don't think that he is as emotional as he seems to be, though, \[(3) George isn't as emotional as he seems to be\] because (4) he never sheds any tears when he cries. Clearly, (5) we shouldn't hire someone who is trying to fool us."
+
+![Inference C is strong and Claim 5 is fine.](/images/ch05/Ch5_Ex3_Eval_pt1.png){#fig-5-3-eval1-1 width=599px fig-alt="Argument map concluding: 1) We shouldn’t hire George, supported through Inference C, evaluated as strong, by Claim ‘a’ together with Claim 5: We shouldn’t hire someone who is trying to fool us, evaluated as fine. Claim ‘a’, George is trying to fool us, is supported by Claims 2 and 3 together through Inference B. Claim 2: Either George is as emotional as he seems to be or he’s trying to fool us. Claim 3: George isn’t as emotional as he seems to be, which is supported through Inference A by Claim 4: George never sheds any tears when he cries. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-3-eval1-1"}
+{{< include /outlines/ch05/Ch5_Ex3_Eval_pt1_list.md >}}
+:::
+
+### Inference Form: Disjunctive Syllogism
+
+Now what about Inference B?
+
+In Chapter 3, Example 6, we got a sneak peek at the Disjunctive Syllogism ("Disjunction" meaning "or," and "syllogism" meaning "valid argument"), which says that from an "or" statement and the negation (or opposite) of one of the statements "or"ed, we can conclude the other statement. We can write it down like this:
+
+**Disjunctive Syllogism: P or Q. Opposite P. Therefore Q. / P or Q. Opposite Q. Therefore P.**
+
+Inference B fits that pattern, so it's valid.
+
+> "(1) We shouldn't hire George. After all, (2) either he's as emotional as he seems to be or he's trying to fool us. I don't think that he is as emotional as he seems to be, though, \[(3) George isn't as emotional as he seems to be\] because (4) he never sheds any tears when he cries. Clearly, (5) we shouldn't hire someone who is trying to fool us."
+
+![Inference B evaluated as Disjunctive Syllogism, valid, with the form of each claim marked.](/images/ch05/Ch5_Ex3_Eval_pt2.png){#fig-5-3-eval2-1 width=599px fig-alt="Argument map concluding: 1) We shouldn’t hire George, supported through Inference C, strong, by Claim ‘a’ together with Claim 5, which is fine. Claim ‘a’, George is trying to fool us, has the form Q. It is supported through Inference B, Disjunctive Syllogism, valid, by Claims 2 and 3. Claim 2, Either George is as emotional as he seems to be or he’s trying to fool us, has the form P or Q; Claim 3, George isn’t as emotional as he seems to be, has the form Opposite P. Claim 3 is supported through Inference A by Claim 4: George never sheds any tears when he cries. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-3-eval2-1"}
+{{< include /outlines/ch05/Ch5_Ex3_Eval_pt2_list.md >}}
+:::
+
+(By the way, at this point it's natural to think "No, that doesn't work because 'Opposite P' is the opposite of the *front* part and we know that the Fallacy of Denying the Antecedent is invalid." If you thought that, good for you! It means you're starting to see inference forms. But this inference is not, in fact, the Fallacy of Denying the Antecedent because the Fallacy of Denying the Antecedent uses an "if… then…" sentence and our inference uses an "or" sentence. If we're given an "or" sentence and then told the opposite of *either one* of the things "or"-ed, we can conclude the *other* thing "or"-ed. Fronts and backs don't matter for "or"s.)
+
+I think we can accept Claim 2 for the sake of discussion and turn our attention to Inference A. What about that inference? If someone accepts that George never sheds any tears when he cries, is it reasonable to conclude that George isn't as emotional as he seems? I don't think so. Some medical conditions and medications might interfere with tear production, so it's risky to conclude too much from their absence. Also, even if George is pretending to cry, it doesn't follow that he isn't as emotional as he's trying to project. People express their emotions in different ways. I'd say that Inference A is weak.
+
+> "(1) We shouldn't hire George. After all, (2) either he's as emotional as he seems to be or he's trying to fool us. I don't think that he is as emotional as he seems to be, though, \[(3) George isn't as emotional as he seems to be\] because (4) he never sheds any tears when he cries. Clearly, (5) we shouldn't hire someone who is trying to fool us."
+
+![Evaluated map: Claim 2 is granted and Inference A is weak.](/images/ch05/Ch5_Ex3_Eval_pt3.png){#fig-5-3-eval3-1 width=599px fig-alt="Argument map concluding: 1) We shouldn’t hire George, supported through Inference C, strong, by Claim ‘a’ together with Claim 5, which is fine. Claim ‘a’, George is trying to fool us, is supported through Inference B, Disjunctive Syllogism, valid, by Claims 2 and 3. Claim 2, Either George is as emotional as he seems to be or he’s trying to fool us, is granted. Claim 3, George isn’t as emotional as he seems to be, is supported through Inference A, evaluated as weak, by Claim 4: George never sheds any tears when he cries. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-3-eval3-1"}
+{{< include /outlines/ch05/Ch5_Ex3_Eval_pt3_list.md >}}
+:::
+
+## Summary of Example 3
+
+Example 3 presented us with this passage:
+
+> "We shouldn't hire George. After all, either he's as emotional as he seems to be or he's trying to fool us. I don't think that he is as emotional as he seems to be, though, because he never sheds any tears when he cries. Clearly, we shouldn't hire someone who is trying to fool us."
+
+### Step 1 – Recognizing an Argument
+
+We decided that this passage does contain an argument.
+
+### Step 2 – Analyzing the Argument
+
+The ultimate conclusion is the first sentence, "We shouldn't hire George." The next sentence gave us an important claim, and the following sentence contained two more claims connected with an inference indicator expression. We represented that inference right away.
+
+> "(1) We shouldn't hire George. After all, (2) either he's as emotional as he seems to be or he's trying to fool us. I don't think that he is as emotional as he seems to be, though, \[(3) George isn't as emotional as he seems to be\] **because** (4) he never sheds any tears when he cries. Clearly, we shouldn't hire someone who is trying to fool us."
+
+![Claim 4 supports Claim 3 through Inference A.](/images/ch05/Ch5_Ex3_3_4.png){#fig-5-3-34-2 width=242px fig-alt="Argument map concluding: 3) George isn’t as emotional as he seems to be, supported through Inference A by Claim 4: George never sheds any tears when he cries. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-3-34-2"}
+{{< include /outlines/ch05/Ch5_Ex3_3_4_list.md >}}
+:::
+
+We then decided that Claim 2 is a dependent reason working with Claim 3 to support the missing subconclusion "George is trying to fool us."
+
+> "(1) We shouldn't hire George. After all, (2) either he's as emotional as he seems to be or he's trying to fool us. I don't think that he is as emotional as he seems to be, though, \[(3) George isn't as emotional as he seems to be\] because (4) he never sheds any tears when he cries. Clearly, we shouldn't hire someone who is trying to fool us."
+
+![Claims 2 and 3 as dependent reasons for the unstated subconclusion, 'a'.](/images/ch05/Ch5_Ex3_2_3_4_a.png){#fig-5-3-a-2 width=457px fig-alt="Argument map concluding: a) George is trying to fool us, supported by Claims 2 and 3 together through Inference B. Claim 2: Either George is as emotional as he seems to be or he’s trying to fool us. Claim 3: George isn’t as emotional as he seems to be, which is supported through Inference A by Claim 4: George never sheds any tears when he cries. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-3-a-2"}
+{{< include /outlines/ch05/Ch5_Ex3_2_3_4_a_list.md >}}
+:::
+
+The final claim in the argument works with this missing subconclusion to support the ultimate conclusion.
+
+> "(1) We shouldn't hire George. After all, (2) either he's as emotional as he seems to be or he's trying to fool us. I don't think that he is as emotional as he seems to be, though, \[(3) George isn't as emotional as he seems to be\] because (4) he never sheds any tears when he cries. Clearly, (5) we shouldn't hire someone who is trying to fool us."
+
+![The complete map: the unstated subconclusion, 'a', and Claim 5 together support the ultimate conclusion.](/images/ch05/Ch5_Ex3.png){#fig-5-3-full-2 width=599px fig-alt="Argument map concluding: 1) We shouldn’t hire George, supported through Inference C by Claim ‘a’ together with Claim 5: We shouldn’t hire someone who is trying to fool us. Claim ‘a’, George is trying to fool us, is supported by Claims 2 and 3 together through Inference B. Claim 2: Either George is as emotional as he seems to be or he’s trying to fool us. Claim 3: George isn’t as emotional as he seems to be, which is supported through Inference A by Claim 4: George never sheds any tears when he cries. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-3-full-2"}
+{{< include /outlines/ch05/Ch5_Ex3_list.md >}}
+:::
+
+### Step 3 – Evaluating the Argument
+
+We decided that Inference C and Claim 5 are both fine.
+
+> "(1) We shouldn't hire George. After all, (2) either he's as emotional as he seems to be or he's trying to fool us. I don't think that he is as emotional as he seems to be, though, \[(3) George isn't as emotional as he seems to be\] because (4) he never sheds any tears when he cries. Clearly, (5) we shouldn't hire someone who is trying to fool us."
+
+![Inference C is strong and Claim 5 is fine.](/images/ch05/Ch5_Ex3_Eval_pt1.png){#fig-5-3-eval1-2 width=599px fig-alt="Argument map concluding: 1) We shouldn’t hire George, supported through Inference C, evaluated as strong, by Claim ‘a’ together with Claim 5: We shouldn’t hire someone who is trying to fool us, evaluated as fine. Claim ‘a’, George is trying to fool us, is supported by Claims 2 and 3 together through Inference B. Claim 2: Either George is as emotional as he seems to be or he’s trying to fool us. Claim 3: George isn’t as emotional as he seems to be, which is supported through Inference A by Claim 4: George never sheds any tears when he cries. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-3-eval1-2"}
+{{< include /outlines/ch05/Ch5_Ex3_Eval_pt1_list.md >}}
+:::
+
+Inference B is an instance of a newly introduced valid inference form, the Disjunctive Syllogism:
+
+**Disjunctive Syllogism: P or Q. Opposite P. Therefore Q. / P or Q. Opposite Q. Therefore P.**
+
+> "(1) We shouldn't hire George. After all, (2) either he's as emotional as he seems to be or he's trying to fool us. I don't think that he is as emotional as he seems to be, though, \[(3) George isn't as emotional as he seems to be\] because (4) he never sheds any tears when he cries. Clearly, (5) we shouldn't hire someone who is trying to fool us."
+
+![Inference B evaluated as Disjunctive Syllogism, valid, with the form of each claim marked.](/images/ch05/Ch5_Ex3_Eval_pt2.png){#fig-5-3-eval2-2 width=599px fig-alt="Argument map concluding: 1) We shouldn’t hire George, supported through Inference C, strong, by Claim ‘a’ together with Claim 5, which is fine. Claim ‘a’, George is trying to fool us, has the form Q. It is supported through Inference B, Disjunctive Syllogism, valid, by Claims 2 and 3. Claim 2, Either George is as emotional as he seems to be or he’s trying to fool us, has the form P or Q; Claim 3, George isn’t as emotional as he seems to be, has the form Opposite P. Claim 3 is supported through Inference A by Claim 4: George never sheds any tears when he cries. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-3-eval2-2"}
+{{< include /outlines/ch05/Ch5_Ex3_Eval_pt2_list.md >}}
+:::
+
+We decided to accept Claim 2 and turned our attention to Inference A, which we rejected.
+
+> "(1) We shouldn't hire George. After all, (2) either he's as emotional as he seems to be or he's trying to fool us. I don't think that he is as emotional as he seems to be, though, \[(3) George isn't as emotional as he seems to be\] because (4) he never sheds any tears when he cries. Clearly, (5) we shouldn't hire someone who is trying to fool us."
+
+![Evaluated map: Claim 2 is granted and Inference A is weak.](/images/ch05/Ch5_Ex3_Eval_pt3.png){#fig-5-3-eval3-2 width=599px fig-alt="Argument map concluding: 1) We shouldn’t hire George, supported through Inference C, strong, by Claim ‘a’ together with Claim 5, which is fine. Claim ‘a’, George is trying to fool us, is supported through Inference B, Disjunctive Syllogism, valid, by Claims 2 and 3. Claim 2, Either George is as emotional as he seems to be or he’s trying to fool us, is granted. Claim 3, George isn’t as emotional as he seems to be, is supported through Inference A, evaluated as weak, by Claim 4: George never sheds any tears when he cries. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-3-eval3-2"}
+{{< include /outlines/ch05/Ch5_Ex3_Eval_pt3_list.md >}}
+:::

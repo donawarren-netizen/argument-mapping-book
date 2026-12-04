@@ -1,0 +1,150 @@
+# 4.7 Constructing Arguments
+
+What do arguments with independent reasons and lines of reasoning teach us about constructing arguments of our own?
+
+Well, so far we've developed the following procedure for constructing arguments:
+
+Formulating the Thesis (our Conclusion)
+
+1.  Pose a question.
+2.  Research answers.
+3.  Formulate the answer you accept.
+
+Arguing in Favor of the Thesis
+
+4.  Identify one reason to accept that answer. If that reason isn't true, revise it.
+5.  Supply a dependent reason to improve the inference. If that dependent reason isn't true, revise it.
+6.  If any of the claims require support, provide it.
+7.  Repeat the process until you arrive at claims that don't require support.
+
+Following this procedure has given us the following argument:
+
+![The argument we constructed in Chapter 3, with Claim 7 highlighted and marked "Leave Unstated."](/images/ch04/Dependent_Reason_7_unstated.png){#fig-4-7-unstated width=638px fig-alt="Argument map concluding: 1) We shouldn't aspire to be as independent and autonomous as possible, supported by Claims 2 and 4 together through Inference A; Claim 2 is supported by Claim 3 through Inference B, Claim 4 is supported by Claim 5 through Inference C, and Claim 5 is supported by Claims 6 and 7 together through Inference D. Claim 7 is highlighted and reads: Friends make us happy. (Leave Unstated.) A full text description is provided."}
+
+::: {.map-outline fig="fig-4-7-unstated"}
+{{< include /outlines/ch04/Dependent_Reason_7_unstated_list.md >}}
+:::
+
+We communicated the argument like this:
+
+> "(1) We shouldn't aspire to be as independent and autonomous as possible. After all, (3) gratitude and forgiveness require interdependence so (2) some virtues require a level of interdependence. And (4) we shouldn't aspire to anything that interferes with our attainment of virtue because (5) attaining virtues will bring us happiness since (6) virtues will attract friends to us."
+
+## Supplying Independent Reasons
+
+Of course, this argument has only one line of reasoning and, as we've seen, arguments with only one line of reasoning are structurally vulnerable: one bad premise or one bad inference will take the whole thing down. Now that we know about independent reasons, **we can increase the stability of our argument by providing another independent line of reasoning for our conclusion**: we simply identify the theme of our existing line of reasoning and find a supporting idea that has a different theme.
+
+So, what is the theme of our argument so far? It's something like "virtue acquisition." Now, what's another *kind* of reason that we could give someone to convince her that she shouldn't aspire to be as independent and autonomous as possible, something that has *nothing to do with acquiring virtues*?
+
+Maybe we can make a case for ourselves along naturalistic lines. Human beings are a type of animal, after all, and many animals are interdependent. Furthermore, a line of reasoning that refers to our animal nature would be a nice complement to the existing line of reasoning, which appeals to virtue and so appears to be pitched at a slightly more "spiritual" plane.
+
+To construct this line of reasoning, we'll ask ourselves, "What is one naturalistic, animal-type, reason to think that we shouldn't aspire to be as independent and autonomous as possible?" "Human beings are social animals" seems to fit the bill.
+
+![The argument with Claim 8 added as an independent reason for Claim 1, through Inference E.](/images/ch04/Independent_Reason_8.png){#fig-4-7-claim8 width=672px fig-alt="Argument map concluding: 1) We shouldn't aspire to be as independent and autonomous as possible. Claim 1 is supported by Claims 2 and 4 together through Inference A, and separately by Claim 8, Human beings are social animals, through Inference E. Claim 2 is supported by Claim 3 through Inference B, Claim 4 is supported by Claim 5 through Inference C, and Claim 5 is supported by Claims 6 and 7 together through Inference D; Claim 7 is highlighted and marked Leave Unstated. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-7-claim8"}
+{{< include /outlines/ch04/Independent_Reason_8_list.md >}}
+:::
+
+We can now develop this line of reasoning exactly as we developed the first one: shoring up inferences by providing dependent reasons where necessary, supporting any claims that require support, and repeating this process until we reach claims that we think are acceptable to take as premises.
+
+Does Inference E need to be strengthened? Maybe, so let's fill in the dependent reason.
+
+We'll identify that dependent reason by starting with the "if… then…" sentence that takes Claim 8 as the front part and Claim 1 as the back part:
+
+-   "If human beings are social animals then we shouldn't aspire to be as independent and autonomous as possible."
+
+Now we might form a more general claim by identifying what the front part and the back part have in common and replacing it with a broader notion.
+
+Because the "we" in the back part refers to human beings, let's replace it with "a species." That gives us:
+
+-   "If a species is a social animal then it shouldn't aspire to be as independent and autonomous as possible."
+
+If we want a sentence that sounds a bit more natural, because we will be writing this eventually, we can replace that "If… then…" sentence with something like:
+
+-   "Social animals shouldn't aspire to be as independent and autonomous as possible."
+
+Let's add that to the map.
+
+![The argument with Claim 9 added as a dependent reason working with Claim 8 to support Claim 1 through Inference E.](/images/ch04/Independent_Reason_9.png){#fig-4-7-claim9 width=882px fig-alt="Argument map concluding: 1) We shouldn't aspire to be as independent and autonomous as possible. Claim 1 is supported by Claims 2 and 4 together through Inference A, and separately by Claims 8 and 9 together through Inference E. Claim 2 is supported by Claim 3 through Inference B, Claim 4 is supported by Claim 5 through Inference C, and Claim 5 is supported by Claims 6 and 7 together through Inference D; Claim 7 is highlighted and marked Leave Unstated. Claim 8 reads: Human beings are social animals. Claim 9 reads: Social animals shouldn't aspire to be as independent and autonomous as possible. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-7-claim9"}
+{{< include /outlines/ch04/Independent_Reason_9_list.md >}}
+:::
+
+Now, do Claims 8 or 9 require support? Claim 9 looks okay but someone might disagree with Claim 8, so what could we say in support of it? How could we convince someone that human beings are social animals? Maybe we could point out that our closest nonhuman relatives are social animals.
+
+![The argument with Claim 10 added to support Claim 8 through Inference F.](/images/ch04/Independent_Reason_10.png){#fig-4-7-claim10 width=890px fig-alt="Argument map concluding: 1) We shouldn't aspire to be as independent and autonomous as possible. Claim 1 is supported by Claims 2 and 4 together through Inference A, and separately by Claims 8 and 9 together through Inference E. Claim 2 is supported by Claim 3 through Inference B, Claim 4 is supported by Claim 5 through Inference C, and Claim 5 is supported by Claims 6 and 7 together through Inference D; Claim 7 is highlighted and marked Leave Unstated. Claim 8 is supported by Claim 10, Our closest nonhuman relatives are social animals, through Inference F. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-7-claim10"}
+{{< include /outlines/ch04/Independent_Reason_10_list.md >}}
+:::
+
+Inference F isn't perfect, but I think it's okay.
+
+I could, however, imagine someone not accepting Claim 10, so what could we say to support that claim? How about "Chimpanzees are our closest nonhuman relatives" and "Chimpanzees are social animals"?
+
+![The argument with Claims 11 and 12 added as dependent reasons supporting Claim 10 through Inference G.](/images/ch04/Independent_Reason_11_12.png){#fig-4-7-full-1 width=961px fig-alt="Argument map concluding: 1) We shouldn't aspire to be as independent and autonomous as possible. Claim 1 is supported by Claims 2 and 4 together through Inference A, and separately by Claims 8 and 9 together through Inference E. Claim 2 is supported by Claim 3 through Inference B, Claim 4 is supported by Claim 5 through Inference C, and Claim 5 is supported by Claims 6 and 7 together through Inference D; Claim 7 is highlighted and marked Leave Unstated. Claim 8 is supported by Claim 10 through Inference F, and Claim 10 is supported by Claims 11 and 12 together through Inference G: Chimpanzees are our closest nonhuman relatives, and Chimpanzees are social animals. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-7-full-1"}
+{{< include /outlines/ch04/Independent_Reason_11_12_list.md >}}
+:::
+
+Notice that when we asked what might support Claim 10, we naturally produced two dependent reasons. That's fine. We don't always need to follow our procedure to the letter: first finding *one* claim that supports another and then filling in the dependent reason if we want to strengthen the inference. The steps are simply guides to get us started and to keep us on the right track. It is very useful, however, for us to treat the two ideas that occurred to us *separately* and give them separate boxes. That way, we can support one of those claims with additional reasons if we want to. **Even when we think of multiple claims at once, we should have only one claim in each box**.
+
+Also, you might be wondering why we're not providing dependent reasons to strengthen each and every inference. When I said that "Inference F isn't perfect, but I think it's okay," why am I okay with just "okay"? Why not strengthen that inference by adding the dependent reason "If a species' closest relatives are social animals then that species is social too"?
+
+Basically, **there's almost *always* a trade-off between perfection and accessibility**. The closer a car comes to perfection, for instance, the more concerned its owner becomes about every little nick and scratch. The more perfect a person appears to be, the less approachable she is. Of course, we want our cars to be fundamentally sound, and we might not care for people who are completely incompetent in every respect, but we have to be careful when we ask for perfection, or something close to it, because we might not like what we get. Sometimes "pretty good" is exactly what we want. Similarly, we can always make our inferences absolutely perfect by adding dependent reasons, but there's a cost: **if the inference was reasonably strong in the first place, adding the dependent reason can make our map unnecessarily complex**.
+
+This map is good enough, and "good enough" is sometimes better than "logically perfect."
+
+## Communicating the Argument
+
+All that remains is for us to communicate this argument by writing it up. Now that we've seen arguments without inference indicator expressions, we can use our own best judgment about whether or not we want to note a given inference with a word like "because" or "therefore." **We should feel free, at this point, to dispense with inference indicator expressions if we think that our reader will be able to recognize an inference without them**.
+
+Furthermore, now that we've seen arguments with independent lines of reasoning, **we should take care, when necessary, to help our readers recognize when the argument we're giving has independent branches**.
+
+There are a number of ways to indicate the presence of separate lines of reasoning. Perhaps the most obvious is to actually enumerate them. "There are a variety of reasons to believe that Sharon embezzled the money," we might say. "First, she's been living beyond her means. Just look at the house she bought! Second, she refused to take the lie-detector test. Only a guilty person would do that. And third, she's fled to Barbados."
+
+We can also signal the introduction of a new line of reasoning with expressions like "furthermore," "besides," and "as if that weren't enough." For instance, we could rewrite the previous argument as "Of course Sharon embezzled the money. She's been living beyond her means. Just look at the house she bought! Besides, she refused to take the lie-detector test. Only a guilty person would do that. And as if that weren't enough, she's fled to Barbados." Any method of marking independent lines of reasoning will do as long as it successfully lets the reader identify the branches of the argument in a rhetorically pleasing fashion.
+
+And finally, with the introduction of multiple lines of reasoning we have more options about where to put our ultimate conclusion. In Chapter 2, we noted that we should put our conclusion at the beginning or the end of the passage: at the end if it was controversial and at the beginning otherwise. Placing the conclusion in the middle of the passage would have made for a very confusing passage. Now, however, **we *may* put our conclusion at the middle of a passage, as long as we put it between independent lines of reasoning**.
+
+Returning to Sharon, for example, we could write "Sharon has been living beyond her means. Just look at the house she bought! (1) I'm pretty sure she embezzled the money. Furthermore, she refused to take the lie-detector test. Only a guilty person would do that. And as if that weren't enough, she's fled to Barbados."
+
+More than anything else, we should make sure that our passage is well-organized! **We should finish presenting one line of reasoning, for example, before touching upon another**.
+
+Let's apply these new observations to the communication of our argument by keeping the first line of reasoning exactly as we wrote it up in Chapter 3, introducing the new line of reasoning with "There's another way to see this, too," and using inference indicator expressions only where we think they're needed.
+
+> "(1) We shouldn't aspire to be as independent and autonomous as possible. After all, (3) gratitude and forgiveness require interdependence so (2) some virtues require a level of interdependence. And (4) we shouldn't aspire to anything that interferes with our attainment of virtue because (5) attaining virtues will bring us happiness since (6) virtues will attract friends to us. There's another way to see this, too. (9) Social animals shouldn't aspire to be as independent and autonomous as possible, and (8) human beings are social animals. (10) Our closest nonhuman relatives are social animals because (11) chimpanzees are our closest nonhuman relatives and (12) they are social animals."
+
+![The completed argument, with two independent lines of reasoning for Claim 1.](/images/ch04/Independent_Reason_11_12.png){#fig-4-7-full-2 width=961px fig-alt="Argument map concluding: 1) We shouldn't aspire to be as independent and autonomous as possible. Claim 1 is supported by Claims 2 and 4 together through Inference A, and separately by Claims 8 and 9 together through Inference E. Claim 2 is supported by Claim 3 through Inference B, Claim 4 is supported by Claim 5 through Inference C, and Claim 5 is supported by Claims 6 and 7 together through Inference D; Claim 7 is highlighted and marked Leave Unstated. Claim 8 is supported by Claim 10 through Inference F, and Claim 10 is supported by Claims 11 and 12 together through Inference G. A full text description is provided."}
+
+::: {.map-outline fig="fig-4-7-full-2"}
+{{< include /outlines/ch04/Independent_Reason_11_12_list.md >}}
+:::
+
+### The Order of Communication vs. the Order of Construction
+
+Can you see why I decided to say Claim 9 *before* I said Claim 8 when I wrote the argument, even though we thought of Claim 8 before we thought of Claim 9 when constructing the argument? It has to do with lifting my finger.
+
+We saw in Chapter 3 that we should try to write in a way that we can trace on the map, going up and down inference lines and back and forth between dependent reasons, while lifting our finger as seldom as possible.
+
+If we said Claim 8 first, we'd have two options:
+
+-   We could say Claim 9 next, double-back to Claim 8, and then go down to Claims 10, 11, and 12. But that's inefficient.
+-   We could say Claims 10, 11, and 12 next, in which case we'd need to lift our finger and go *way up* to Claim 9. Not only is that inefficient, but it's expecting our reader to remember Claim 8 after reading the intervening Claims 10, 11, and 12 in order to combine it with Claim 9. That's a big ask.
+
+By saying Claim 9 first, we communicate the line of reasoning on the right in a way that makes it as easy as possible for our reader to follow.
+
+In general, **the order in which we communicate an argument might differ from the order in which we constructed an argument**. Mapping an argument before we write it gives us the chance to make strategic decisions about the order in which we state our claims.
+
+## Summary of Constructing Arguments
+
+In this chapter, we refined our ability to construct our own arguments. In particular, we learned:
+
+-   How to supply independent lines of reasoning to our argument.
+-   How to clearly distinguish between different lines of reasoning when communicating our argument.
+-   How to selectively use inference indicator expressions when communicating our argument.
+-   That the order in which we state the claims when we communicate our argument might not be the same as the order in which we added the claims when we constructed that argument.
+
+Now that we have some proficiency with independent reasons and lines of reasoning, it's time to look at something that we've been anticipating for a while now: arguments with missing conclusions.

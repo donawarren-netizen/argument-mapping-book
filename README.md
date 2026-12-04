@@ -12,7 +12,7 @@ Licensed under CC BY-NC-SA 4.0 — see [LICENSE.md](LICENSE.md).
 | Path | What it is |
 |---|---|
 | `_quarto.yml` | Book settings, including the list of chapters and sections |
-| `chapters/ch05/05-01-introduction.qmd` | One file per section (text + figures) |
+| `chapters/ch05/05-00-introduction.qmd` | One file per section (text + figures) |
 | `images/ch05/` | Map images and illustrations for Chapter 5 |
 | `outlines/ch05/` | The converter's `_list.md` outlines, one per map |
 | `filters/` | Build helpers: collapsible text descriptions, Word appendices, Word figure numbers and alt text |
