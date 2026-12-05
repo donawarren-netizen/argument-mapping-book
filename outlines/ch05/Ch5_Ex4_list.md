@@ -1,0 +1,12 @@
+- 1\) Only people with strong emotions are good leaders.
+    - Inference D
+        - b\) Good leaders need to understand their own emotions.
+            - Inference B
+                - a\) Good leaders engage people’s emotions.
+                    - Inference A
+                        - 2\) Good leaders motivate people. (Stopping Point)
+                        - 3\) In order to motivate people, you need to engage their emotions. (Stopping Point)
+                - 4\) In order to engage other people’s emotions, you need to understand your own emotions. (Stopping Point)
+        - 5\) You can’t understand your own emotions unless you have strong emotions.
+            - Inference C
+                - 6\) Only people with strong emotions spend much time thinking about them. (Stopping Point)

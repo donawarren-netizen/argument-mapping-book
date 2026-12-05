@@ -1,0 +1,3 @@
+- 5\) You can’t understand your own emotions unless you have strong emotions.
+    - Inference C
+        - 6\) Only people with strong emotions spend much time thinking about them. (Stopping Point)

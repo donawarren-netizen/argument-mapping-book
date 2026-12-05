@@ -1,0 +1,7 @@
+- b\) Good leaders need to understand their own emotions.
+    - Inference B
+        - a\) Good leaders engage people’s emotions.
+            - Inference A
+                - 2\) Good leaders motivate people. (Stopping Point)
+                - 3\) In order to motivate people, you need to engage their emotions. (Stopping Point)
+        - 4\) In order to engage other people’s emotions, you need to understand your own emotions. (Stopping Point)

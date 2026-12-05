@@ -1,0 +1,211 @@
+# 5.4 Example 4
+
+## Step 1 – Recognizing an Argument
+
+What do you think of this passage? Is it trying to convince us of something? Does it contain an argument?
+
+> "Good leaders motivate people. In order to motivate people, you need to engage their emotions. In order to engage other people's emotions, you need to understand your own emotions. You can't understand your own emotions unless you have strong emotions, though, because only people with strong emotions spend much time thinking about them. It follows from this that only people with strong emotions are good leaders."
+
+This looks like an argument to me. Let's analyze it!
+
+## Step 2 – Analyzing the Argument
+
+This passage is trying to convince us that only people with strong emotions are good leaders, so that's the ultimate conclusion.
+
+> "Good leaders motivate people. In order to motivate people, you need to engage their emotions. In order to engage other people's emotions, you need to understand your own emotions. You can't understand your own emotions unless you have strong emotions, though, because only people with strong emotions spend much time thinking about them. It follows from this that (1) only people with strong emotions are good leaders."
+
+The first two sentences in the passage seem to be part of the argument. How are they related to each other? They have the same theme, so they're not independent reasons and it doesn't seem as though one of them is being given as reason to believe the other. It's probable, then, that these claims are dependent reasons. Let's see what follows from them.
+
+> "(2) Good leaders motivate people. (3) In order to motivate people, you need to engage their emotions. In order to engage other people's emotions, you need to understand your own emotions. You can't understand your own emotions unless you have strong emotions, though, because only people with strong emotions spend much time thinking about them. It follows from this that (1) only people with strong emotions are good leaders."
+
+![Claims 2 and 3 as dependent reasons for a conclusion not yet identified.](/images/ch05/Ch5_Ex4_2and3.png){#fig-5-4-23-1 width=407px fig-alt="Argument map with a question mark in place of the conclusion, supported by Claims 2 and 3 together through Inference A. Claim 2: Good leaders motivate people. Claim 3: In order to motivate people, you need to engage their emotions. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-4-23-1"}
+{{< include /outlines/ch05/Ch5_Ex4_2and3_list.md >}}
+:::
+
+Claims 2 and 3 have "motivate people" in common. The left-over concept from Claim 2 is "good leader" and the left-over concept from Claim 3 is "engage people's emotions." Consequently, using the Puzzle Piece Test, the conclusion that follows from Claims 2 and 3 is "good leaders engage people's emotions."
+
+Because this claim isn't stated in the argument, we'll assign it a letter and fill it in.
+
+> "(2) Good leaders motivate people. (3) In order to motivate people, you need to engage their emotions. In order to engage other people's emotions, you need to understand your own emotions. You can't understand your own emotions unless you have strong emotions, though, because only people with strong emotions spend much time thinking about them. It follows from this that (1) only people with strong emotions are good leaders."
+
+![Claims 2 and 3 as dependent reasons for the unstated subconclusion, 'a'.](/images/ch05/Ch5_Ex4_sub_a.png){#fig-5-4-a-1 width=407px fig-alt="Argument map concluding: a) Good leaders engage people’s emotions, supported by Claims 2 and 3 together through Inference A. Claim 2: Good leaders motivate people. Claim 3: In order to motivate people, you need to engage their emotions. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-4-a-1"}
+{{< include /outlines/ch05/Ch5_Ex4_sub_a_list.md >}}
+:::
+
+The next claim in the argument is "in order to engage the people's emotions, you need to understand your own emotions." How is it related to the part of the argument we've already mapped?
+
+> "(2) Good leaders motivate people. (3) In order to motivate people, you need to engage their emotions. (4) In order to engage other people's emotions, you need to understand your own emotions. You can't understand your own emotions unless you have strong emotions, though, because only people with strong emotions spend much time thinking about them. It follows from this that (1) only people with strong emotions are good leaders."
+
+It looks like Claim 4 is a dependent reason with our missing subconclusion 'a', so let's see if something follows from them.
+
+![Claim 'a' and Claim 4 as dependent reasons for a conclusion not yet identified.](/images/ch05/Ch5_Ex4_sub_a_and4.png){#fig-5-4-a4-1 width=587px fig-alt="Argument map with a question mark in place of the conclusion, supported by Claim ‘a’ and Claim 4 together through Inference B. Claim ‘a’, Good leaders engage people’s emotions, is supported by Claims 2 and 3 together through Inference A. Claim 2: Good leaders motivate people. Claim 3: In order to motivate people, you need to engage their emotions. Claim 4: In order to engage other people’s emotions, you need to understand your own emotions. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-4-a4-1"}
+{{< include /outlines/ch05/Ch5_Ex4_sub_a_and4_list.md >}}
+:::
+
+The concept shared by Claim 'a' and Claim 4 is "engaging other people's emotions." Putting the left-over concepts together, we get "Good leaders (from 'a') need to understand their own emotions (from 4)."
+
+This conclusion isn't stated in the argument either, so we'll assign it a new letter and fill it in.
+
+> "(2) Good leaders motivate people. (3) In order to motivate people, you need to engage their emotions. (4) In order to engage other people's emotions, you need to understand your own emotions. You can't understand your own emotions unless you have strong emotions, though, because only people with strong emotions spend much time thinking about them. It follows from this that (1) only people with strong emotions are good leaders."
+
+![Claim 'a' and Claim 4 as dependent reasons for a second unstated subconclusion, 'b'.](/images/ch05/Ch5_Ex4_sub_b.png){#fig-5-4-b-1 width=587px fig-alt="Argument map concluding: b) Good leaders need to understand their own emotions, supported by Claim ‘a’ and Claim 4 together through Inference B. Claim ‘a’, Good leaders engage people’s emotions, is supported by Claims 2 and 3 together through Inference A. Claim 2: Good leaders motivate people. Claim 3: In order to motivate people, you need to engage their emotions. Claim 4: In order to engage other people’s emotions, you need to understand your own emotions. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-4-b-1"}
+{{< include /outlines/ch05/Ch5_Ex4_sub_b_list.md >}}
+:::
+
+### Multiple Missing Subconclusions
+
+This is the first time we've supplied more than one missing conclusion! **There is no limit on the number of missing conclusions that an argument can have**, and as you can see, the process of filling in multiple missing conclusions is exactly the same as the process of filling in a single missing conclusion. You just do it repeatedly!
+
+The next sentence contains two claims connected with an inference indicator expression, so we should represent that inference right away.
+
+> "(2) Good leaders motivate people. (3) In order to motivate people, you need to engage their emotions. (4) In order to engage other people's emotions, you need to understand your own emotions. (5) You can't understand your own emotions unless you have strong emotions, though, because (6) only people with strong emotions spend much time thinking about them. It follows from this that (1) only people with strong emotions are good leaders."
+
+![Claim 6 supports Claim 5 through Inference C.](/images/ch05/Ch5_Ex4_5and6.png){#fig-5-4-56-1 width=267px fig-alt="Argument map concluding: 5) You can’t understand your own emotions unless you have strong emotions, supported through Inference C by Claim 6: Only people with strong emotions spend much time thinking about them. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-4-56-1"}
+{{< include /outlines/ch05/Ch5_Ex4_5and6_list.md >}}
+:::
+
+Now, how are these parts of the argument related to each other?
+
+![The first part of the argument: the map ending in the unstated subconclusion, 'b'.](/images/ch05/Ch5_Ex4_sub_b.png){#fig-5-4-b-2 width=587px fig-alt="Argument map concluding: b) Good leaders need to understand their own emotions, supported by Claim ‘a’ and Claim 4 together through Inference B. Claim ‘a’, Good leaders engage people’s emotions, is supported by Claims 2 and 3 together through Inference A. Claim 2: Good leaders motivate people. Claim 3: In order to motivate people, you need to engage their emotions. Claim 4: In order to engage other people’s emotions, you need to understand your own emotions. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-4-b-2"}
+{{< include /outlines/ch05/Ch5_Ex4_sub_b_list.md >}}
+:::
+
+![The second part of the argument: Claim 6 supports Claim 5.](/images/ch05/Ch5_Ex4_5and6.png){#fig-5-4-56-2 width=267px fig-alt="Argument map concluding: 5) You can’t understand your own emotions unless you have strong emotions, supported through Inference C by Claim 6: Only people with strong emotions spend much time thinking about them. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-4-56-2"}
+{{< include /outlines/ch05/Ch5_Ex4_5and6_list.md >}}
+:::
+
+Claims 'b' and 5 have something in common ("understanding one's own emotions"), so they might be dependent reasons. Joining the left-over concepts from 'b' and 5, we get "Good leaders need something they can't have unless they have strong emotions." We can rephrase that as "Good leaders need to have strong emotions." This is virtually the same as the ultimate conclusion, "only people with strong emotions are good leaders," so we've completed the map!
+
+> "(2) Good leaders motivate people. (3) In order to motivate people, you need to engage their emotions. (4) In order to engage other people's emotions, you need to understand your own emotions. (5) You can't understand your own emotions unless you have strong emotions, though, because (6) only people with strong emotions spend much time thinking about them. It follows from this that (1) only people with strong emotions are good leaders."
+
+![The complete map: the unstated subconclusion, 'b', and Claim 5 together support the ultimate conclusion.](/images/ch05/Ch5_Ex4.png){#fig-5-4-full-1 width=831px fig-alt="Argument map concluding: 1) Only people with strong emotions are good leaders, supported by Claim ‘b’ and Claim 5 together through Inference D. Claim ‘b’, Good leaders need to understand their own emotions, is supported by Claim ‘a’ and Claim 4 together through Inference B. Claim ‘a’, Good leaders engage people’s emotions, is supported by Claims 2 and 3 together through Inference A. Claim 2: Good leaders motivate people. Claim 3: In order to motivate people, you need to engage their emotions. Claim 4: In order to engage other people’s emotions, you need to understand your own emotions. Claim 5, You can’t understand your own emotions unless you have strong emotions, is supported through Inference C by Claim 6: Only people with strong emotions spend much time thinking about them. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-4-full-1"}
+{{< include /outlines/ch05/Ch5_Ex4_list.md >}}
+:::
+
+## Step 3 – Evaluating the Argument
+
+So what should we make of this argument? Is it good or bad?
+
+> "(2) Good leaders motivate people. (3) In order to motivate people, you need to engage their emotions. (4) In order to engage other people's emotions, you need to understand your own emotions. (5) You can't understand your own emotions unless you have strong emotions, though, because (6) only people with strong emotions spend much time thinking about them. It follows from this that (1) only people with strong emotions are good leaders."
+
+![The complete map: the unstated subconclusion, 'b', and Claim 5 together support the ultimate conclusion.](/images/ch05/Ch5_Ex4.png){#fig-5-4-full-2 width=831px fig-alt="Argument map concluding: 1) Only people with strong emotions are good leaders, supported by Claim ‘b’ and Claim 5 together through Inference D. Claim ‘b’, Good leaders need to understand their own emotions, is supported by Claim ‘a’ and Claim 4 together through Inference B. Claim ‘a’, Good leaders engage people’s emotions, is supported by Claims 2 and 3 together through Inference A. Claim 2: Good leaders motivate people. Claim 3: In order to motivate people, you need to engage their emotions. Claim 4: In order to engage other people’s emotions, you need to understand your own emotions. Claim 5, You can’t understand your own emotions unless you have strong emotions, is supported through Inference C by Claim 6: Only people with strong emotions spend much time thinking about them. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-4-full-2"}
+{{< include /outlines/ch05/Ch5_Ex4_list.md >}}
+:::
+
+My attention is immediately drawn to Claim 5, the assertion that you can't understand your own emotions unless you have strong emotions. I'm not sure that's true. Claim 5 is a subconclusion, though, so I shouldn't just reject it. Instead, I should inspect the reasoning that the argument offers on its behalf.
+
+Inference C takes us from Claim 6, "Only people with strong emotions spend much time thinking about them" to Claim 5, "You can't understand your own emotions unless you have strong emotions." Is that inference strong?
+
+Well, the inference is assuming this missing premise:
+
+-   "If only people with strong emotions spend much time thinking about them (Claim 6) then you can't understand your own emotions unless you have strong emotions (Claim 5)."
+
+We could generalize from that by replacing the common notion of "emotions" with a broader term. Let's just use "X" for that term and get,
+
+-   "If only people with strong X spend much time thinking about X then you can't understand your own X unless you have strong X."
+
+What's the most salient concept unique to the front part? I'd say it's "spending time thinking." What's the salient concept unique to the back part? Probably "understanding." It looks like the missing premise is something like, "Only people who spend time thinking about something can understand it."
+
+Because that missing premise is probably true, Inference C is reasonably strong.
+
+> "(2) Good leaders motivate people. (3) In order to motivate people, you need to engage their emotions. (4) In order to engage other people's emotions, you need to understand your own emotions. (5) You can't understand your own emotions unless you have strong emotions, though, because (6) only people with strong emotions spend much time thinking about them. It follows from this that (1) only people with strong emotions are good leaders."
+
+![Inference C is reasonably strong: its missing premise is probably true.](/images/ch05/Ch5_Ex4_Eval_pt1.png){#fig-5-4-eval1-1 width=961px fig-alt="Argument map concluding: 1) Only people with strong emotions are good leaders, supported by Claim ‘b’ and Claim 5 together through Inference D. Claim ‘b’, Good leaders need to understand their own emotions, is supported by Claim ‘a’ and Claim 4 together through Inference B. Claim ‘a’, Good leaders engage people’s emotions, is supported by Claims 2 and 3 together through Inference A. Claim 2: Good leaders motivate people. Claim 3: In order to motivate people, you need to engage their emotions. Claim 4: In order to engage other people’s emotions, you need to understand your own emotions. Claim 5, You can’t understand your own emotions unless you have strong emotions, is supported through Inference C, evaluated as reasonably strong, by Claim 6: Only people with strong emotions spend much time thinking about them, together with the missing premise a): Only people who spend time thing about something can understand it, evaluated as probably true. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-4-eval1-1"}
+{{< include /outlines/ch05/Ch5_Ex4_Eval_pt1_list.md >}}
+:::
+
+If there's a problem with Claim 5, we can't trace it to Inference C. What about Claim 6? Is that true? Is it the case that only people with strong emotions spend much time thinking about them? I don't think so. Anyone can reflect upon their emotions, and people who want to improve their interactions with others might be highly motivated to do so, even if their emotions aren't unusually strong.
+
+> "(2) Good leaders motivate people. (3) In order to motivate people, you need to engage their emotions. (4) In order to engage other people's emotions, you need to understand your own emotions. (5) You can't understand your own emotions unless you have strong emotions, though, because (6) only people with strong emotions spend much time thinking about them. It follows from this that (1) only people with strong emotions are good leaders."
+
+![Claim 6 is probably false, although Inference C is reasonably strong.](/images/ch05/Ch5_Ex4_Eval_pt2.png){#fig-5-4-eval2-1 width=961px fig-alt="Argument map concluding: 1) Only people with strong emotions are good leaders, supported by Claim ‘b’ and Claim 5 together through Inference D. Claim ‘b’, Good leaders need to understand their own emotions, is supported by Claim ‘a’ and Claim 4 together through Inference B. Claim ‘a’, Good leaders engage people’s emotions, is supported by Claims 2 and 3 together through Inference A. Claim 2: Good leaders motivate people. Claim 3: In order to motivate people, you need to engage their emotions. Claim 4: In order to engage other people’s emotions, you need to understand your own emotions. Claim 5, You can’t understand your own emotions unless you have strong emotions, is supported through Inference C, evaluated as reasonably strong, by Claim 6: Only people with strong emotions spend much time thinking about them, evaluated as probably false, together with the missing premise a): Only people who spend time thing about something can understand it, evaluated as probably true. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-4-eval2-1"}
+{{< include /outlines/ch05/Ch5_Ex4_Eval_pt2_list.md >}}
+:::
+
+Although my attention was immediately drawn to Claim 5, a subconclusion, the source of my disagreement is really Claim 6, a premise. And because there is only one line of reasoning in this argument, my rejection of Claim 6 leads me to say that the argument as a whole is bad. Perhaps you agree.
+
+## Summary of Example 4
+
+Example 4 asked us to consider this passage:
+
+> "Good leaders motivate people. In order to motivate people, you need to engage their emotions. In order to engage other people's emotions, you need to understand your own emotions. You can't understand your own emotions unless you have strong emotions, though, because only people with strong emotions spend much time thinking about them. It follows from this that only people with strong emotions are good leaders."
+
+### Step 1 – Recognizing an Argument
+
+We decided that this passage contains an argument.
+
+### Step 2 – Analyzing the Argument
+
+We identified the ultimate conclusion as "only people with strong emotions are good leaders," and we decided that the first two sentences gave us claims that act as dependent reasons in support of a missing conclusion.
+
+> "(2) Good leaders motivate people. (3) In order to motivate people, you need to engage their emotions. In order to engage other people's emotions, you need to understand your own emotions. You can't understand your own emotions unless you have strong emotions, though, because only people with strong emotions spend much time thinking about them. It follows from this that (1) only people with strong emotions are good leaders."
+
+![Claims 2 and 3 as dependent reasons for the unstated subconclusion, 'a'.](/images/ch05/Ch5_Ex4_sub_a.png){#fig-5-4-a-2 width=407px fig-alt="Argument map concluding: a) Good leaders engage people’s emotions, supported by Claims 2 and 3 together through Inference A. Claim 2: Good leaders motivate people. Claim 3: In order to motivate people, you need to engage their emotions. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-4-a-2"}
+{{< include /outlines/ch05/Ch5_Ex4_sub_a_list.md >}}
+:::
+
+We determined that the next claim acts as a dependent reason with the missing subconclusion to support *another* missing subconclusion. It was the first time we'd seen an argument with multiple missing subconclusions.
+
+> "(2) Good leaders motivate people. (3) In order to motivate people, you need to engage their emotions. (4) In order to engage other people's emotions, you need to understand your own emotions. You can't understand your own emotions unless you have strong emotions, though, because only people with strong emotions spend much time thinking about them. It follows from this that (1) only people with strong emotions are good leaders."
+
+![Claim 'a' and Claim 4 as dependent reasons for a second unstated subconclusion, 'b'.](/images/ch05/Ch5_Ex4_sub_b.png){#fig-5-4-b-3 width=587px fig-alt="Argument map concluding: b) Good leaders need to understand their own emotions, supported by Claim ‘a’ and Claim 4 together through Inference B. Claim ‘a’, Good leaders engage people’s emotions, is supported by Claims 2 and 3 together through Inference A. Claim 2: Good leaders motivate people. Claim 3: In order to motivate people, you need to engage their emotions. Claim 4: In order to engage other people’s emotions, you need to understand your own emotions. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-4-b-3"}
+{{< include /outlines/ch05/Ch5_Ex4_sub_b_list.md >}}
+:::
+
+The next sentence gave us two claims connected with an inference indicator expression, so we represented that relationship right away.
+
+> "(2) Good leaders motivate people. (3) In order to motivate people, you need to engage their emotions. (4) In order to engage other people's emotions, you need to understand your own emotions. (5) You can't understand your own emotions unless you have strong emotions, though, because (6) only people with strong emotions spend much time thinking about them. It follows from this that (1) only people with strong emotions are good leaders."
+
+![Claim 6 supports Claim 5 through Inference C.](/images/ch05/Ch5_Ex4_5and6.png){#fig-5-4-56-3 width=267px fig-alt="Argument map concluding: 5) You can’t understand your own emotions unless you have strong emotions, supported through Inference C by Claim 6: Only people with strong emotions spend much time thinking about them. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-4-56-3"}
+{{< include /outlines/ch05/Ch5_Ex4_5and6_list.md >}}
+:::
+
+Looking at those two parts of the argument, we saw that Claims 'b' and 5 were dependent reasons in support of the ultimate conclusion.
+
+> "(2) Good leaders motivate people. (3) In order to motivate people, you need to engage their emotions. (4) In order to engage other people's emotions, you need to understand your own emotions. (5) You can't understand your own emotions unless you have strong emotions, though, because (6) only people with strong emotions spend much time thinking about them. It follows from this that (1) only people with strong emotions are good leaders."
+
+![The complete map: the unstated subconclusion, 'b', and Claim 5 together support the ultimate conclusion.](/images/ch05/Ch5_Ex4.png){#fig-5-4-full-3 width=831px fig-alt="Argument map concluding: 1) Only people with strong emotions are good leaders, supported by Claim ‘b’ and Claim 5 together through Inference D. Claim ‘b’, Good leaders need to understand their own emotions, is supported by Claim ‘a’ and Claim 4 together through Inference B. Claim ‘a’, Good leaders engage people’s emotions, is supported by Claims 2 and 3 together through Inference A. Claim 2: Good leaders motivate people. Claim 3: In order to motivate people, you need to engage their emotions. Claim 4: In order to engage other people’s emotions, you need to understand your own emotions. Claim 5, You can’t understand your own emotions unless you have strong emotions, is supported through Inference C by Claim 6: Only people with strong emotions spend much time thinking about them. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-4-full-3"}
+{{< include /outlines/ch05/Ch5_Ex4_list.md >}}
+:::
+
+### Step 3 – Evaluating the Argument
+
+Our initial reaction was to reject Claim 5, but because that's a subconclusion, we traced our objection to Claim 6, which we decided was probably false. This was enough to make the argument bad as a whole.
+
+> "(2) Good leaders motivate people. (3) In order to motivate people, you need to engage their emotions. (4) In order to engage other people's emotions, you need to understand your own emotions. (5) You can't understand your own emotions unless you have strong emotions, though, because (6) only people with strong emotions spend much time thinking about them. It follows from this that (1) only people with strong emotions are good leaders."
+
+![Claim 6 is probably false, although Inference C is reasonably strong.](/images/ch05/Ch5_Ex4_Eval_pt2.png){#fig-5-4-eval2-2 width=961px fig-alt="Argument map concluding: 1) Only people with strong emotions are good leaders, supported by Claim ‘b’ and Claim 5 together through Inference D. Claim ‘b’, Good leaders need to understand their own emotions, is supported by Claim ‘a’ and Claim 4 together through Inference B. Claim ‘a’, Good leaders engage people’s emotions, is supported by Claims 2 and 3 together through Inference A. Claim 2: Good leaders motivate people. Claim 3: In order to motivate people, you need to engage their emotions. Claim 4: In order to engage other people’s emotions, you need to understand your own emotions. Claim 5, You can’t understand your own emotions unless you have strong emotions, is supported through Inference C, evaluated as reasonably strong, by Claim 6: Only people with strong emotions spend much time thinking about them, evaluated as probably false, together with the missing premise a): Only people who spend time thing about something can understand it, evaluated as probably true. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-4-eval2-2"}
+{{< include /outlines/ch05/Ch5_Ex4_Eval_pt2_list.md >}}
+:::
