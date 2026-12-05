@@ -10,4 +10,4 @@
         - 5\) You can’t understand your own emotions unless you have strong emotions.
             - Inference C \[Reasonably strong\]
                 - 6\) Only people with strong emotions spend much time thinking about them. \[Probably false\] (Stopping Point)
-                - a\) Only people who spend time thing about something can understand it. \[Probably true\] (Stopping Point)
+                - c\) Only people who spend time thinking about something can understand it. \[Probably true\] (Stopping Point)

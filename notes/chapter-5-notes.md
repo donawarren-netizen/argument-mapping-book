@@ -48,3 +48,4 @@ Entries written before Dec 4 use the old section numbers (introduction N.1, Exam
 - Other fixes: section number in the title; step heading dashes (en dashes, incl. the Summary's "Step 1 -"); figures moved out of block quotes; Word image sizes removed.
 - 5.4 mentions no other chapters or examples.
 - Checks: render with no warnings; fix-duplicate-ids 0 warnings; axe 0 violations light/dark, desktop/phone; no sideways scrolling; Word file has 5.4 after 5.3, Figures 1–16, and "Appendix to Chapter 5" with Section 5.4, Figures 1–16, letters a) and b) shown.
+- Dona's decisions (Dec 5): she sent corrected Ch5_Ex4_Eval_pt1 and _Eval_pt2 .mup and PDFs with the missing premise relabelled "c)" and "thinking" (width still 961); alt text updated to match. Claim 4 now quoted as "in order to engage other people's emotions". Typo fixes kept. Rechecked: render with no warnings; axe 0 violations light/dark, desktop/phone; Word file shows c) in the appendix.
