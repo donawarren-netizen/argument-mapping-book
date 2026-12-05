@@ -68,6 +68,7 @@ book:
         - chapters/ch05/05-02-example-2.qmd
         - chapters/ch05/05-03-example-3.qmd
         - chapters/ch05/05-04-example-4.qmd
+        - chapters/ch05/05-05-example-5.qmd
 
 lang: en
 license: "CC BY-NC-SA"

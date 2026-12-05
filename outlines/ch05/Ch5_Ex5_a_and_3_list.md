@@ -1,0 +1,10 @@
+- ? (conclusion not yet identified)
+    - Inference C
+        - a\) Some people with strong emotions cannot think critically about their emotions.
+            - Inference A
+                - 1\) Some people with strong emotions aren’t introspective. (Stopping Point)
+                - 2\) In order to think critically about one’s emotions, one needs to be somewhat introspective. (Stopping Point)
+        - 3\) Good leaders need to think critically about their emotions.
+            - Inference B
+                - 4\) Emotional reactions can be misleading. (Stopping Point)
+                - 5\) Good leaders need to not be misled. (Stopping Point)

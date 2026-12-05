@@ -1,0 +1,185 @@
+# 5.5 Example 5
+
+## Step 1 – Recognizing an Argument
+
+What about this passage? Does it contain an argument?
+
+> "Are all people with strong emotions good leaders? Well, some people with strong emotions aren't introspective, and in order to think critically about one's emotions, one needs to be somewhat introspective. Obviously, good leaders need to think critically about their emotions because emotional reactions can be misleading and because good leaders need to not be misled."
+
+This looks like an argument to me, so let's analyze it.
+
+## Step 2 – Analyzing the Argument
+
+What is the ultimate conclusion here? Because the passage starts with the question, "Are all people with strong emotions good leaders," it's reasonable to expect the ultimate conclusion to be an answer to that question. Skimming the rest of the passage, though, we don't see a clear answer stated, so it's likely that we have a missing ultimate conclusion. Let's just number the claims in the order they appear and see where we end up.
+
+The first two claims we get are connected with "and." Because "and" is an inference eraser, there's a good chance that these claims are dependent reasons, so let's see what follows from them.
+
+> "Are all people with strong emotions good leaders? Well, (1) some people with strong emotions aren't introspective, and (2) in order to think critically about one's emotions, one needs to be somewhat introspective. Obviously, good leaders need to think critically about their emotions because emotional reactions can be misleading and because good leaders need to not be misled."
+
+![Claims 1 and 2 as dependent reasons for a conclusion not yet identified.](/images/ch05/Ch5_Ex5_1and2.png){#fig-5-5-12-1 width=461px fig-alt="Argument map with a question mark in place of the conclusion, supported by Claims 1 and 2 together through Inference A. Claim 1: Some people with strong emotions aren’t introspective. Claim 2: In order to think critically about one’s emotions, one needs to be somewhat introspective. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-5-12-1"}
+{{< include /outlines/ch05/Ch5_Ex5_1and2_list.md >}}
+:::
+
+The concept shared by Claims 1 and 2 is "being introspective." The left-over concepts from Claim 1 are "Some people with strong emotions not" and the left-over concepts from Claim 2 are "think critically about one's emotions." Putting them together, we might get "Some people with strong emotions cannot think critically about their emotions," and that does, indeed, seem to be what follows from Claims 1 and 2. The argument never explicitly *states* that, though, so it's a missing conclusion that we'll fill in.
+
+> "Are all people with strong emotions good leaders? Well, (1) some people with strong emotions aren't introspective, and (2) in order to think critically about one's emotions, one needs to be somewhat introspective. Obviously, good leaders need to think critically about their emotions because emotional reactions can be misleading and because good leaders need to not be misled."
+
+![Claims 1 and 2 as dependent reasons for the unstated subconclusion, 'a'.](/images/ch05/Ch5_Ex5_a.png){#fig-5-5-a-1 width=461px fig-alt="Argument map concluding: a) Some people with strong emotions cannot think critically about their emotions, supported by Claims 1 and 2 together through Inference A. Claim 1: Some people with strong emotions aren’t introspective. Claim 2: In order to think critically about one’s emotions, one needs to be somewhat introspective. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-5-a-1"}
+{{< include /outlines/ch05/Ch5_Ex5_a_list.md >}}
+:::
+
+The next sentence contains three claims connected with "because… and because…". We learned in Chapter 3, Example 5, that "\[conclusion\] because \[reason 1\] and because \[reason 2\]" will frequently have \[reason 1\] and \[reason 2\] as dependent reasons in support of \[conclusion\].
+
+That makes good sense here since Claims 4 and 5 do seem to snap together to support Claim 3. Let's represent that relationship right away.
+
+> "Are all people with strong emotions good leaders? Well, (1) some people with strong emotions aren't introspective, and (2) in order to think critically about one's emotions, one needs to be somewhat introspective. Obviously, (3) good leaders need to think critically about their emotions because (4) emotional reactions can be misleading and because (5) good leaders need to not be misled."
+
+![The first part of the argument: Claims 1 and 2 support the unstated subconclusion, 'a'.](/images/ch05/Ch5_Ex5_a.png){#fig-5-5-a-2 width=461px fig-alt="Argument map concluding: a) Some people with strong emotions cannot think critically about their emotions, supported by Claims 1 and 2 together through Inference A. Claim 1: Some people with strong emotions aren’t introspective. Claim 2: In order to think critically about one’s emotions, one needs to be somewhat introspective. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-5-a-2"}
+{{< include /outlines/ch05/Ch5_Ex5_a_list.md >}}
+:::
+
+![The second part of the argument: Claims 4 and 5 as dependent reasons for Claim 3.](/images/ch05/Ch5_Ex5_3and4and5.png){#fig-5-5-345-1 width=407px fig-alt="Argument map concluding: 3) Good leaders need to think critically about their emotions, supported by Claims 4 and 5 together through Inference B. Claim 4: Emotional reactions can be misleading. Claim 5: Good leaders need to not be misled. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-5-345-1"}
+{{< include /outlines/ch05/Ch5_Ex5_3and4and5_list.md >}}
+:::
+
+Now, how are these parts of the argument related to each other? Let's think about the Principle of Proximity. If we look at the passage, Claims 2 and 3 seem to be right next to each other.
+
+> "Are all people with strong emotions good leaders? Well, (1) some people with strong emotions aren't introspective, and **(2) in order to think critically about one's emotions, one needs to be somewhat introspective.** Obviously, **(3) good leaders need to think critically about their emotions** because (4) emotional reactions can be misleading and because (5) good leaders need to not be misled."
+
+But they *aren't* adjacent to each other in the *reasoning*, because the author expects us to fill in the missing premise as soon as we read Claim 2, like this:
+
+> "Are all people with strong emotions good leaders? Well, (1) some people with strong emotions aren't introspective, and (2) in order to think critically about one's emotions, one needs to be somewhat introspective. **\[(a) "Some people with strong emotions cannot think critically about their emotions."\]** Obviously, **(3) good leaders need to think critically about their emotions** because (4) emotional reactions can be misleading and because (5) good leaders need to not be misled."
+
+It's the reasoning that matters, so the Principle of Proximity, if it applies here, applies to Claims 'a' and 3. And in fact, Claim 'a' does have something in common with Claim 3—the concept of thinking critically about one's emotions—so let's see if anything follows from Claims 'a' and 3 when we take them as dependent reasons.
+
+![Claim 'a' and Claim 3 as dependent reasons for a conclusion not yet identified.](/images/ch05/Ch5_Ex5_a_and_3.png){#fig-5-5-a3-1 width=857px fig-alt="Argument map with a question mark in place of the conclusion, supported by Claim ‘a’ and Claim 3 together through Inference C. Claim ‘a’, Some people with strong emotions cannot think critically about their emotions, is supported by Claims 1 and 2 together through Inference A. Claim 1: Some people with strong emotions aren’t introspective. Claim 2: In order to think critically about one’s emotions, one needs to be somewhat introspective. Claim 3, Good leaders need to think critically about their emotions, is supported by Claims 4 and 5 together through Inference B. Claim 4: Emotional reactions can be misleading. Claim 5: Good leaders need to not be misled. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-5-a3-1"}
+{{< include /outlines/ch05/Ch5_Ex5_a_and_3_list.md >}}
+:::
+
+The left-over concept in Claim 'a' is "some people with strong emotions cannot," and the left-over concept in Claim 3 is "good leaders." Putting those concepts together we get "Some people with strong emotions cannot be good leaders." That does, in fact, seem to be what follows from Claims 'a' and 3 so those claims are dependent reasons for that conclusion.
+
+But the argument never explicitly states that some people with strong emotions can't be good leaders, so let's put that in as another missing conclusion.
+
+> "Are all people with strong emotions good leaders? Well, (1) some people with strong emotions aren't introspective, and (2) in order to think critically about one's emotions, one needs to be somewhat introspective. Obviously, (3) good leaders need to think critically about their emotions because (4) emotional reactions can be misleading and because (5) good leaders need to not be misled."
+
+![The complete map: the unstated subconclusion, 'a', and Claim 3 together support the unstated ultimate conclusion, 'b'.](/images/ch05/Ch5_Ex5.png){#fig-5-5-full-1 width=857px fig-alt="Argument map concluding: b) Some people with strong emotions cannot be good leaders, supported by Claim ‘a’ and Claim 3 together through Inference C. Claim ‘a’, Some people with strong emotions cannot think critically about their emotions, is supported by Claims 1 and 2 together through Inference A. Claim 1: Some people with strong emotions aren’t introspective. Claim 2: In order to think critically about one’s emotions, one needs to be somewhat introspective. Claim 3, Good leaders need to think critically about their emotions, is supported by Claims 4 and 5 together through Inference B. Claim 4: Emotional reactions can be misleading. Claim 5: Good leaders need to not be misled. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-5-full-1"}
+{{< include /outlines/ch05/Ch5_Ex5_list.md >}}
+:::
+
+Because there are no more claims in the passage, we've mapped the entire argument!
+
+### Missing Ultimate Conclusion and Subconclusion
+
+And now we can see why the ultimate conclusion might have been hard to identify: it wasn't stated. In fact, this argument has a missing subconclusion *and* a missing ultimate conclusion.
+
+The more missing conclusions an argument has, the harder it can be to follow. As long as we draw the unstated conclusions when we come to them, however, this won't faze us at all.
+
+## Step 3 – Evaluating the Argument
+
+So, is this argument good or bad?
+
+> "Are all people with strong emotions good leaders? Well, (1) some people with strong emotions aren't introspective, and (2) in order to think critically about one's emotions, one needs to be somewhat introspective. Obviously, (3) good leaders need to think critically about their emotions because (4) emotional reactions can be misleading and because (5) good leaders need to not be misled."
+
+![The complete map: the unstated subconclusion, 'a', and Claim 3 together support the unstated ultimate conclusion, 'b'.](/images/ch05/Ch5_Ex5.png){#fig-5-5-full-2 width=857px fig-alt="Argument map concluding: b) Some people with strong emotions cannot be good leaders, supported by Claim ‘a’ and Claim 3 together through Inference C. Claim ‘a’, Some people with strong emotions cannot think critically about their emotions, is supported by Claims 1 and 2 together through Inference A. Claim 1: Some people with strong emotions aren’t introspective. Claim 2: In order to think critically about one’s emotions, one needs to be somewhat introspective. Claim 3, Good leaders need to think critically about their emotions, is supported by Claims 4 and 5 together through Inference B. Claim 4: Emotional reactions can be misleading. Claim 5: Good leaders need to not be misled. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-5-full-2"}
+{{< include /outlines/ch05/Ch5_Ex5_list.md >}}
+:::
+
+The inferences look strong. Accepting Claim 'a' and Claim 3 is a good reason to accept Claim 'b'. Accepting Claim 1 and Claim 2 is a good reason to accept Claim 'a'. And accepting Claim 4 and Claim 5 is good reason to accept Claim 3.
+
+> "Are all people with strong emotions good leaders? Well, (1) some people with strong emotions aren't introspective, and (2) in order to think critically about one's emotions, one needs to be somewhat introspective. Obviously, (3) good leaders need to think critically about their emotions because (4) emotional reactions can be misleading and because (5) good leaders need to not be misled."
+
+![Inferences A, B and C are all strong.](/images/ch05/Ch5_Ex5_Eval1.png){#fig-5-5-eval1-1 width=857px fig-alt="Argument map concluding: b) Some people with strong emotions cannot be good leaders, supported by Claim ‘a’ and Claim 3 together through Inference C, evaluated as strong. Claim ‘a’, Some people with strong emotions cannot think critically about their emotions, is supported by Claims 1 and 2 together through Inference A, evaluated as strong. Claim 1: Some people with strong emotions aren’t introspective. Claim 2: In order to think critically about one’s emotions, one needs to be somewhat introspective. Claim 3, Good leaders need to think critically about their emotions, is supported by Claims 4 and 5 together through Inference B, evaluated as strong. Claim 4: Emotional reactions can be misleading. Claim 5: Good leaders need to not be misled. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-5-eval1-1"}
+{{< include /outlines/ch05/Ch5_Ex5_Eval1_list.md >}}
+:::
+
+The premises look good, too. Claim 1 only says that *some* people with strong emotions aren't introspective, which seems reasonable. Claim 2 only says that one needs to be *somewhat* introspective to think critically about their emotions, and that seems reasonable as well. Claim 4 states that emotional reactions can be misleading, which is true, and Claim 5's assertion that good leaders shouldn't be misled (at least not very often) looks like a fine thing to accept. None of the premises assume the conclusion, either.
+
+> "Are all people with strong emotions good leaders? Well, (1) some people with strong emotions aren't introspective, and (2) in order to think critically about one's emotions, one needs to be somewhat introspective. Obviously, (3) good leaders need to think critically about their emotions because (4) emotional reactions can be misleading and because (5) good leaders need to not be misled."
+
+![All three inferences are strong and all four premises are good.](/images/ch05/Ch5_Ex5_Eval2.png){#fig-5-5-eval2-1 width=857px fig-alt="Argument map concluding: b) Some people with strong emotions cannot be good leaders, supported by Claim ‘a’ and Claim 3 together through Inference C, evaluated as strong. Claim ‘a’, Some people with strong emotions cannot think critically about their emotions, is supported by Claims 1 and 2 together through Inference A, evaluated as strong. Claim 1: Some people with strong emotions aren’t introspective, evaluated as good. Claim 2: In order to think critically about one’s emotions, one needs to be somewhat introspective, evaluated as good. Claim 3, Good leaders need to think critically about their emotions, is supported by Claims 4 and 5 together through Inference B, evaluated as strong. Claim 4: Emotional reactions can be misleading, evaluated as good. Claim 5: Good leaders need to not be misled, evaluated as good. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-5-eval2-1"}
+{{< include /outlines/ch05/Ch5_Ex5_Eval2_list.md >}}
+:::
+
+I'd say this is a good argument!
+
+Because I think that this argument is good, I'm inclined to think that the ultimate conclusion is true. Many wonderful leaders have strong emotions, of course, but *some* people with strong emotions *don't* make good leaders because they lack the ability to think critically about their emotional responses.
+
+## Summary of Example 5
+
+Example 5 presented us with the following passage:
+
+> "Are all people with strong emotions good leaders? Well, some people with strong emotions aren't introspective, and in order to think critically about one's emotions, one needs to be somewhat introspective. Obviously, good leaders need to think critically about their emotions because emotional reactions can be misleading and because good leaders need to not be misled."
+
+### Step 1 – Recognizing an Argument
+
+We decided that this passage contains an argument.
+
+### Step 2 – Analyzing the Argument
+
+Because it was difficult to identify the ultimate conclusion, we decided to map the ideas as we encountered them and see where we ended up.
+
+We decided that the first two claims were dependent reasons, and determined the claim that followed from them. Because this claim isn't stated in the argument we included it as a missing subconclusion.
+
+> "Are all people with strong emotions good leaders? Well, (1) some people with strong emotions aren't introspective, and (2) in order to think critically about one's emotions, one needs to be somewhat introspective. Obviously, good leaders need to think critically about their emotions because emotional reactions can be misleading and because good leaders need to not be misled."
+
+![Claims 1 and 2 as dependent reasons for the unstated subconclusion, 'a'.](/images/ch05/Ch5_Ex5_a.png){#fig-5-5-a-3 width=461px fig-alt="Argument map concluding: a) Some people with strong emotions cannot think critically about their emotions, supported by Claims 1 and 2 together through Inference A. Claim 1: Some people with strong emotions aren’t introspective. Claim 2: In order to think critically about one’s emotions, one needs to be somewhat introspective. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-5-a-3"}
+{{< include /outlines/ch05/Ch5_Ex5_a_list.md >}}
+:::
+
+Guided by the inference indicators in the next sentence, we mapped the relationships between the claims in that sentence right away.
+
+> "Are all people with strong emotions good leaders? Well, (1) some people with strong emotions aren't introspective, and (2) in order to think critically about one's emotions, one needs to be somewhat introspective. Obviously, (3) good leaders need to think critically about their emotions because (4) emotional reactions can be misleading and because (5) good leaders need to not be misled."
+
+![The first part of the argument: Claims 1 and 2 support the unstated subconclusion, 'a'.](/images/ch05/Ch5_Ex5_a.png){#fig-5-5-a-4 width=461px fig-alt="Argument map concluding: a) Some people with strong emotions cannot think critically about their emotions, supported by Claims 1 and 2 together through Inference A. Claim 1: Some people with strong emotions aren’t introspective. Claim 2: In order to think critically about one’s emotions, one needs to be somewhat introspective. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-5-a-4"}
+{{< include /outlines/ch05/Ch5_Ex5_a_list.md >}}
+:::
+
+![The second part of the argument: Claims 4 and 5 as dependent reasons for Claim 3.](/images/ch05/Ch5_Ex5_3and4and5.png){#fig-5-5-345-2 width=407px fig-alt="Argument map concluding: 3) Good leaders need to think critically about their emotions, supported by Claims 4 and 5 together through Inference B. Claim 4: Emotional reactions can be misleading. Claim 5: Good leaders need to not be misled. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-5-345-2"}
+{{< include /outlines/ch05/Ch5_Ex5_3and4and5_list.md >}}
+:::
+
+At this point, we asked how those parts of the argument are related to each other and decided that Claims 'a' and 3 are dependent reasons in support of a missing ultimate conclusion.
+
+> "Are all people with strong emotions good leaders? Well, (1) some people with strong emotions aren't introspective, and (2) in order to think critically about one's emotions, one needs to be somewhat introspective. Obviously, (3) good leaders need to think critically about their emotions because (4) emotional reactions can be misleading and because (5) good leaders need to not be misled."
+
+![The complete map: the unstated subconclusion, 'a', and Claim 3 together support the unstated ultimate conclusion, 'b'.](/images/ch05/Ch5_Ex5.png){#fig-5-5-full-3 width=857px fig-alt="Argument map concluding: b) Some people with strong emotions cannot be good leaders, supported by Claim ‘a’ and Claim 3 together through Inference C. Claim ‘a’, Some people with strong emotions cannot think critically about their emotions, is supported by Claims 1 and 2 together through Inference A. Claim 1: Some people with strong emotions aren’t introspective. Claim 2: In order to think critically about one’s emotions, one needs to be somewhat introspective. Claim 3, Good leaders need to think critically about their emotions, is supported by Claims 4 and 5 together through Inference B. Claim 4: Emotional reactions can be misleading. Claim 5: Good leaders need to not be misled. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-5-full-3"}
+{{< include /outlines/ch05/Ch5_Ex5_list.md >}}
+:::
+
+### Step 3 – Evaluating the Argument
+
+We decided that the inferences and premises in this argument were okay, making the argument good as a whole.
+
+> "Are all people with strong emotions good leaders? Well, (1) some people with strong emotions aren't introspective, and (2) in order to think critically about one's emotions, one needs to be somewhat introspective. Obviously, (3) good leaders need to think critically about their emotions because (4) emotional reactions can be misleading and because (5) good leaders need to not be misled."
+
+![All three inferences are strong and all four premises are good.](/images/ch05/Ch5_Ex5_Eval2.png){#fig-5-5-eval2-2 width=857px fig-alt="Argument map concluding: b) Some people with strong emotions cannot be good leaders, supported by Claim ‘a’ and Claim 3 together through Inference C, evaluated as strong. Claim ‘a’, Some people with strong emotions cannot think critically about their emotions, is supported by Claims 1 and 2 together through Inference A, evaluated as strong. Claim 1: Some people with strong emotions aren’t introspective, evaluated as good. Claim 2: In order to think critically about one’s emotions, one needs to be somewhat introspective, evaluated as good. Claim 3, Good leaders need to think critically about their emotions, is supported by Claims 4 and 5 together through Inference B, evaluated as strong. Claim 4: Emotional reactions can be misleading, evaluated as good. Claim 5: Good leaders need to not be misled, evaluated as good. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-5-eval2-2"}
+{{< include /outlines/ch05/Ch5_Ex5_Eval2_list.md >}}
+:::

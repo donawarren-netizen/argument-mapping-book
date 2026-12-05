@@ -1,0 +1,4 @@
+- 3\) Good leaders need to think critically about their emotions.
+    - Inference B
+        - 4\) Emotional reactions can be misleading. (Stopping Point)
+        - 5\) Good leaders need to not be misled. (Stopping Point)

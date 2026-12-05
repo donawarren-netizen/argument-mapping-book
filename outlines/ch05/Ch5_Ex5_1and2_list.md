@@ -1,0 +1,4 @@
+- ? (conclusion not yet identified)
+    - Inference A
+        - 1\) Some people with strong emotions aren’t introspective. (Stopping Point)
+        - 2\) In order to think critically about one’s emotions, one needs to be somewhat introspective. (Stopping Point)

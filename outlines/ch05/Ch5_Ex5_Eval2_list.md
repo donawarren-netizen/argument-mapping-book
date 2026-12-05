@@ -1,0 +1,10 @@
+- b\) Some people with strong emotions cannot be good leaders.
+    - Inference C \[Strong\]
+        - a\) Some people with strong emotions cannot think critically about their emotions.
+            - Inference A  \[Strong\]
+                - 1\) Some people with strong emotions aren’t introspective. \[Good\] (Stopping Point)
+                - 2\) In order to think critically about one’s emotions, one needs to be somewhat introspective. \[Good\] (Stopping Point)
+        - 3\) Good leaders need to think critically about their emotions.
+            - Inference B  \[Strong\]
+                - 4\) Emotional reactions can be misleading. \[Good\] (Stopping Point)
+                - 5\) Good leaders need to not be misled. \[Good\] (Stopping Point)
