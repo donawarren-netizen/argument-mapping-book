@@ -2,7 +2,7 @@
 
 ## Inference Form: Simple Dilemma
 
-Before we look at another passage, let's take a brief detour to think about what we've been doing in this chapter: we've been adding missing conclusions because, if we don't, we'll be forced to combine more than two claims at a time and, because as a rule, human brains aren't very good at putting together more than two pieces of information at a time.
+Before we look at another passage, let's take a brief detour to think about what we've been doing in this chapter: we've been adding missing conclusions because, if we don't, we'll be forced to combine more than two claims at a time, which is a problem because it can be difficult to put together more than two pieces of information at a time.
 
 There are, however, two notable exceptions to this rule. **There are two inference forms where we naturally put claims together *three* at a time**, not two at a time. We'll see the first three-at-a-time inference form in this example and the second in Example 7.
 
@@ -46,7 +46,7 @@ This inference form is called a "**Simple Dilemma**." It's a *dilemma* because i
 
 Simple Dilemmas are a case in which we naturally combine claims *three* at a time rather than *two* at a time. Consequently, when we're faced with two dependent reasons that seem to be setting up a Simple Dilemma, we shouldn't ask ourselves what follows from these claims, as we've been doing up until now. We should, instead, wait to get that third claim and *then* ask ourselves what follows from the *three* dependent reasons taken together. In other words, **we need to develop the skill of spotting a potential Simple Dilemma two claims in**.
 
-As we've seen, reasons can occur in any order. *Modus Ponens* is *Modus Ponens*, for example, whether it's presented to us as "If P then Q. P. Therefore Q" or "P. If P then Q. Therefore Q." Most of the time, however, when someone is advancing a Simple or Complex Dilemma, they'll state the "or" claim first. Consequently, **if we're given an "or" claim and an "if… then…" claim that takes as its front part one of the things "or"ed, there's a good chance that there's a Dilemma on the horizon. In such a circumstance, we should *not* ask what follows from the two claims we have. We should, instead, be on the look-out for an "if… then…" sentence with the other thing "or"ed as its front part**.
+As we've seen, reasons can occur in any order. *Modus Ponens* is *Modus Ponens*, for example, whether it's presented to us as "If P then Q. P. Therefore Q" or "P. If P then Q. Therefore Q." Most of the time, however, when someone is advancing a Simple Dilemma, they'll state the "or" claim first. Consequently, **if we're given an "or" claim and an "if… then…" claim that takes as its front part one of the things "or"ed, there's a good chance that there's a Dilemma on the horizon. In such a circumstance, we should *not* ask what follows from the two claims we have. We should, instead, be on the look-out for an "if… then…" sentence with the other thing "or"ed as its front part**.
 
 For instance, if an argument claims, "Either Janet has a dog or Janet has a cat," and "If Janet has a dog then she'll want to rent a house," we might *not* ask, "What follows from these claims taken together?" Instead, we might wait for another "if… then…" sentence that starts with "If Janet has a cat."
 
@@ -60,7 +60,7 @@ It looks like an argument to me, so let's analyze it!
 
 ## Step 2 – Analyzing the Argument
 
-The ultimate conclusion is "We can expect students to help with our orientation this summer" and the next important claim is "Either George or Wanda will be selected as president of the college." (Remember that we never divide an "or" statement into its components.)
+The ultimate conclusion is "We can expect students to help with our orientation events this summer" and the next important claim is "Either George or Wanda will be selected as president of the college." (Remember that we never divide an "or" statement into its components.)
 
 > "(1) We can expect students to help with our orientation events this summer. Here's why. (2) Either George or Wanda will be selected as president of the college. If George is selected then the students will be happy because George has promised to lower tuition. If Wanda is selected then the students will be happy because she has promised to shorten time to graduation. And if the students are happy then they'll help with our orientation events."
 
@@ -92,7 +92,7 @@ At this point, we might notice that Claim 2 is an "or" statement and that Claim 
 {{< include /outlines/ch05/Ch5_Ex6_2and3_pt2_list.md >}}
 :::
 
-And behold, the next sentence gives us *just the sort of claim* we want, "If Wanda is selected then students will be happy"! Of course, it also has two claims connected with "because," so we'll want to divide around that inference indicator expression and represent the relationship, but because we were so effectively *anticipating* that "if… then…" sentence, we know exactly how that part of the argument is related to what has gone before.
+And behold, the next sentence gives us *just the sort of claim* we want, "If Wanda is selected then the students will be happy"! Of course, it also has two claims connected with "because," so we'll want to divide around that inference indicator expression and represent the relationship, but because we were so effectively *anticipating* that "if… then…" sentence, we know exactly how that part of the argument is related to what has gone before.
 
 > "(1) We can expect students to help with our orientation events this summer. Here's why. (2) Either George or Wanda will be selected as president of the college. (3) If George is selected then the students will be happy because (4) George has promised to lower tuition. (5) If Wanda is selected then the students will be happy **because** (6) she has promised to shorten time to graduation. And if the students are happy then they'll help with our orientation events."
 
@@ -164,7 +164,7 @@ We decided that this passage contains an argument.
 
 ### Step 2 – Analyzing the Argument
 
-We identified "We can expect students to help with our orientation this summer" as the ultimate conclusion, and we decided that next important claim was "Either George or Wanda will be selected as president of the college."
+We identified "We can expect students to help with our orientation events this summer" as the ultimate conclusion, and we decided that next important claim was "Either George or Wanda will be selected as president of the college."
 
 > "(1) We can expect students to help with our orientation events this summer. Here's why. (2) Either George or Wanda will be selected as president of the college. If George is selected then the students will be happy because George has promised to lower tuition. If Wanda is selected then the students will be happy because she has promised to shorten time to graduation. And if the students are happy then they'll help with our orientation events."
 
@@ -180,7 +180,7 @@ We then noted that Claims 2 and 3 looked like dependent reasons, so we mapped th
 {{< include /outlines/ch05/Ch5_Ex6_2and3_pt1_list.md >}}
 :::
 
-**Because we recognized that argument is setting up a dilemma, we didn't identify the missing conclusion from Claims 2 and 3**. Instead, we decided to continue to map the argument in hope of finding that other piece of the dilemma: an "if… then…" sentence that starts "If Wanda is elected."
+**Because we recognized that the argument was setting up a dilemma, we didn't identify the missing conclusion from Claims 2 and 3**. Instead, we decided to continue to map the argument in hope of finding that other piece of the dilemma: an "if… then…" sentence that starts "If Wanda is selected."
 
 In fact, that claim was in the very next sentence! This allowed us to map that part of the argument as follows:
 
