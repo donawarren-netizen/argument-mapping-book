@@ -1,0 +1,12 @@
+- 1\) We can expect students to help with our orientation events this summer.
+    - Inference D
+        - a\) The students will be happy.
+            - Inference B \[Valid, Simple Dilemma\]
+                - 2\) Either George or Wanda will be selected as president of the college. (Stopping Point)
+                - 3\) If George is selected then the students will be happy.
+                    - Inference A
+                        - 4\) George has promised to lower tuition. (Stopping Point)
+                - 5\) If Wanda is selected then the students will be happy.
+                    - Inference C
+                        - 6\) Wanda has promised to shorten time to graduation. (Stopping Point)
+        - 7\) If the students are happy then they'll help with our orientation events. (Stopping Point)

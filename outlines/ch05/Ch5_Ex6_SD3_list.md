@@ -1,0 +1,5 @@
+- {Max is a dog}. {R}
+    - Inference: Simple Dilemma
+        - \(Max is a poodle) or \[Max is a beagle\]. (P) or \[Q\] (Stopping Point)
+        - If (Max is a poodle) then {Max is a dog}. If (P) then {R} (Stopping Point)
+        - If \[Max is a beagle\] then {Max is a dog}. If \[Q\] then {R} (Stopping Point)

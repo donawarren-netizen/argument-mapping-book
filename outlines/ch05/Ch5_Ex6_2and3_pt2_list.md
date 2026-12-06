@@ -1,0 +1,7 @@
+- ? (conclusion not yet identified)
+    - Inference B
+        - 2\) Either George or Wanda will be selected as president of the college. (Stopping Point)
+        - 3\) If George is selected then the students will be happy.
+            - Inference A
+                - 4\) George has promised to lower tuition. (Stopping Point)
+        - \(Hopefully) If Wanda is selected then... (Stopping Point)

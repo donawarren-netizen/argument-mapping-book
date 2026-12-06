@@ -1,0 +1,5 @@
+- ? (conclusion not yet identified)
+    - Inference
+        - Max is a poodle or Max is a beagle. (Stopping Point)
+        - If Max is a poodle then Max is a dog. (Stopping Point)
+        - If Max is a beagle then Max is a dog. (Stopping Point)

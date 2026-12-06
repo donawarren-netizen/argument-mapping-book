@@ -1,0 +1,3 @@
+- 3\) If George is selected then the students will be happy.
+    - Inference A
+        - 4\) George has promised to lower tuition. (Stopping Point)

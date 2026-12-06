@@ -1,0 +1,215 @@
+# 5.6 Example 6
+
+## Inference Form: Simple Dilemma
+
+Before we look at another passage, let's take a brief detour to think about what we've been doing in this chapter: we've been adding missing conclusions because, if we don't, we'll be forced to combine more than two claims at a time and, because as a rule, human brains aren't very good at putting together more than two pieces of information at a time.
+
+There are, however, two notable exceptions to this rule. **There are two inference forms where we naturally put claims together *three* at a time**, not two at a time. We'll see the first three-at-a-time inference form in this example and the second in Example 7.
+
+To understand the first inference form, let's consider Max again.
+
+Suppose we're told the following three things:
+
+-   Max is a poodle or Max is a beagle.
+-   If Max is a poodle then Max is a dog.
+-   If Max is a beagle then Max is a dog.
+
+Can you see what follows?
+
+![The three claims about Max as dependent reasons for a conclusion not yet identified.](/images/ch05/Ch5_Ex6_SD1.png){#fig-5-6-max1-1 width=605px fig-alt="Argument map with a question mark in place of the conclusion, supported through a single inference by three claims together: Max is a poodle or Max is a beagle; If Max is a poodle then Max is a dog; If Max is a beagle then Max is a dog. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-6-max1-1"}
+{{< include /outlines/ch05/Ch5_Ex6_SD1_list.md >}}
+:::
+
+We can conclude from this that Max must be a dog (because he's either a poodle or a beagle and he'd be a dog either way)!
+
+![The three claims about Max as dependent reasons for "Max is a dog."](/images/ch05/Ch5_Ex6_SD2.png){#fig-5-6-max2-1 width=605px fig-alt="Argument map concluding: Max is a dog, supported through a single inference by three claims together: Max is a poodle or Max is a beagle; If Max is a poodle then Max is a dog; If Max is a beagle then Max is a dog. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-6-max2-1"}
+{{< include /outlines/ch05/Ch5_Ex6_SD2_list.md >}}
+:::
+
+Inferences like this naturally take three reasons: an "or" statement and two "if… then…" statements, where each "if… then…" statement has one of the things "or"ed as its front part and both of the "if… then…" statements have the *same* back part. From those three reasons, taken together, we can validly conclude the common back part.
+
+This inference form is called a "**Simple Dilemma**." It's a *dilemma* because it has that "or" statement and because dilemmas are often "or" statements that present us with an unresolved choice. It's *simple* because no matter which option comes to pass, the result will be the same.
+
+![The Simple Dilemma form: P or Q, if P then R, if Q then R, therefore R.](/images/ch05/Ch5_Ex6_SD3.png){#fig-5-6-dilemma-form-1 width=605px fig-alt="Argument map concluding: Max is a dog, which has the form R, supported through an inference labelled Simple Dilemma by three claims together. Max is a poodle or Max is a beagle, which has the form P or Q; If Max is a poodle then Max is a dog, which has the form If P then R; If Max is a beagle then Max is a dog, which has the form If Q then R. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-6-dilemma-form-1"}
+{{< include /outlines/ch05/Ch5_Ex6_SD3_list.md >}}
+:::
+
+**Simple Dilemma: P or Q. If P then R. If Q then R. Therefore R.**
+
+### Spotting a Dilemma Two Claims In
+
+Simple Dilemmas are a case in which we naturally combine claims *three* at a time rather than *two* at a time. Consequently, when we're faced with two dependent reasons that seem to be setting up a Simple Dilemma, we shouldn't ask ourselves what follows from these claims, as we've been doing up until now. We should, instead, wait to get that third claim and *then* ask ourselves what follows from the *three* dependent reasons taken together. In other words, **we need to develop the skill of spotting a potential Simple Dilemma two claims in**.
+
+As we've seen, reasons can occur in any order. *Modus Ponens* is *Modus Ponens*, for example, whether it's presented to us as "If P then Q. P. Therefore Q" or "P. If P then Q. Therefore Q." Most of the time, however, when someone is advancing a Simple or Complex Dilemma, they'll state the "or" claim first. Consequently, **if we're given an "or" claim and an "if… then…" claim that takes as its front part one of the things "or"ed, there's a good chance that there's a Dilemma on the horizon. In such a circumstance, we should *not* ask what follows from the two claims we have. We should, instead, be on the look-out for an "if… then…" sentence with the other thing "or"ed as its front part**.
+
+For instance, if an argument claims, "Either Janet has a dog or Janet has a cat," and "If Janet has a dog then she'll want to rent a house," we might *not* ask, "What follows from these claims taken together?" Instead, we might wait for another "if… then…" sentence that starts with "If Janet has a cat."
+
+## Step 1 – Recognizing an Argument
+
+With all this in mind, let's look at a new passage. Is it trying to convince us of something? Does it contain an argument?
+
+> "We can expect students to help with our orientation events this summer. Here's why. Either George or Wanda will be selected as president of the college. If George is selected then the students will be happy because George has promised to lower tuition. If Wanda is selected then the students will be happy because she has promised to shorten time to graduation. And if the students are happy then they'll help with our orientation events."
+
+It looks like an argument to me, so let's analyze it!
+
+## Step 2 – Analyzing the Argument
+
+The ultimate conclusion is "We can expect students to help with our orientation this summer" and the next important claim is "Either George or Wanda will be selected as president of the college." (Remember that we never divide an "or" statement into its components.)
+
+> "(1) We can expect students to help with our orientation events this summer. Here's why. (2) Either George or Wanda will be selected as president of the college. If George is selected then the students will be happy because George has promised to lower tuition. If Wanda is selected then the students will be happy because she has promised to shorten time to graduation. And if the students are happy then they'll help with our orientation events."
+
+The next sentence contains "because," an inference indicator, so we'll divide that sentence into component claims around that word and represent that relationship right away.
+
+> "(1) We can expect students to help with our orientation events this summer. Here's why. (2) Either George or Wanda will be selected as president of the college. (3) If George is selected then the students will be happy **because** (4) George has promised to lower tuition. If Wanda is selected then the students will be happy because she has promised to shorten time to graduation. And if the students are happy then they'll help with our orientation events."
+
+![Claim 4 supporting Claim 3.](/images/ch05/Ch5_Ex6_4and3.png){#fig-5-6-3-4-1 width=209px fig-alt="Argument map concluding: 3) If George is selected then the students will be happy, supported through Inference A by Claim 4: George has promised to lower tuition. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-6-3-4-1"}
+{{< include /outlines/ch05/Ch5_Ex6_4and3_list.md >}}
+:::
+
+Now, how is Claim 2 related to the part of the argument that we've just mapped? It looks like Claims 2 and 3 might be dependent reasons, so let's think about them together.
+
+> "(1) We can expect students to help with our orientation events this summer. Here's why. (2) Either George or Wanda will be selected as president of the college. (3) If George is selected then the students will be happy because (4) George has promised to lower tuition. If Wanda is selected then the students will be happy because she has promised to shorten time to graduation. And if the students are happy then they'll help with our orientation events."
+
+![Claims 2 and 3 as dependent reasons for a conclusion not yet identified.](/images/ch05/Ch5_Ex6_2and3_pt1.png){#fig-5-6-2and3-1 width=425px fig-alt="Argument map with a question mark in place of the conclusion, supported through Inference B by Claims 2 and 3 together. Claim 2: Either George or Wanda will be selected as president of the college. Claim 3: If George is selected then the students will be happy, supported through Inference A by Claim 4: George has promised to lower tuition. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-6-2and3-1"}
+{{< include /outlines/ch05/Ch5_Ex6_2and3_pt1_list.md >}}
+:::
+
+At this point, we might notice that Claim 2 is an "or" statement and that Claim 3 is an "if… then…" sentence that takes as its front part one of the things "or"ed. This means there's a good chance that this argument is setting up a Dilemma. Recognizing this, we won't try to conclude something from Claims 2 and 3. We will, instead, be on the look-out for the third claim in this dilemma: an "if… then…" statement that takes the other thing "or"ed as its front part.
+
+![Claims 2 and 3 with a placeholder for the "if… then…" claim we hope will complete the dilemma.](/images/ch05/Ch5_Ex6_2and3_pt2.png){#fig-5-6-hopefully-1 width=623px fig-alt="Argument map with a question mark in place of the conclusion, supported through Inference B by Claims 2 and 3 together with a highlighted placeholder reading “(Hopefully) If Wanda is selected then…”. Claim 2: Either George or Wanda will be selected as president of the college. Claim 3: If George is selected then the students will be happy, supported through Inference A by Claim 4: George has promised to lower tuition. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-6-hopefully-1"}
+{{< include /outlines/ch05/Ch5_Ex6_2and3_pt2_list.md >}}
+:::
+
+And behold, the next sentence gives us *just the sort of claim* we want, "If Wanda is selected then students will be happy"! Of course, it also has two claims connected with "because," so we'll want to divide around that inference indicator expression and represent the relationship, but because we were so effectively *anticipating* that "if… then…" sentence, we know exactly how that part of the argument is related to what has gone before.
+
+> "(1) We can expect students to help with our orientation events this summer. Here's why. (2) Either George or Wanda will be selected as president of the college. (3) If George is selected then the students will be happy because (4) George has promised to lower tuition. (5) If Wanda is selected then the students will be happy **because** (6) she has promised to shorten time to graduation. And if the students are happy then they'll help with our orientation events."
+
+![Claims 2, 3, and 5 as dependent reasons for a conclusion not yet identified.](/images/ch05/Ch5_Ex6_2and3_pt3.png){#fig-5-6-2-3-5-1 width=644px fig-alt="Argument map with a question mark in place of the conclusion, supported through Inference B by Claims 2, 3, and 5 together. Claim 2: Either George or Wanda will be selected as president of the college. Claim 3: If George is selected then the students will be happy, supported through Inference A by Claim 4: George has promised to lower tuition. Claim 5: If Wanda is selected then the students will be happy, supported through Inference C by Claim 6: Wanda has promised to shorten time to graduation. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-6-2-3-5-1"}
+{{< include /outlines/ch05/Ch5_Ex6_2and3_pt3_list.md >}}
+:::
+
+Because Claims 2, 3, and 5 are setting up a Simple Dilemma, we *also* know what *follows* from these claims taken together: the assertion that the students will be happy.
+
+This isn't explicitly stated in the argument, though, so we'll add it as a missing subconclusion.
+
+> "(1) We can expect students to help with our orientation events this summer. Here's why. (2) Either George or Wanda will be selected as president of the college. (3) If George is selected then the students will be happy because (4) George has promised to lower tuition. (5) If Wanda is selected then the students will be happy because (6) she has promised to shorten time to graduation. And if the students are happy then they'll help with our orientation events."
+
+![Claims 2, 3, and 5 supporting the unstated subconclusion, 'a', through a Simple Dilemma.](/images/ch05/Ch5_Ex6_2and3_pt4.png){#fig-5-6-a-1 width=644px fig-alt="Argument map concluding: a) The students will be happy, supported through Inference B, valid, Simple Dilemma, by Claims 2, 3, and 5 together. Claim 2: Either George or Wanda will be selected as president of the college. Claim 3: If George is selected then the students will be happy, supported through Inference A by Claim 4: George has promised to lower tuition. Claim 5: If Wanda is selected then the students will be happy, supported through Inference C by Claim 6: Wanda has promised to shorten time to graduation. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-6-a-1"}
+{{< include /outlines/ch05/Ch5_Ex6_2and3_pt4_list.md >}}
+:::
+
+The next claim in the argument is "If the students are happy then they'll help with our orientation events." That pairs nicely as a dependent reason with "The students will be happy," to support our ultimate conclusion.
+
+> "(1) We can expect students to help with our orientation events this summer. Here's why. (2) Either George or Wanda will be selected as president of the college. (3) If George is selected then the students will be happy because (4) George has promised to lower tuition. (5) If Wanda is selected then the students will be happy because (6) she has promised to shorten time to graduation. And (7) if the students are happy then they'll help with our orientation events."
+
+![The complete map of Example 6.](/images/ch05/Ch5_Ex6.png){#fig-5-6-full-1 width=685px fig-alt="Argument map concluding: 1) We can expect students to help with our orientation events this summer, supported through Inference D by Claims ‘a’ and 7 together. Claim 7: If the students are happy then they’ll help with our orientation events. Claim ‘a’, The students will be happy, is supported through Inference B, valid, Simple Dilemma, by Claims 2, 3, and 5 together. Claim 2: Either George or Wanda will be selected as president of the college. Claim 3: If George is selected then the students will be happy, supported through Inference A by Claim 4: George has promised to lower tuition. Claim 5: If Wanda is selected then the students will be happy, supported through Inference C by Claim 6: Wanda has promised to shorten time to graduation. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-6-full-1"}
+{{< include /outlines/ch05/Ch5_Ex6_list.md >}}
+:::
+
+We've mapped the entire argument! Now let's evaluate it.
+
+## Step 3 – Evaluating the Argument
+
+What should we make of this argument?
+
+> "(1) We can expect students to help with our orientation events this summer. Here's why. (2) Either George or Wanda will be selected as president of the college. (3) If George is selected then the students will be happy because (4) George has promised to lower tuition. (5) If Wanda is selected then the students will be happy because (6) she has promised to shorten time to graduation. And (7) if the students are happy then they'll help with our orientation events."
+
+![The complete map of Example 6.](/images/ch05/Ch5_Ex6.png){#fig-5-6-full-2 width=685px fig-alt="Argument map concluding: 1) We can expect students to help with our orientation events this summer, supported through Inference D by Claims ‘a’ and 7 together. Claim 7: If the students are happy then they’ll help with our orientation events. Claim ‘a’, The students will be happy, is supported through Inference B, valid, Simple Dilemma, by Claims 2, 3, and 5 together. Claim 2: Either George or Wanda will be selected as president of the college. Claim 3: If George is selected then the students will be happy, supported through Inference A by Claim 4: George has promised to lower tuition. Claim 5: If Wanda is selected then the students will be happy, supported through Inference C by Claim 6: Wanda has promised to shorten time to graduation. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-6-full-2"}
+{{< include /outlines/ch05/Ch5_Ex6_list.md >}}
+:::
+
+Inference D is *Modus Ponens*, so it's valid.
+
+Claim 7, though, is questionable because the students might be happy and still not help out at orientation for any *number* of reasons. They might not be on campus. They might have summer jobs that take up most of their time. They might simply not be interested in participating in orientation.
+
+Maybe the author of this argument has special insight into the student body, but lacking this insight ourselves, it's reasonable for us to suspect that Claim 7 is false. And because there is only one line of reasoning in this argument, that is enough to show that the argument as a whole is open to challenge.
+
+> "(1) We can expect students to help with our orientation events this summer. Here's why. (2) Either George or Wanda will be selected as president of the college. (3) If George is selected then the students will be happy because (4) George has promised to lower tuition. (5) If Wanda is selected then the students will be happy because (6) she has promised to shorten time to graduation. And (7) if the students are happy then they'll help with our orientation events."
+
+![The evaluated map: Inferences B and D valid, Claim 7 quite possibly false.](/images/ch05/Ch5_Ex6_Eval.png){#fig-5-6-eval-1 width=685px fig-alt="Argument map concluding: 1) We can expect students to help with our orientation events this summer, supported through Inference D, valid, Modus Ponens, by Claims ‘a’ and 7 together. Claim 7: If the students are happy then they’ll help with our orientation events; it is marked quite possibly false. Claim ‘a’, The students will be happy, is supported through Inference B, valid, Simple Dilemma, by Claims 2, 3, and 5 together. Claim 2: Either George or Wanda will be selected as president of the college. Claim 3: If George is selected then the students will be happy, supported through Inference A by Claim 4: George has promised to lower tuition. Claim 5: If Wanda is selected then the students will be happy, supported through Inference C by Claim 6: Wanda has promised to shorten time to graduation. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-6-eval-1"}
+{{< include /outlines/ch05/Ch5_Ex6_Eval_list.md >}}
+:::
+
+## Summary of Example 6
+
+Example 6 asked us to consider this passage:
+
+> "We can expect students to help with our orientation events this summer. Here's why. Either George or Wanda will be selected as president of the college. If George is selected then the students will be happy because George has promised to lower tuition. If Wanda is selected then the students will be happy because she has promised to shorten time to graduation. And if the students are happy then they'll help with our orientation events."
+
+### Step 1 – Recognizing an Argument
+
+We decided that this passage contains an argument.
+
+### Step 2 – Analyzing the Argument
+
+We identified "We can expect students to help with our orientation this summer" as the ultimate conclusion, and we decided that next important claim was "Either George or Wanda will be selected as president of the college."
+
+> "(1) We can expect students to help with our orientation events this summer. Here's why. (2) Either George or Wanda will be selected as president of the college. If George is selected then the students will be happy because George has promised to lower tuition. If Wanda is selected then the students will be happy because she has promised to shorten time to graduation. And if the students are happy then they'll help with our orientation events."
+
+The next sentence contained "because," an inference indicator, so we divided that sentence into component claims around that word and represented that relationship right away.
+
+We then noted that Claims 2 and 3 looked like dependent reasons, so we mapped that relationship too.
+
+> "(1) We can expect students to help with our orientation events this summer. Here's why. (2) Either George or Wanda will be selected as president of the college. (3) If George is selected then the students will be happy because (4) George has promised to lower tuition. If Wanda is selected then the students will be happy because she has promised to shorten time to graduation. And if the students are happy then they'll help with our orientation events."
+
+![Claims 2 and 3 as dependent reasons for a conclusion not yet identified.](/images/ch05/Ch5_Ex6_2and3_pt1.png){#fig-5-6-2and3-2 width=425px fig-alt="Argument map with a question mark in place of the conclusion, supported through Inference B by Claims 2 and 3 together. Claim 2: Either George or Wanda will be selected as president of the college. Claim 3: If George is selected then the students will be happy, supported through Inference A by Claim 4: George has promised to lower tuition. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-6-2and3-2"}
+{{< include /outlines/ch05/Ch5_Ex6_2and3_pt1_list.md >}}
+:::
+
+**Because we recognized that argument is setting up a dilemma, we didn't identify the missing conclusion from Claims 2 and 3**. Instead, we decided to continue to map the argument in hope of finding that other piece of the dilemma: an "if… then…" sentence that starts "If Wanda is elected."
+
+In fact, that claim was in the very next sentence! This allowed us to map that part of the argument as follows:
+
+> "(1) We can expect students to help with our orientation events this summer. Here's why. (2) Either George or Wanda will be selected as president of the college. (3) If George is selected then the students will be happy because (4) George has promised to lower tuition. (5) If Wanda is selected then the students will be happy because (6) she has promised to shorten time to graduation. And if the students are happy then they'll help with our orientation events."
+
+![Claims 2, 3, and 5 as dependent reasons for a conclusion not yet identified.](/images/ch05/Ch5_Ex6_2and3_pt3.png){#fig-5-6-2-3-5-2 width=644px fig-alt="Argument map with a question mark in place of the conclusion, supported through Inference B by Claims 2, 3, and 5 together. Claim 2: Either George or Wanda will be selected as president of the college. Claim 3: If George is selected then the students will be happy, supported through Inference A by Claim 4: George has promised to lower tuition. Claim 5: If Wanda is selected then the students will be happy, supported through Inference C by Claim 6: Wanda has promised to shorten time to graduation. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-6-2-3-5-2"}
+{{< include /outlines/ch05/Ch5_Ex6_2and3_pt3_list.md >}}
+:::
+
+Because Claims 2, 3, and 5 were setting up a Simple Dilemma, we *also* knew what *followed* from those claims taken together: the assertion that the students will be happy. That wasn't stated in the passage, so we supplied it as a missing subconclusion which we then combined with Claim 7 to reach the ultimate conclusion.
+
+> "(1) We can expect students to help with our orientation events this summer. Here's why. (2) Either George or Wanda will be selected as president of the college. (3) If George is selected then the students will be happy because (4) George has promised to lower tuition. (5) If Wanda is selected then the students will be happy because (6) she has promised to shorten time to graduation. And (7) if the students are happy then they'll help with our orientation events."
+
+![The complete map of Example 6.](/images/ch05/Ch5_Ex6.png){#fig-5-6-full-3 width=685px fig-alt="Argument map concluding: 1) We can expect students to help with our orientation events this summer, supported through Inference D by Claims ‘a’ and 7 together. Claim 7: If the students are happy then they’ll help with our orientation events. Claim ‘a’, The students will be happy, is supported through Inference B, valid, Simple Dilemma, by Claims 2, 3, and 5 together. Claim 2: Either George or Wanda will be selected as president of the college. Claim 3: If George is selected then the students will be happy, supported through Inference A by Claim 4: George has promised to lower tuition. Claim 5: If Wanda is selected then the students will be happy, supported through Inference C by Claim 6: Wanda has promised to shorten time to graduation. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-6-full-3"}
+{{< include /outlines/ch05/Ch5_Ex6_list.md >}}
+:::
+
+### Step 3 – Evaluating the Argument
+
+We noted that Inference D is *Modus Ponens*, so it's valid. Claim 7, though, is questionable, which is enough to make the argument questionable as a whole.
+
+> "(1) We can expect students to help with our orientation events this summer. Here's why. (2) Either George or Wanda will be selected as president of the college. (3) If George is selected then the students will be happy because (4) George has promised to lower tuition. (5) If Wanda is selected then the students will be happy because (6) she has promised to shorten time to graduation. And (7) if the students are happy then they'll help with our orientation events."
+
+![The evaluated map: Inferences B and D valid, Claim 7 quite possibly false.](/images/ch05/Ch5_Ex6_Eval.png){#fig-5-6-eval-2 width=685px fig-alt="Argument map concluding: 1) We can expect students to help with our orientation events this summer, supported through Inference D, valid, Modus Ponens, by Claims ‘a’ and 7 together. Claim 7: If the students are happy then they’ll help with our orientation events; it is marked quite possibly false. Claim ‘a’, The students will be happy, is supported through Inference B, valid, Simple Dilemma, by Claims 2, 3, and 5 together. Claim 2: Either George or Wanda will be selected as president of the college. Claim 3: If George is selected then the students will be happy, supported through Inference A by Claim 4: George has promised to lower tuition. Claim 5: If Wanda is selected then the students will be happy, supported through Inference C by Claim 6: Wanda has promised to shorten time to graduation. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-6-eval-2"}
+{{< include /outlines/ch05/Ch5_Ex6_Eval_list.md >}}
+:::
