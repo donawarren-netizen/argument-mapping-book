@@ -32,7 +32,7 @@ We can conclude from this that Max needs regular haircuts or sheds moderately al
 {{< include /outlines/ch05/Ch5_Ex7_CD2_list.md >}}
 :::
 
-Inferences like this naturally take three reasons: an "or" statement and two "if… then…" statements, where each "if… then…" statement has one of the things "or"ed as its front part and each of the "if… then…" statements have *different* back parts. From those three reasons, taken together, we can validly conclude an "or" statement composed of those back parts.
+Inferences like this naturally take three reasons: an "or" statement and two "if… then…" statements, where each "if… then…" statement has one of the things "or"ed as its front part and the two "if… then…" statements have *different* back parts. From those three reasons, taken together, we can validly conclude an "or" statement composed of those back parts.
 
 This inference form is called a "**Complex Dilemma**." It's a *dilemma* because it has that "or" statement. It's *complex* because – unlike the Simple Dilemma – each of the options will give us a different result.
 
