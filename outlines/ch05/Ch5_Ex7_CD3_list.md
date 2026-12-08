@@ -1,0 +1,5 @@
+- {Max needs regular haircuts} or \<Max sheds moderately all year\>. {R} or \<S\>
+    - Inference: Complex Dilemma
+        - \(Max is a poodle) or \[Max is a beagle\]. (P) or \[Q\] (Stopping Point)
+        - If (Max is a poodle) then {Max needs regular haircuts}. If (P) then {R} (Stopping Point)
+        - If \[Max is a beagle\] then \<Max sheds moderately all year\>. If \[Q\] then \<S\> (Stopping Point)

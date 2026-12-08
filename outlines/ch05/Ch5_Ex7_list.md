@@ -1,0 +1,12 @@
+- 7\) The Alumni Foundation is bound to be pleased no matter who’s hired as president.
+    - Inference D
+        - a\) The new president will be able to start tackling existing problems right away or will bring fresh ideas to the position.
+            - Inference B \[Valid, Complex Dilemma\]
+                - 1\) The new college president will either be an internal candidate (someone already employed by the college) or not. (Stopping Point)
+                - 3\) If the new president is an internal candidate then they will be able to start tackling existing problems right away.
+                    - Inference A
+                        - 2\) Anyone already employed by the college knows a great deal about the institution. (Stopping Point)
+                - 5\) If the new president is not an internal candidate then they’ll bring fresh ideas to the position.
+                    - Inference C
+                        - 4\) Someone who isn’t currently employed by the college will be familiar with the way another institution works. (Stopping Point)
+        - 6\) The Alumni Foundation wants the college to tackle existing problems or implement fresh ideas. (Stopping Point)

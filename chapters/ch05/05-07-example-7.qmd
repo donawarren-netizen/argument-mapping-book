@@ -1,0 +1,243 @@
+# 5.7 Example 7
+
+## Inference Form: Complex Dilemma
+
+In the previous example, we saw a new valid inference form.
+
+**Simple Dilemma: P or Q. If P then R. If Q then R. Therefore R.**
+
+It's a *dilemma* because it has that "or" statement and it's *simple* because no matter which option comes to pass, the result will be the same.
+
+But what if each option gives us a *different* result? To think about this, let's consider Max again.
+
+Suppose we're told the following three things:
+
+-   Max is a poodle or Max is a beagle.
+-   If Max is a poodle then Max needs regular haircuts.
+-   If Max is a beagle then Max sheds moderately all year.
+
+Can you see what follows?
+
+![The three claims about Max as dependent reasons for a conclusion not yet identified.](/images/ch05/Ch5_Ex7_CD1.png){#fig-5-7-max1-1 width=605px fig-alt="Argument map with a question mark in place of the conclusion, supported through a single inference by three claims together: Max is a poodle or Max is a beagle; If Max is a poodle then Max needs regular haircuts; If Max is a beagle then Max sheds moderately all year. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-7-max1-1"}
+{{< include /outlines/ch05/Ch5_Ex7_CD1_list.md >}}
+:::
+
+We can conclude from this that Max needs regular haircuts or sheds moderately all year.
+
+![The three claims about Max as dependent reasons for “Max needs regular haircuts or Max sheds moderately all year.”](/images/ch05/Ch5_Ex7_CD2.png){#fig-5-7-max2-1 width=605px fig-alt="Argument map concluding: Max needs regular haircuts or Max sheds moderately all year, supported through a single inference by three claims together: Max is a poodle or Max is a beagle; If Max is a poodle then Max needs regular haircuts; If Max is a beagle then Max sheds moderately all year. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-7-max2-1"}
+{{< include /outlines/ch05/Ch5_Ex7_CD2_list.md >}}
+:::
+
+Inferences like this naturally take three reasons: an "or" statement and two "if… then…" statements, where each "if… then…" statement has one of the things "or"ed as its front part and each of the "if… then…" statements have *different* back parts. From those three reasons, taken together, we can validly conclude an "or" statement composed of those back parts.
+
+This inference form is called a "**Complex Dilemma**." It's a *dilemma* because it has that "or" statement. It's *complex* because – unlike the Simple Dilemma – each of the options will give us a different result.
+
+![The Complex Dilemma form: P or Q, if P then R, if Q then S, therefore R or S.](/images/ch05/Ch5_Ex7_CD3.png){#fig-5-7-dilemma-form-1 width=605px fig-alt="Argument map concluding: Max needs regular haircuts or Max sheds moderately all year, which has the form R or S, supported through an inference labelled Complex Dilemma by three claims together. Max is a poodle or Max is a beagle, which has the form P or Q; If Max is a poodle then Max needs regular haircuts, which has the form If P then R; If Max is a beagle then Max sheds moderately all year, which has the form If Q then S. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-7-dilemma-form-1"}
+{{< include /outlines/ch05/Ch5_Ex7_CD3_list.md >}}
+:::
+
+**Complex Dilemma: P or Q. If P then R. If Q then S. Therefore R or S.**
+
+### Spotting a Dilemma Two Claims In
+
+Complex Dilemmas are the second case in which we naturally combine claims *three* at a time rather than *two* at a time. This means we'll want to be able to spot a Complex Dilemma two claims in.
+
+Happily, the way we identify a Complex Dilemma two claims in is *exactly* the way we identify a Simple Dilemma two claims in.
+
+**If we're given an "or" claim and an "if… then…" claim that takes as its front part one of the things "or"ed, there's a good chance that there's a Simple or Complex Dilemma on the horizon. In such a circumstance, we should *not* ask what follows from the two claims we have. We should, instead, be on the look-out for an "if… then…" sentence with the other thing "or"ed as its front part**.
+
+## Step 1 – Recognizing an Argument
+
+Having learned about the Complex Dilemma, let's take a look at this passage. Does it contain an argument? Is it trying to convince us of something?
+
+> "The new college president will either be an internal candidate (someone already employed by the college) or not. Anyone already employed by the college knows a great deal about the institution, so if the new president is an internal candidate then they will be able to start tackling existing problems right away. Someone who isn't currently employed by the college will be familiar with the way another institution works, so if the new president is not an internal candidate then they'll bring fresh ideas to the position. Because the Alumni Foundation wants the college to tackle existing problems or implement fresh ideas, it's bound to be pleased no matter who's hired as president."
+
+This passage contains an argument because it's trying to convince us that something is true. Let's analyze it!
+
+## Step 2 – Analyzing the Argument
+
+What is the ultimate conclusion in this argument, the main claim that the argument is trying to establish? I think I've spotted it, but let's practice mapping this by tracing the reasoning as we encounter it and seeing where we end up, giving "1" to the first claim we see.
+
+The first sentence seems important, so let's assign that number 1. (If you *don't* easily see the first sentence as asserting a claim that's part of the argument, there's an excellent reason for that. We'll talk about it later.)
+
+> "(1) The new college president will either be an internal candidate (someone already employed by the college) or not. Anyone already employed by the college knows a great deal about the institution, so if the new president is an internal candidate then they will be able to start tackling existing problems right away. Someone who isn't currently employed by the college will be familiar with the way another institution works, so if the new president is not an internal candidate then they'll bring fresh ideas to the position. Because the Alumni Foundation wants the college to tackle existing problems or implement fresh ideas, it's bound to be pleased no matter who's hired as president."
+
+The next sentence contains two claims connected with the inference indicator "so." It's a good idea to represent that connection right away.
+
+> "(1) The new college president will either be an internal candidate (someone already employed by the college) or not. (2) Anyone already employed by the college knows a great deal about the institution, **so** (3) if the new president is an internal candidate then they will be able to start tackling existing problems right away. Someone who isn't currently employed by the college will be familiar with the way another institution works, so if the new president is not an internal candidate then they'll bring fresh ideas to the position. Because the Alumni Foundation wants the college to tackle existing problems or implement fresh ideas, it's bound to be pleased no matter who's hired as president."
+
+![Claim 2 supporting Claim 3.](/images/ch05/Ch5_Ex7_2to3.png){#fig-5-7-2-3-1 width=276px fig-alt="Argument map concluding: 3) If the new president is an internal candidate then they will be able to start tackling existing problems right away, supported through Inference A by Claim 2: Anyone already employed by the college knows a great deal about the institution. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-7-2-3-1"}
+{{< include /outlines/ch05/Ch5_Ex7_2to3_list.md >}}
+:::
+
+How is the first sentence, Claim 1, related to the part of the argument that we've just mapped? It looks like Claims 1 and 3 might be dependent reasons, so let's think about them together.
+
+> "(1) The new college president will either be an internal candidate (someone already employed by the college) or not. (2) Anyone already employed by the college knows a great deal about the institution, **so** (3) if the new president is an internal candidate then they will be able to start tackling existing problems right away. Someone who isn't currently employed by the college will be familiar with the way another institution works, so if the new president is not an internal candidate then they'll bring fresh ideas to the position. Because the Alumni Foundation wants the college to tackle existing problems or implement fresh ideas, it's bound to be pleased no matter who's hired as president."
+
+![Claims 1 and 3 as dependent reasons for a conclusion not yet identified.](/images/ch05/Ch5_Ex7_1and3pt1.png){#fig-5-7-1and3-1 width=407px fig-alt="Argument map with a question mark in place of the conclusion, supported through Inference B by Claims 1 and 3 together. Claim 1: The new college president will either be an internal candidate (someone already employed by the college) or not. Claim 3: If the new president is an internal candidate then they will be able to start tackling existing problems right away, supported through Inference A by Claim 2: Anyone already employed by the college knows a great deal about the institution. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-7-1and3-1"}
+{{< include /outlines/ch05/Ch5_Ex7_1and3pt1_list.md >}}
+:::
+
+At this point, we might notice that Claim 1 is an "or" statement and that Claim 3 is an "if… then…" sentence that takes as its front part one of the things "or"ed. This means there's a good chance that this argument is setting up a Dilemma. Recognizing this, we won't try to conclude something from Claims 1 and 3. We will, instead, be on the look-out for the third claim in this dilemma: an "if… then…" statement that takes the other thing "or"ed as its front part.
+
+![Claims 1 and 3 with a placeholder for the “if… then…” claim we hope will complete the dilemma.](/images/ch05/Ch5_Ex7_1and3pt2.png){#fig-5-7-hopefully-1 width=605px fig-alt="Argument map with a question mark in place of the conclusion, supported through Inference B by Claims 1 and 3 together with a highlighted placeholder reading “(Hopefully) If the new president is not an internal candidate then…”. Claim 1: The new college president will either be an internal candidate (someone already employed by the college) or not. Claim 3: If the new president is an internal candidate then they will be able to start tackling existing problems right away, supported through Inference A by Claim 2: Anyone already employed by the college knows a great deal about the institution. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-7-hopefully-1"}
+{{< include /outlines/ch05/Ch5_Ex7_1and3pt2_list.md >}}
+:::
+
+And happily, the next sentence gives us just the sort of claim we want, "If the new president is not an internal candidate then they'll bring fresh ideas to the position"! Of course, it also has two claims connected with "so," so we'll want to divide around that inference indicator expression and represent the relationship, but because we so effectively anticipated that "if… then…" sentence, we know exactly where it goes in the map.
+
+> "(1) The new college president will either be an internal candidate (someone already employed by the college) or not. (2) Anyone already employed by the college knows a great deal about the institution, so (3) if the new president is an internal candidate then they will be able to start tackling existing problems right away. (4) Someone who isn't currently employed by the college will be familiar with the way another institution works, **so** (5) if the new president is not an internal candidate then they'll bring fresh ideas to the position. Because the Alumni Foundation wants the college to tackle existing problems or implement fresh ideas, it's bound to be pleased no matter who's hired as president."
+
+![Claims 1, 3, and 5 as dependent reasons for a conclusion not yet identified.](/images/ch05/Ch5_Ex7_1and3and5pt1.png){#fig-5-7-1-3-5-1 width=643px fig-alt="Argument map with a question mark in place of the conclusion, supported through Inference B by Claims 1, 3, and 5 together. Claim 1: The new college president will either be an internal candidate (someone already employed by the college) or not. Claim 3: If the new president is an internal candidate then they will be able to start tackling existing problems right away, supported through Inference A by Claim 2: Anyone already employed by the college knows a great deal about the institution. Claim 5: If the new president is not an internal candidate then they’ll bring fresh ideas to the position, supported through Inference C by Claim 4: Someone who isn’t currently employed by the college will be familiar with the way another institution works. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-7-1-3-5-1"}
+{{< include /outlines/ch05/Ch5_Ex7_1and3and5pt1_list.md >}}
+:::
+
+Because Claims 1, 3, and 5 are setting up a Complex Dilemma, we also know what follows from these claims taken together: "The new president will be able to start tackling existing problems right away or will bring fresh ideas to the position."
+
+This isn't explicitly stated in the argument, though, so we'll add it as a missing subconclusion.
+
+> "(1) The new college president will either be an internal candidate (someone already employed by the college) or not. (2) Anyone already employed by the college knows a great deal about the institution, so (3) if the new president is an internal candidate then they will be able to start tackling existing problems right away. (4) Someone who isn't currently employed by the college will be familiar with the way another institution works, so (5) if the new president is not an internal candidate then they'll bring fresh ideas to the position. Because the Alumni Foundation wants the college to tackle existing problems or implement fresh ideas, it's bound to be pleased no matter who's hired as president."
+
+![Claims 1, 3, and 5 supporting the unstated subconclusion, 'a', through a Complex Dilemma.](/images/ch05/Ch5_Ex7_1and3and5pt2.png){#fig-5-7-a-1 width=643px fig-alt="Argument map concluding: a) The new president will be able to start tackling existing problems right away or will bring fresh ideas to the position, supported through Inference B, labelled Valid, Complex Dilemma, by Claims 1, 3, and 5 together. Claim 1: The new college president will either be an internal candidate (someone already employed by the college) or not. Claim 3: If the new president is an internal candidate then they will be able to start tackling existing problems right away, supported through Inference A by Claim 2: Anyone already employed by the college knows a great deal about the institution. Claim 5: If the new president is not an internal candidate then they’ll bring fresh ideas to the position, supported through Inference C by Claim 4: Someone who isn’t currently employed by the college will be familiar with the way another institution works. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-7-a-1"}
+{{< include /outlines/ch05/Ch5_Ex7_1and3and5pt2_list.md >}}
+:::
+
+The next sentence gives us two claims, connected with "because."
+
+> "(1) The new college president will either be an internal candidate (someone already employed by the college) or not. (2) Anyone already employed by the college knows a great deal about the institution, so (3) if the new president is an internal candidate then they will be able to start tackling existing problems right away. (4) Someone who isn't currently employed by the college will be familiar with the way another institution works, so (5) if the new president is not an internal candidate then they'll bring fresh ideas to the position. **Because** (6) the Alumni Foundation wants the college to tackle existing problems or implement fresh ideas, (7) it's bound to be pleased no matter who's hired as president."
+
+"Because" tells us that Claim 6 is supporting Claim 7. The missing subconclusion, Claim 'a', seems to pair well with Claim 6 as a dependent reason in support of Claim 7. Claim 7 turns out to be the ultimate conclusion, and we have completed the map of the argument!
+
+> "(1) The new college president will either be an internal candidate (someone already employed by the college) or not. (2) Anyone already employed by the college knows a great deal about the institution, so (3) if the new president is an internal candidate then they will be able to start tackling existing problems right away. (4) Someone who isn't currently employed by the college will be familiar with the way another institution works, so (5) if the new president is not an internal candidate then they'll bring fresh ideas to the position. Because (6) the Alumni Foundation wants the college to tackle existing problems or implement fresh ideas, (7) it's bound to be pleased no matter who's hired as president."
+
+![The complete map of Example 7.](/images/ch05/Ch5_Ex7.png){#fig-5-7-full-1 width=676px fig-alt="Argument map concluding: 7) The Alumni Foundation is bound to be pleased no matter who’s hired as president, supported through Inference D by Claims 'a' and 6 together. Claim 'a', the unstated subconclusion: The new president will be able to start tackling existing problems right away or will bring fresh ideas to the position, supported through Inference B, labelled Valid, Complex Dilemma, by Claims 1, 3, and 5 together. Claim 1: The new college president will either be an internal candidate (someone already employed by the college) or not. Claim 3: If the new president is an internal candidate then they will be able to start tackling existing problems right away, supported through Inference A by Claim 2: Anyone already employed by the college knows a great deal about the institution. Claim 5: If the new president is not an internal candidate then they’ll bring fresh ideas to the position, supported through Inference C by Claim 4: Someone who isn’t currently employed by the college will be familiar with the way another institution works. Claim 6: The Alumni Foundation wants the college to tackle existing problems or implement fresh ideas. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-7-full-1"}
+{{< include /outlines/ch05/Ch5_Ex7_list.md >}}
+:::
+
+Before we evaluate this argument, let's look at Claim 1 again to see why it might have been hard to view as a part of the argument and to learn why sentences like Claim 1 will almost *always* be part of an argument anyway.
+
+### The "P or not-P" Tautology
+
+Claim 1 in this argument states "the new college president will either be an internal candidate or not an internal candidate." And that's not a terribly informative statement because, when you think about it, what other options *are* there? Of *course* the new college president will either be an internal candidate or not. It's also true that the new college president will either be over six feet tall or not, will either have been to Paris or not, and will either be a secret agent or not. You get the idea. **Claim 1 is of the logical form "P or not-P," and sentences of that form are logical truths, or *tautologies*. Because tautologies can't under any circumstances be *false*, they *don't rule anything out* and so they don't tell us anything about the way the world actually *is.* Tautologies aren't informative.**
+
+Contrast this with Claim 2 in the previous argument, which states "Either George or Wanda will be selected as president of the college." Now that *is* informative because it rules out the situation in which you, your best friend, or the person who runs the local bakery is selected as president of the college. By implying things about the way the world is *not,* this claim tells us something substantive about how the world *is*.
+
+So, why does any argument even bother to state a tautology like "P or not-P"? Can you guess? It's because the argument is setting up a Simple or Complex Dilemma. There is literally no other reason to *say,* "the new college president will either be an internal candidate or not." That's why, **when we see a sentence of the form "P or not-P" in an argument, we can be virtually *certain* that the argument is going to use it as part of a dilemma, and we should take it as an important claim**.
+
+## Step 3 – Evaluating the Argument
+
+With the map of this argument in hand, what should we say about the argument itself? Is it good or bad?
+
+> "(1) The new college president will either be an internal candidate (someone already employed by the college) or not. (2) Anyone already employed by the college knows a great deal about the institution, so (3) if the new president is an internal candidate then they will be able to start tackling existing problems right away. (4) Someone who isn't currently employed by the college will be familiar with the way another institution works, so (5) if the new president is not an internal candidate then they'll bring fresh ideas to the position. Because (6) the Alumni Foundation wants the college to tackle existing problems or implement fresh ideas, (7) it's bound to be pleased no matter who's hired as president."
+
+![The complete map of Example 7.](/images/ch05/Ch5_Ex7.png){#fig-5-7-full-2 width=676px fig-alt="Argument map concluding: 7) The Alumni Foundation is bound to be pleased no matter who’s hired as president, supported through Inference D by Claims 'a' and 6 together. Claim 'a', the unstated subconclusion: The new president will be able to start tackling existing problems right away or will bring fresh ideas to the position, supported through Inference B, labelled Valid, Complex Dilemma, by Claims 1, 3, and 5 together. Claim 1: The new college president will either be an internal candidate (someone already employed by the college) or not. Claim 3: If the new president is an internal candidate then they will be able to start tackling existing problems right away, supported through Inference A by Claim 2: Anyone already employed by the college knows a great deal about the institution. Claim 5: If the new president is not an internal candidate then they’ll bring fresh ideas to the position, supported through Inference C by Claim 4: Someone who isn’t currently employed by the college will be familiar with the way another institution works. Claim 6: The Alumni Foundation wants the college to tackle existing problems or implement fresh ideas. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-7-full-2"}
+{{< include /outlines/ch05/Ch5_Ex7_list.md >}}
+:::
+
+Let's suppose that we've been around colleges enough to view Claims 3 and 5 with some skepticism. Both of those claims are subconclusions, of course, so we'll want to inspect the reasoning in favor of them.
+
+Let's start tracking down the source of our uncertainty about Claim 3 by looking at Inference A. Is it strong? I doubt it. Even if someone already employed by the college *does* know a great deal about the institution, it doesn't follow that an internal candidate will be able to tackle problems right away. They might not be supported by their colleagues, for example, and so they might need to build trust before solving problems. Inference A is open to objection.
+
+That's enough to tell us that this argument fails to support the ultimate conclusion, but just for the sake of completeness, let's try to identify the source of our uncertainty about Claim 5. Is Inference C strong? Again, I doubt it. Even if someone who isn't currently employed by the college will be familiar with the way another institution works, it doesn't follow that an external candidate will bring fresh ideas to the position. Maybe their home institution is fundamentally the same as the college they'll be leading. Inference C has problems, too.
+
+> "(1) The new college president will either be an internal candidate (someone already employed by the college) or not. (2) Anyone already employed by the college knows a great deal about the institution, so (3) if the new president is an internal candidate then they will be able to start tackling existing problems right away. (4) Someone who isn't currently employed by the college will be familiar with the way another institution works, so (5) if the new president is not an internal candidate then they'll bring fresh ideas to the position. Because (6) the Alumni Foundation wants the college to tackle existing problems or implement fresh ideas, (7) it's bound to be pleased no matter who's hired as president."
+
+![The evaluated map: Inference B valid, Inferences A and C weak.](/images/ch05/Ch5_Ex7_Eval.png){#fig-5-7-eval-1 width=676px fig-alt="Argument map concluding: 7) The Alumni Foundation is bound to be pleased no matter who’s hired as president, supported through Inference D, not labelled by Claims 'a' and 6 together. Claim 'a', the unstated subconclusion: The new president will be able to start tackling existing problems right away or will bring fresh ideas to the position, supported through Inference B, labelled Valid, Complex Dilemma, by Claims 1, 3, and 5 together. Claim 1: The new college president will either be an internal candidate (someone already employed by the college) or not. Claim 3: If the new president is an internal candidate then they will be able to start tackling existing problems right away, supported through Inference A, labelled Weak, by Claim 2: Anyone already employed by the college knows a great deal about the institution. Claim 5: If the new president is not an internal candidate then they’ll bring fresh ideas to the position, supported through Inference C, labelled Weak, by Claim 4: Someone who isn’t currently employed by the college will be familiar with the way another institution works. Claim 6: The Alumni Foundation wants the college to tackle existing problems or implement fresh ideas. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-7-eval-1"}
+{{< include /outlines/ch05/Ch5_Ex7_Eval_list.md >}}
+:::
+
+## Summary of Example 7
+
+Example 7 asked us to consider this passage:
+
+> "The new college president will either be an internal candidate (someone already employed by the college) or not. Anyone already employed by the college knows a great deal about the institution, so if the new president is an internal candidate then they will be able to start tackling existing problems right away. Someone who isn't currently employed by the college will be familiar with the way another institution works, so if the new president is not an internal candidate then they'll bring fresh ideas to the position. Because the Alumni Foundation wants the college to tackle existing problems or implement fresh ideas, it's bound to be pleased no matter who's hired as president."
+
+### Step 1 – Recognizing an Argument
+
+We decided that this passage contains an argument.
+
+### Step 2 – Analyzing the Argument
+
+Instead of identifying the ultimate conclusion right away, we opted to map the reasoning as we encountered it, assigning number 1 to the first important claim that we encountered.
+
+We decided that the first sentence gave us an important claim, and noted that the next sentence gave us two more claims connected with an inference indicator. We represented that inference right away.
+
+> "(1) The new college president will either be an internal candidate (someone already employed by the college) or not. (2) Anyone already employed by the college knows a great deal about the institution, **so** (3) if the new president is an internal candidate then they will be able to start tackling existing problems right away. Someone who isn't currently employed by the college will be familiar with the way another institution works, so if the new president is not an internal candidate then they'll bring fresh ideas to the position. Because the Alumni Foundation wants the college to tackle existing problems or implement fresh ideas, it's bound to be pleased no matter who's hired as president."
+
+![Claim 2 supporting Claim 3.](/images/ch05/Ch5_Ex7_2to3.png){#fig-5-7-2-3-2 width=276px fig-alt="Argument map concluding: 3) If the new president is an internal candidate then they will be able to start tackling existing problems right away, supported through Inference A by Claim 2: Anyone already employed by the college knows a great deal about the institution. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-7-2-3-2"}
+{{< include /outlines/ch05/Ch5_Ex7_2to3_list.md >}}
+:::
+
+We then noted that Claims 1 and 3 looked like dependent reasons, so we explored that.
+
+![Claims 1 and 3 as dependent reasons for a conclusion not yet identified.](/images/ch05/Ch5_Ex7_1and3pt1.png){#fig-5-7-1and3-2 width=407px fig-alt="Argument map with a question mark in place of the conclusion, supported through Inference B by Claims 1 and 3 together. Claim 1: The new college president will either be an internal candidate (someone already employed by the college) or not. Claim 3: If the new president is an internal candidate then they will be able to start tackling existing problems right away, supported through Inference A by Claim 2: Anyone already employed by the college knows a great deal about the institution. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-7-1and3-2"}
+{{< include /outlines/ch05/Ch5_Ex7_1and3pt1_list.md >}}
+:::
+
+**Because we recognized that the argument was setting up a dilemma, we didn't identify the missing conclusion from Claims 1 and 3**. Instead, we decided to continue to map the argument in hope of finding that other piece of the dilemma: an "if… then…" sentence that starts "If the new president is not an internal candidate."
+
+That claim was found in the very next sentence, so we continued to map the argument as follows:
+
+> "(1) The new college president will either be an internal candidate (someone already employed by the college) or not. (2) Anyone already employed by the college knows a great deal about the institution, so (3) if the new president is an internal candidate then they will be able to start tackling existing problems right away. (4) Someone who isn't currently employed by the college will be familiar with the way another institution works, **so** (5) if the new president is not an internal candidate then they'll bring fresh ideas to the position. Because the Alumni Foundation wants the college to tackle existing problems or implement fresh ideas, it's bound to be pleased no matter who's hired as president."
+
+![Claims 1, 3, and 5 as dependent reasons for a conclusion not yet identified.](/images/ch05/Ch5_Ex7_1and3and5pt1.png){#fig-5-7-1-3-5-2 width=643px fig-alt="Argument map with a question mark in place of the conclusion, supported through Inference B by Claims 1, 3, and 5 together. Claim 1: The new college president will either be an internal candidate (someone already employed by the college) or not. Claim 3: If the new president is an internal candidate then they will be able to start tackling existing problems right away, supported through Inference A by Claim 2: Anyone already employed by the college knows a great deal about the institution. Claim 5: If the new president is not an internal candidate then they’ll bring fresh ideas to the position, supported through Inference C by Claim 4: Someone who isn’t currently employed by the college will be familiar with the way another institution works. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-7-1-3-5-2"}
+{{< include /outlines/ch05/Ch5_Ex7_1and3and5pt1_list.md >}}
+:::
+
+Because Claims 1, 3, and 5 set up a Complex Dilemma, we also know what follows from these claims taken together: "The new president will be able to start tackling existing problems right away or will bring fresh ideas to the position." That wasn't stated so we added it as a missing subconclusion.
+
+![Claims 1, 3, and 5 supporting the unstated subconclusion, 'a', through a Complex Dilemma.](/images/ch05/Ch5_Ex7_1and3and5pt2.png){#fig-5-7-a-2 width=643px fig-alt="Argument map concluding: a) The new president will be able to start tackling existing problems right away or will bring fresh ideas to the position, supported through Inference B, labelled Valid, Complex Dilemma, by Claims 1, 3, and 5 together. Claim 1: The new college president will either be an internal candidate (someone already employed by the college) or not. Claim 3: If the new president is an internal candidate then they will be able to start tackling existing problems right away, supported through Inference A by Claim 2: Anyone already employed by the college knows a great deal about the institution. Claim 5: If the new president is not an internal candidate then they’ll bring fresh ideas to the position, supported through Inference C by Claim 4: Someone who isn’t currently employed by the college will be familiar with the way another institution works. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-7-a-2"}
+{{< include /outlines/ch05/Ch5_Ex7_1and3and5pt2_list.md >}}
+:::
+
+The next sentence gave us two more claims. We decided that Claim 6 worked with Claim 'a' to support Claim 7. Claim 7, then, turned out to be the ultimate conclusion.
+
+> "(1) The new college president will either be an internal candidate (someone already employed by the college) or not. (2) Anyone already employed by the college knows a great deal about the institution, so (3) if the new president is an internal candidate then they will be able to start tackling existing problems right away. (4) Someone who isn't currently employed by the college will be familiar with the way another institution works, so (5) if the new president is not an internal candidate then they'll bring fresh ideas to the position. Because (6) the Alumni Foundation wants the college to tackle existing problems or implement fresh ideas, (7) it's bound to be pleased no matter who's hired as president."
+
+![The complete map of Example 7.](/images/ch05/Ch5_Ex7.png){#fig-5-7-full-3 width=676px fig-alt="Argument map concluding: 7) The Alumni Foundation is bound to be pleased no matter who’s hired as president, supported through Inference D by Claims 'a' and 6 together. Claim 'a', the unstated subconclusion: The new president will be able to start tackling existing problems right away or will bring fresh ideas to the position, supported through Inference B, labelled Valid, Complex Dilemma, by Claims 1, 3, and 5 together. Claim 1: The new college president will either be an internal candidate (someone already employed by the college) or not. Claim 3: If the new president is an internal candidate then they will be able to start tackling existing problems right away, supported through Inference A by Claim 2: Anyone already employed by the college knows a great deal about the institution. Claim 5: If the new president is not an internal candidate then they’ll bring fresh ideas to the position, supported through Inference C by Claim 4: Someone who isn’t currently employed by the college will be familiar with the way another institution works. Claim 6: The Alumni Foundation wants the college to tackle existing problems or implement fresh ideas. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-7-full-3"}
+{{< include /outlines/ch05/Ch5_Ex7_list.md >}}
+:::
+
+### Step 3 – Evaluating the Argument
+
+Inclined to doubt both Claim 3 and Claim 5, we examined the reasoning supporting those conclusions and decided that Inferences A and C were both weak. That's enough to undermine the argument as a whole.
+
+> "(1) The new college president will either be an internal candidate (someone already employed by the college) or not. (2) Anyone already employed by the college knows a great deal about the institution, so (3) if the new president is an internal candidate then they will be able to start tackling existing problems right away. (4) Someone who isn't currently employed by the college will be familiar with the way another institution works, so (5) if the new president is not an internal candidate then they'll bring fresh ideas to the position. Because (6) the Alumni Foundation wants the college to tackle existing problems or implement fresh ideas, (7) it's bound to be pleased no matter who's hired as president."
+
+![The evaluated map: Inference B valid, Inferences A and C weak.](/images/ch05/Ch5_Ex7_Eval.png){#fig-5-7-eval-2 width=676px fig-alt="Argument map concluding: 7) The Alumni Foundation is bound to be pleased no matter who’s hired as president, supported through Inference D, not labelled by Claims 'a' and 6 together. Claim 'a', the unstated subconclusion: The new president will be able to start tackling existing problems right away or will bring fresh ideas to the position, supported through Inference B, labelled Valid, Complex Dilemma, by Claims 1, 3, and 5 together. Claim 1: The new college president will either be an internal candidate (someone already employed by the college) or not. Claim 3: If the new president is an internal candidate then they will be able to start tackling existing problems right away, supported through Inference A, labelled Weak, by Claim 2: Anyone already employed by the college knows a great deal about the institution. Claim 5: If the new president is not an internal candidate then they’ll bring fresh ideas to the position, supported through Inference C, labelled Weak, by Claim 4: Someone who isn’t currently employed by the college will be familiar with the way another institution works. Claim 6: The Alumni Foundation wants the college to tackle existing problems or implement fresh ideas. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-7-eval-2"}
+{{< include /outlines/ch05/Ch5_Ex7_Eval_list.md >}}
+:::

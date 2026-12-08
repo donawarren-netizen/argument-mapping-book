@@ -1,0 +1,9 @@
+- ? (conclusion not yet identified)
+    - Inference B
+        - 1\) The new college president will either be an internal candidate (someone already employed by the college) or not. (Stopping Point)
+        - 3\) If the new president is an internal candidate then they will be able to start tackling existing problems right away.
+            - Inference A
+                - 2\) Anyone already employed by the college knows a great deal about the institution. (Stopping Point)
+        - 5\) If the new president is not an internal candidate then they’ll bring fresh ideas to the position.
+            - Inference C
+                - 4\) Someone who isn’t currently employed by the college will be familiar with the way another institution works. (Stopping Point)

@@ -1,0 +1,3 @@
+- 3\) If the new president is an internal candidate then they will be able to start tackling existing problems right away.
+    - Inference A
+        - 2\) Anyone already employed by the college knows a great deal about the institution. (Stopping Point)

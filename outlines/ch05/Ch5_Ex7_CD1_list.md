@@ -1,0 +1,5 @@
+- ? (conclusion not yet identified)
+    - Inference
+        - Max is a poodle or Max is a beagle. (Stopping Point)
+        - If Max is a poodle then Max needs regular haircuts. (Stopping Point)
+        - If Max is a beagle then Max sheds moderately all year. (Stopping Point)

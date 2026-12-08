@@ -70,6 +70,7 @@ book:
         - chapters/ch05/05-04-example-4.qmd
         - chapters/ch05/05-05-example-5.qmd
         - chapters/ch05/05-06-example-6.qmd
+        - chapters/ch05/05-07-example-7.qmd
 
 lang: en
 license: "CC BY-NC-SA"

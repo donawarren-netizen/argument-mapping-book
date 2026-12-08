@@ -87,7 +87,12 @@ def cap(level):
 
 
 ROLE2_PATTERN = re.compile(r"\s*\(r2\)\s*", re.IGNORECASE)
-HTML_TAG_PATTERN = re.compile(r"</?[A-Za-z][A-Za-z0-9]*(\s[^<>]*)?/?>")
+# Only the lowercase formatting tags an editor writes: authors also use angle
+# brackets as text, e.g. "<Max sheds moderately all year>" and "<S>" marking
+# the parts of an inference form, which must stay (Complex Dilemma, 5.7).
+HTML_TAG_PATTERN = re.compile(
+    r"</?(?:b|i|u|s|em|strong|span|font|br|p|div|sup|sub|strike|del|mark|a)"
+    r"(\s[^<>]*)?/?>")
 
 
 def clean_claim_title(title):
