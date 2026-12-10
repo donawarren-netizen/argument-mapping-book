@@ -138,11 +138,11 @@ What should we make of this argument?
 {{< include /outlines/ch05/Ch5_Ex6_list.md >}}
 :::
 
-Inference D is *Modus Ponens*, so it's valid.
+Inference D is *Modus Ponens* (Chapter 4), so it's valid.
 
 Claim 7, though, is questionable because the students might be happy and still not help out at orientation for any *number* of reasons. They might not be on campus. They might have summer jobs that take up most of their time. They might simply not be interested in participating in orientation.
 
-Maybe the author of this argument has special insight into the student body, but lacking this insight ourselves, it's reasonable for us to suspect that Claim 7 is false. And because there is only one line of reasoning in this argument, that is enough to show that the argument as a whole is open to challenge.
+Maybe the author of this argument has special insight into the student body, but lacking this insight ourselves, it's reasonable for us to suspect that Claim 7 is false. And because there is only one line of reasoning in this argument (Chapter 4), that is enough to show that the argument as a whole is open to challenge.
 
 > "(1) We can expect students to help with our orientation events this summer. Here's why. (2) Either George or Wanda will be selected as president of the college. (3) If George is selected then the students will be happy because (4) George has promised to lower tuition. (5) If Wanda is selected then the students will be happy because (6) she has promised to shorten time to graduation. And (7) if the students are happy then they'll help with our orientation events."
 

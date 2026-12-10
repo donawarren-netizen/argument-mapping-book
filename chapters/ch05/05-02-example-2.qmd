@@ -24,7 +24,7 @@ The first two sentences look important, so let's include them too.
 
 At this point, we have two claims to consider (not counting the ultimate conclusion) so before we move on, let's figure out how they are related to each other. Does one of these claims support the other? Are they dependent reasons? Independent reasons?
 
-It looks like Claims 2 and 3 have too much in common to be independent reasons. And I don't see how one of them can be given as a reason to believe the other. (Try it out if you don't believe me.) It's likely, therefore, that Claims 2 and 3 are dependent reasons, so let's see if something follows from them.
+It looks like Claims 2 and 3 have too much in common to be independent reasons (Chapter 4). And I don't see how one of them can be given as a reason to believe the other. (Try it out if you don't believe me.) It's likely, therefore, that Claims 2 and 3 are dependent reasons, so let's see if something follows from them.
 
 ![Map with Claims 2 and 3 as dependent reasons for a conclusion not yet identified, shown as a question mark.](/images/ch05/Ch5_Ex2_2and3_pt1.png){#fig-5-2-2and3-q width=431px fig-alt="Argument map with a question mark in place of the conclusion, supported by Claims 2 and 3 together through Inference A. Claim 2: If someone has deep emotional responses then they care about people. Claim 3: If someone cares about people then they’ll be a good leader. A full text description is provided."}
 
@@ -116,7 +116,7 @@ Now that we have this argument mapped, we can evaluate it. Let's start at the to
 {{< include /outlines/ch05/Ch5_Ex2_4_pt3_list.md >}}
 :::
 
-Did you notice that Inference B might be an inference form? Claim 'a' is an "if… then…" sentence. Looking at Claim 4, we can see that it's the front part of the "if… then…" sentence, and looking at Claim 1, we can see that it's the back part of the "if… then…" sentence. Inference B is *Modus Ponens,* "If P then Q. P. Therefore Q." And *Modus Ponens* is valid, so Inference B is perfect!
+Did you notice that Inference B might be an inference form? Claim 'a' is an "if… then…" sentence. Looking at Claim 4, we can see that it's the front part of the "if… then…" sentence, and looking at Claim 1, we can see that it's the back part of the "if… then…" sentence. Inference B is *Modus Ponens* (Chapter 4), "If P then Q. P. Therefore Q." And *Modus Ponens* is valid, so Inference B is perfect!
 
 ![Inference B evaluated as Modus Ponens, valid.](/images/ch05/Ch5_Ex2_Eval_pt1.png){#fig-5-2-eval1 width=528px fig-alt="Argument map concluding: 1) George would be a good leader, supported through Inference B by Claim ‘a’ together with Claim 4: George has deep emotional responses. Inference B is evaluated as Modus Ponens, valid. Claim ‘a’, If someone has deep emotional responses then they’ll be a good leader, is supported by Claims 2 and 3 together through Inference A. A full text description is provided."}
 
