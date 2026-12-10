@@ -37,6 +37,10 @@ base name), and any other images (e.g. flattened illustrations).
   `python3 tools/MapConverter/convert_maps.py <folder of .mup+.pdf> <out>`.
   (`npm install docx` only if Dona wants the Word description files too.)
   Copy `<name>.png` to `images/chNN/` and `<name>_list.md` to `outlines/chNN/`.
+  Save Dona's .mup and PDF (final versions, upload prefix removed) in
+  `sources/chNN/`, committed with the section: they're the only backup of her
+  maps (Dec 10). Earlier chapters' .mup files weren't saved; add them if she
+  uploads them.
   The other outputs aren't used in the book; send them to Dona if she asks.
 - Use the display width from the converter's `_quarto.md` (`width=NNNpx`) as the
   figure width, so map text is the same size across maps; take a starting point
@@ -114,6 +118,13 @@ base name), and any other images (e.g. flattened illustrations).
   connections are headings (Ultimate Conclusion, Premise, Inference…), with
   bulleted explanations; key terms in definitions italic. Word heading levels
   shift down one under the page title.
+- Labels for optional chapters (Dona, Dec 10): Chapters 1–3 are required,
+  in order; Chapters 4–6 may be taken individually after Chapter 3. So from
+  the Chapter 5 handbook on, items that came from Chapter 4 or later (other
+  than the current chapter) begin with a bold black "Chapter N:" label where
+  that chapter's handbook had "NEW:" (`**Chapter 4:** text`; headings
+  "Chapter 4: Title"), and the note under the title says so. Chapter 6's
+  handbook labels Chapter 4 and Chapter 5 items.
 - New material (handbooks after Chapter 1; Dona's Word files, Nov 10): marked
   with a bold "NEW:" label only (`**NEW:** text`); the rest of the item is not
   bold. In headings, plain "NEW: " in the heading text. Her Word highlight on
