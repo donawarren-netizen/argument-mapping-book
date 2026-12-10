@@ -1,0 +1,4 @@
+- 3\) Good leaders need to be able to empathize with those who work for them.
+    - Inference A
+        - 4\) A good leader cultivates loyalty to the organization. (Stopping Point)
+        - 5\) People who feel appreciated at work are more likely to be loyal to the organization. (Stopping Point)

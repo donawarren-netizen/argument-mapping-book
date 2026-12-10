@@ -1,0 +1,151 @@
+# 5.8 Example 8
+
+## Step 1 – Recognizing an Argument
+
+We have only one more passage to consider! Does it contain an argument?
+
+> "A college president should have high emotional intelligence. After all, the ability to empathize is part of emotional intelligence and good leaders need to be able to empathize with those who work for them because a good leader cultivates loyalty to the organization and because people who feel appreciated at work are more likely to be loyal to the organization."
+
+I'd say that this passage does contain an argument, so let's map it!
+
+## Step 2 – Analyzing the Argument
+
+This argument is trying to convince us that college presidents should have high emotional intelligence, so that's our ultimate conclusion.
+
+> "1) A college president should have high emotional intelligence. After all, the ability to empathize is part of emotional intelligence and good leaders need to be able to empathize with those who work for them because a good leader cultivates loyalty to the organization and because people who feel appreciated at work are more likely to be loyal to the organization."
+
+The next sentence gives us four more claims.
+
+> "1) A college president should have high emotional intelligence. After all, 2) the ability to empathize is part of emotional intelligence and 3) good leaders need to be able to empathize with those who work for them because 4) a good leader cultivates loyalty to the organization and because 5) people who feel appreciated at work are more likely to be loyal to the organization."
+
+The relationship between Claims 3, 4, and 5 is a "because… and because…" pattern. We saw in Chapter 3, Example 5, that this often introduces two dependent reasons, so let's map those claims that way.
+
+> "1) A college president should have high emotional intelligence. After all, 2) the ability to empathize is part of emotional intelligence and 3) good leaders need to be able to empathize with those who work for them because 4) a good leader cultivates loyalty to the organization and because 5) people who feel appreciated at work are more likely to be loyal to the organization."
+
+![Claims 4 and 5 as dependent reasons supporting Claim 3.](/images/ch05/Ch5_Ex8_pt1.png){#fig-5-8-3-4-5-1 width=454px fig-alt="Argument map concluding: 3) Good leaders need to be able to empathize with those who work for them, supported through Inference A by Claims 4 and 5 together. Claim 4: A good leader cultivates loyalty to the organization. Claim 5: People who feel appreciated at work are more likely to be loyal to the organization. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-8-3-4-5-1"}
+{{< include /outlines/ch05/Ch5_Ex8_pt1_list.md >}}
+:::
+
+Claims 2 and 3 share the concept empathy. A left-over part of Claim 2 is "emotional intelligence," and the left-over part of Claim 3 is "Good leaders need." Putting those parts together, we get something like "Good leaders need emotional intelligence." That's not *identical to* the ultimate conclusion, "A college president should have high emotional intelligence," but it's close enough to take Claims 2 and 3 as dependent reasons in support of Claim 1.
+
+> "1) A college president should have high emotional intelligence. After all, 2) the ability to empathize is part of emotional intelligence and 3) good leaders need to be able to empathize with those who work for them because 4) a good leader cultivates loyalty to the organization and because 5) people who feel appreciated at work are more likely to be loyal to the organization."
+
+![The complete map of Example 8.](/images/ch05/Ch5_Ex8.png){#fig-5-8-full-1 width=640px fig-alt="Argument map concluding: 1) A college president should have high emotional intelligence, supported through Inference B by Claims 2 and 3 together. Claim 2: The ability to empathize is part of emotional intelligence. Claim 3: Good leaders need to be able to empathize with those who work for them, supported through Inference A by Claims 4 and 5 together. Claim 4: A good leader cultivates loyalty to the organization. Claim 5: People who feel appreciated at work are more likely to be loyal to the organization. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-8-full-1"}
+{{< include /outlines/ch05/Ch5_Ex8_list.md >}}
+:::
+
+Our argument is mapped and we don't even need to fill in any missing subconclusions!
+
+Or do we?
+
+## Step 3 – Evaluating the Argument
+
+Someone reading this argument would be forgiven for feeling a bit confused around Inference A. What do Claims 4 and 5 have to do with Claim 3? It's clear what the author has in *mind* – the author thinks Claim 3 follows from Claims 4 and 5 taken as dependent reasons – but how is that supposed to *work?* Inference A is a bit baffling.
+
+> "1) A college president should have high emotional intelligence. After all, 2) the ability to empathize is part of emotional intelligence and 3) good leaders need to be able to empathize with those who work for them because 4) a good leader cultivates loyalty to the organization and because 5) people who feel appreciated at work are more likely to be loyal to the organization."
+
+![Inference A labelled “A Bit Baffling.”](/images/ch05/Ch5_Ex8_InfA.png){#fig-5-8-infa-1 width=645px fig-alt="Argument map concluding: 1) A college president should have high emotional intelligence, supported through Inference B by Claims 2 and 3 together. Claim 2: The ability to empathize is part of emotional intelligence. Claim 3: Good leaders need to be able to empathize with those who work for them, supported through Inference A, labelled A Bit Baffling, by Claims 4 and 5 together. Claim 4: A good leader cultivates loyalty to the organization. Claim 5: People who feel appreciated at work are more likely to be loyal to the organization. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-8-infa-1"}
+{{< include /outlines/ch05/Ch5_Ex8_InfA_list.md >}}
+:::
+
+### The Deconstruction Method
+
+When it isn't clear how a conclusion is supposed to follow from a set of dependent reasons, it sometimes helps to fill in the hidden steps between those reasons and the conclusion. Because we'll be deconstructing the puzzling inference into its components, we'll call this the "**Deconstruction Method**."
+
+To evaluate a puzzling inference:
+
+1.  **We supply the *missing subconclusion* that directly follows from the reasons, thereby decomposing the original inference into two parts** – the part that takes us from the reasons to the missing subconclusion (Part 1) and the part that takes us from the missing subconclusion to the original conclusion of the inference (Part 2).
+
+2.  Because the missing subconclusion *really does* follow from the reasons, Part 1 of the inference is presumably fine. Any problems with the original inference will have been "squeezed into" Part 2. To further "relocate" those problems to a place that makes them easier to see, **we identify the *missing premise* that is assumed by Part 2**.
+
+3.  **We evaluate that missing premise.** If it's true, then the original inference was fine. If it isn't true, then the original inference was bad and we'll see why it struck us as puzzling.
+
+So, what *really* follows from Claims 4 and 5?
+
+Claim 4 ("A good leader cultivates loyalty to the organization") and Claim 5 ("People who feel appreciated at work are more likely to be loyal to the organization") have in common "loyalty to the organization." The left-over concept from Claim 4 is "A good leader cultivates," and the left-over concept from Claim 5 is "People who feel appreciated at work." Putting those concepts together gives us something like, "A good leader makes people feel appreciated at work." That will be our missing subconclusion.
+
+> "1) A college president should have high emotional intelligence. After all, 2) the ability to empathize is part of emotional intelligence and 3) good leaders need to be able to empathize with those who work for them because 4) a good leader cultivates loyalty to the organization and because 5) people who feel appreciated at work are more likely to be loyal to the organization."
+
+![The unstated subconclusion, 'a', added between Claims 4 and 5 and Claim 3, dividing Inference A into Inferences A1 and A2.](/images/ch05/Ch5_Ex8_a.png){#fig-5-8-a-1 width=636px fig-alt="Argument map concluding: 1) A college president should have high emotional intelligence, supported through Inference B by Claims 2 and 3 together. Claim 2: The ability to empathize is part of emotional intelligence. Claim 3: Good leaders need to be able to empathize with those who work for them, supported through Inference A2 by Claim 'a', the unstated subconclusion: A good leader makes people feel appreciated at work, supported through Inference A1 by Claims 4 and 5 together. Claim 4: A good leader cultivates loyalty to the organization. Claim 5: People who feel appreciated at work are more likely to be loyal to the organization. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-8-a-1"}
+{{< include /outlines/ch05/Ch5_Ex8_a_list.md >}}
+:::
+
+Now we'll fill in the missing premise that's assumed by Inference A2.
+
+Starting with the "if… then…" sentence that takes Claim 'a' as the front part and Claim 3 as the back part, we get, "If a good leader makes people feel appreciated at work then good leaders need to be able to empathize with those who work for them."
+
+The author probably has a more general claim in mind, so let's find it. Both the front and the back contain "good leader" and "people at work." Replacing those notions with broader concepts, we get "If someone makes people feel appreciated then they need to be able to empathize with those people," or, more naturally, "Making someone feel appreciated requires empathy for that person." We'll take that as the missing premise.
+
+> "1) A college president should have high emotional intelligence. After all, 2) the ability to empathize is part of emotional intelligence and 3) good leaders need to be able to empathize with those who work for them because 4) a good leader cultivates loyalty to the organization and because 5) people who feel appreciated at work are more likely to be loyal to the organization."
+
+![The missing premise, b, added to Inference A2.](/images/ch05/Ch5_Ex8_a_b.png){#fig-5-8-a-b-1 width=645px fig-alt="Argument map concluding: 1) A college president should have high emotional intelligence, supported through Inference B by Claims 2 and 3 together. Claim 2: The ability to empathize is part of emotional intelligence. Claim 3: Good leaders need to be able to empathize with those who work for them, supported through Inference A2 by Claims 'a' and b together. Claim 'a', the unstated subconclusion: A good leader makes people feel appreciated at work, supported through Inference A1 by Claims 4 and 5 together. Claim 4: A good leader cultivates loyalty to the organization. Claim 5: People who feel appreciated at work are more likely to be loyal to the organization. Claim b, the missing premise: Making someone feel appreciated requires empathy for that person. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-8-a-b-1"}
+{{< include /outlines/ch05/Ch5_Ex8_a_b_list.md >}}
+:::
+
+Someone who concludes Claim 3 from Claims 4 and 5 is assuming that missing premise. But is that missing premise true? Is it actually the case that "Making someone feel appreciated requires empathy for that person"? I'm not so sure.
+
+We might be able to make someone feel appreciated without empathizing with that person at all. We'd only need to know what that person takes as a sign of appreciation (something we could learn from a survey or by asking their friends) and then provide that thing.
+
+For this reason, I suspect the missing premise is false, which makes Inference A2 weak.
+
+> "1) A college president should have high emotional intelligence. After all, 2) the ability to empathize is part of emotional intelligence and 3) good leaders need to be able to empathize with those who work for them because 4) a good leader cultivates loyalty to the organization and because 5) people who feel appreciated at work are more likely to be loyal to the organization."
+
+![The evaluated map: Claim b false, Inference A2 weak.](/images/ch05/Ch5_Ex8_Eval.png){#fig-5-8-eval-1 width=645px fig-alt="Argument map concluding: 1) A college president should have high emotional intelligence, supported through Inference B by Claims 2 and 3 together. Claim 2: The ability to empathize is part of emotional intelligence. Claim 3: Good leaders need to be able to empathize with those who work for them, supported through Inference A2, labelled Weak, by Claims 'a' and b together. Claim 'a', the unstated subconclusion: A good leader makes people feel appreciated at work, supported through Inference A1 by Claims 4 and 5 together. Claim 4: A good leader cultivates loyalty to the organization. Claim 5: People who feel appreciated at work are more likely to be loyal to the organization. Claim b, the missing premise, labelled False: Making someone feel appreciated requires empathy for that person. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-8-eval-1"}
+{{< include /outlines/ch05/Ch5_Ex8_Eval_list.md >}}
+:::
+
+Evaluating an inference with the Deconstruction Method is a fairly high-level skill, but it is *extraordinarily* powerful because it exposes so much that is otherwise invisible in an inference. If you get good at the Deconstruction Method, it's a superpower. You can practice it whenever a conclusion doesn't *quite* follow from the dependent reasons that support it.
+
+## Summary of Example 8
+
+Example 8 presented us with the following passage:
+
+> "A college president should have high emotional intelligence. After all, the ability to empathize is part of emotional intelligence and good leaders need to be able to empathize with those who work for them because a good leader cultivates loyalty to the organization and because people who feel appreciated at work are more likely to be loyal to the organization."
+
+### Step 1 – Recognizing an Argument
+
+We decided that this passage contains an argument.
+
+### Step 2 – Analyzing the Argument
+
+We identified the first sentence as the ultimate conclusion and extracted four more important claims from the second sentence.
+
+> "1) A college president should have high emotional intelligence. After all, 2) the ability to empathize is part of emotional intelligence and 3) good leaders need to be able to empathize with those who work for them because 4) a good leader cultivates loyalty to the organization and because 5) people who feel appreciated at work are more likely to be loyal to the organization."
+
+Seeing that Claims 3, 4, and 5 fit the "because… and because…" pattern, we decided that Claims 4 and 5 were dependent reasons in support of Claim 3. We then noted that Claims 2 and 3 were dependent reasons in support of the ultimate conclusion. This gave us the following map of the argument:
+
+![The complete map of Example 8.](/images/ch05/Ch5_Ex8.png){#fig-5-8-full-2 width=640px fig-alt="Argument map concluding: 1) A college president should have high emotional intelligence, supported through Inference B by Claims 2 and 3 together. Claim 2: The ability to empathize is part of emotional intelligence. Claim 3: Good leaders need to be able to empathize with those who work for them, supported through Inference A by Claims 4 and 5 together. Claim 4: A good leader cultivates loyalty to the organization. Claim 5: People who feel appreciated at work are more likely to be loyal to the organization. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-8-full-2"}
+{{< include /outlines/ch05/Ch5_Ex8_list.md >}}
+:::
+
+### Step 3 – Evaluating the Argument
+
+Inference A in this argument seemed puzzling, so we evaluated it with the Deconstruction Method:
+
+1.  **We supplied the *missing subconclusion* that directly follows from the reasons**, thereby decomposing the original inference into two parts. Part 1 took us from the reasons to the missing subconclusion, and Part 2 took us from the missing subconclusion to the original conclusion of the inference.
+
+2.  **We identified the *missing premise*** that is assumed by Part 2.
+
+3.  **We evaluated that missing premise.**
+
+This allowed us to see that Inference A assumes that making someone feel appreciated requires empathy for that person. But that's probably false. (Empathy is *nice*, of course, but it probably isn't *required* in this context.) Because Inference A requires that assumption, Inference A is weak.
+
+![The evaluated map: Claim b false, Inference A2 weak.](/images/ch05/Ch5_Ex8_Eval.png){#fig-5-8-eval-2 width=645px fig-alt="Argument map concluding: 1) A college president should have high emotional intelligence, supported through Inference B by Claims 2 and 3 together. Claim 2: The ability to empathize is part of emotional intelligence. Claim 3: Good leaders need to be able to empathize with those who work for them, supported through Inference A2, labelled Weak, by Claims 'a' and b together. Claim 'a', the unstated subconclusion: A good leader makes people feel appreciated at work, supported through Inference A1 by Claims 4 and 5 together. Claim 4: A good leader cultivates loyalty to the organization. Claim 5: People who feel appreciated at work are more likely to be loyal to the organization. Claim b, the missing premise, labelled False: Making someone feel appreciated requires empathy for that person. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-8-eval-2"}
+{{< include /outlines/ch05/Ch5_Ex8_Eval_list.md >}}
+:::

@@ -1,0 +1,10 @@
+- 1\) A college president should have high emotional intelligence.
+    - Inference B
+        - 2\) The ability to empathize is part of emotional intelligence. (Stopping Point)
+        - 3\) Good leaders need to be able to empathize with those who work for them.
+            - Inference A2 \[Weak\]
+                - a\) A good leader makes people feel appreciated at work.
+                    - Inference A1
+                        - 4\) A good leader cultivates loyalty to the organization. (Stopping Point)
+                        - 5\) People who feel appreciated at work are more likely to be loyal to the organization. (Stopping Point)
+                - b\) Making someone feel appreciated requires empathy for that person. \[False\] (Stopping Point)
