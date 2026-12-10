@@ -1,0 +1,89 @@
+# 5.9 Constructing Arguments
+
+In Chapter 3, we saw that we might decide to leave some of our premises unstated if we think that they don't need to be explicitly included in our passage.
+
+![The argument we constructed in Chapter 4, with Claim 7 highlighted and marked "Leave Unstated."](/images/ch05/Premise_Unstated.png){#fig-5-9-premise-1 width=961px fig-alt="Argument map concluding: 1) We shouldn't aspire to be as independent and autonomous as possible. Claim 1 is supported by Claims 2 and 4 together through Inference A, and separately by Claims 8 and 9 together through Inference E. Claim 2 is supported by Claim 3 through Inference B, Claim 4 is supported by Claim 5 through Inference C, and Claim 5 is supported by Claims 6 and 7 together through Inference D; Claim 7 is highlighted and marked Leave Unstated. Claim 8 is supported by Claim 10 through Inference F, and Claim 10 is supported by Claims 11 and 12 together through Inference G: Chimpanzees are our closest nonhuman relatives, and Chimpanzees are social animals. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-9-premise-1"}
+{{< include /outlines/ch05/Premise_Unstated_list.md >}}
+:::
+
+Now that we've learned how to find missing subconclusions and missing ultimate conclusions, we can allow some of our own conclusions to remain unstated as well.
+
+As with the decision to leave a premise unstated, the decision to remain silent about one or more of our conclusions concerns how we want to *communicate* our argument and can take place only after we're aware of what our conclusions actually are. Accordingly, we should think about allowing some of our conclusions to remain unstated only *after* we have the map of our argument in hand.
+
+## Leaving a Subconclusion Unstated
+
+We can safely leave a subconclusion unstated if both of the following conditions hold:
+
+1)  The subconclusion is *so* obvious, given the reasons from which it comes, that explicitly pointing it out risks insulting the intelligence of our readers.
+
+2)  The inference that uses the two "parent reasons" instead of the subconclusion is not much harder to follow than the inference that uses the missing subconclusion.
+
+For example, let's take a look at the map of the argument we constructed in Chapter 4. Could we leave any of these subconclusions unstated?
+
+![The argument we constructed in Chapter 4, with Claim 7 highlighted and marked "Leave Unstated."](/images/ch05/Premise_Unstated.png){#fig-5-9-premise-2 width=961px fig-alt="Argument map concluding: 1) We shouldn't aspire to be as independent and autonomous as possible. Claim 1 is supported by Claims 2 and 4 together through Inference A, and separately by Claims 8 and 9 together through Inference E. Claim 2 is supported by Claim 3 through Inference B, Claim 4 is supported by Claim 5 through Inference C, and Claim 5 is supported by Claims 6 and 7 together through Inference D; Claim 7 is highlighted and marked Leave Unstated. Claim 8 is supported by Claim 10 through Inference F, and Claim 10 is supported by Claims 11 and 12 together through Inference G: Chimpanzees are our closest nonhuman relatives, and Chimpanzees are social animals. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-9-premise-2"}
+{{< include /outlines/ch05/Premise_Unstated_list.md >}}
+:::
+
+The subconclusion that I'm most willing to leave unstated is Claim 10. It follows so immediately from Claims 11 and 12 that it seems pedantic to state it, and I think that our readers will have no difficulty following an inference that takes them directly from Claims 11 and 12 to Claim 8.
+
+![The same argument, with Claim 10 also highlighted and marked "Leave Unstated."](/images/ch05/Subconclusion_Unstated.png){#fig-5-9-subconclusion width=961px fig-alt="Argument map concluding: 1) We shouldn't aspire to be as independent and autonomous as possible. Claim 1 is supported by Claims 2 and 4 together through Inference A, and separately by Claims 8 and 9 together through Inference E. Claim 2 is supported by Claim 3 through Inference B, Claim 4 is supported by Claim 5 through Inference C, and Claim 5 is supported by Claims 6 and 7 together through Inference D; Claim 7 is highlighted and marked Leave Unstated. Claim 8 is supported by Claim 10 through Inference F; Claim 10 is highlighted and marked Leave Unstated, and Claim 10 is supported by Claims 11 and 12 together through Inference G: Chimpanzees are our closest nonhuman relatives, and Chimpanzees are social animals. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-9-subconclusion"}
+{{< include /outlines/ch05/Subconclusion_Unstated_list.md >}}
+:::
+
+## Leaving the Ultimate Conclusion Unstated
+
+What about the ultimate conclusion? We can safely leave an ultimate conclusion unstated if either of the following two conditions hold:
+
+1)  The ultimate conclusion is *so* obvious, given the argument, that explicitly pointing it out risks insulting the intelligence of our readers.
+
+2)  The reader might find the conclusion more persuasive if they draw it for themselves, perhaps because there is something about the conclusion that makes it uncomfortable to state outright or because the reader might be more convinced of the conclusion if they are allowed to take some ownership of it.
+
+What about the ultimate conclusion of the argument we're working on?
+
+Is our ultimate conclusion rather obvious, given the claims in each line of reasoning? It looks like it to me.
+
+And do we have something to gain, from a purely rhetorical and psychological point of view, by leaving this ultimate conclusion unsaid? I think so. The opinion that we should all try to be as independent as possible can be fairly entrenched, so our readers might find the contrary conclusion more plausible if they draw it themselves.
+
+![The same argument, with Claims 1, 7, and 10 highlighted and marked "Leave Unstated."](/images/ch05/Ultimate_Unstated.png){#fig-5-9-ultimate-1 width=961px fig-alt="Argument map concluding: 1) We shouldn't aspire to be as independent and autonomous as possible, highlighted and marked Leave Unstated. Claim 1 is supported by Claims 2 and 4 together through Inference A, and separately by Claims 8 and 9 together through Inference E. Claim 2 is supported by Claim 3 through Inference B, Claim 4 is supported by Claim 5 through Inference C, and Claim 5 is supported by Claims 6 and 7 together through Inference D; Claim 7 is highlighted and marked Leave Unstated. Claim 8 is supported by Claim 10 through Inference F; Claim 10 is highlighted and marked Leave Unstated, and Claim 10 is supported by Claims 11 and 12 together through Inference G: Chimpanzees are our closest nonhuman relatives, and Chimpanzees are social animals. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-9-ultimate-1"}
+{{< include /outlines/ch05/Ultimate_Unstated_list.md >}}
+:::
+
+Once we've noted which of our conclusions we may safely leave unstated, we simply write up the argument in a way that leaves them out.
+
+Here's how we wrote that argument in Chapter 4:
+
+> "(1) We shouldn't aspire to be as independent and autonomous as possible. After all, (3) gratitude and forgiveness require interdependence so (2) some virtues require a level of interdependence. And (4) we shouldn't aspire to anything that interferes with our attainment of virtue because (5) attaining virtues will bring us happiness since (6) virtues will attract friends to us. There's another way to see this, too. (9) Social animals shouldn't aspire to be as independent and autonomous as possible, and (8) human beings are social animals. (10) Our closest nonhuman relatives are social animals because (11) chimpanzees are our closest nonhuman relatives and (12) they are social animals."
+
+We've decided to leave Claims 1 and 10 unstated. Of course, cutting sentences from a passage can easily result in a passage that sounds very strange, so we'll need to read over the passage without those sentences and make further revisions. Here's what we might end up with when we do this. (Note that we added a question as a first sentence, and that our unstated ultimate conclusion is an answer to that question. This can be an effective way of helping our readers to correctly identify the ultimate conclusion that we aren't stating because it gets our readers looking in the right direction, so to speak.)
+
+> "Should we aspire to be as independent and autonomous as we can? Well, (3) gratitude and forgiveness require interdependence so (2) some virtues require a level of interdependence. And (4) we shouldn't aspire to anything that interferes with our attainment of virtue because (5) attaining virtues will bring us happiness since (6) virtues will attract friends to us. Additionally, (9) social animals shouldn't aspire to be as independent and autonomous as possible, and (8) human beings are social animals because (11) chimpanzees are our closest nonhuman relatives and (12) they are social animals."
+
+![The same argument, with Claims 1, 7, and 10 highlighted and marked "Leave Unstated."](/images/ch05/Ultimate_Unstated.png){#fig-5-9-ultimate-2 width=961px fig-alt="Argument map concluding: 1) We shouldn't aspire to be as independent and autonomous as possible, highlighted and marked Leave Unstated. Claim 1 is supported by Claims 2 and 4 together through Inference A, and separately by Claims 8 and 9 together through Inference E. Claim 2 is supported by Claim 3 through Inference B, Claim 4 is supported by Claim 5 through Inference C, and Claim 5 is supported by Claims 6 and 7 together through Inference D; Claim 7 is highlighted and marked Leave Unstated. Claim 8 is supported by Claim 10 through Inference F; Claim 10 is highlighted and marked Leave Unstated, and Claim 10 is supported by Claims 11 and 12 together through Inference G: Chimpanzees are our closest nonhuman relatives, and Chimpanzees are social animals. A full text description is provided."}
+
+::: {.map-outline fig="fig-5-9-ultimate-2"}
+{{< include /outlines/ch05/Ultimate_Unstated_list.md >}}
+:::
+
+This passage makes our readers work a little harder than the passage that we composed in Chapter 4, but it assumes that our readers are *capable* of working a little harder. It pays them the compliment of high expectations, and sometimes that more than justifies the extra difficulty.
+
+## Summary of Constructing Arguments
+
+In this chapter, we learned
+
+-   that we shouldn't think about leaving some of our conclusions unstated until we have a completed map of our argument.
+
+-   that we may leave a *subconclusion* unstated if it's obvious, given the reasons from which it follows, and if the inference that uses the two "parent reasons" instead of the subconclusion is not much harder to follow than the inference that uses the missing subconclusion.
+
+-   that we may leave an *ultimate conclusion* unstated if it's obvious, given the reasons from which it follows, or if it's more persuasive to do so.
+
+Now that we've learned how to fill in missing conclusions, we know everything that we need to know about how to capture the reasoning in support of a conclusion!
+
+Of course, arguments are often more than a set of supporting reasons. It's not uncommon for authors to explicitly address *objections* to their reasoning as well. In the next chapter, we'll turn our attention to that.

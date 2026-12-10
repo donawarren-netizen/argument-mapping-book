@@ -72,6 +72,7 @@ book:
         - chapters/ch05/05-06-example-6.qmd
         - chapters/ch05/05-07-example-7.qmd
         - chapters/ch05/05-08-example-8.qmd
+        - chapters/ch05/05-09-constructing-arguments.qmd
 
 lang: en
 license: "CC BY-NC-SA"

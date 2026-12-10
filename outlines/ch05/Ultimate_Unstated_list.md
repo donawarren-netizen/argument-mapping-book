@@ -1,0 +1,19 @@
+- 1\) We shouldn’t aspire to be as independent and autonomous as possible. (Leave Unstated)
+    - Inference A
+        - 2\) Some virtues require a level of interdependence.
+            - Inference B
+                - 3\) Gratitude and forgiveness require interdependence. (Stopping Point)
+        - 4\) We shouldn’t aspire to anything that interferes with our attainment of virtue.
+            - Inference C
+                - 5\) Attaining virtues will bring us happiness.
+                    - Inference D
+                        - 6\) Virtues will attract friends to us. (Stopping Point)
+                        - 7\) Friends make us happy. (Leave Unstated.) (Stopping Point)
+    - Inference E
+        - 8\) Human beings are social animals.
+            - Inference F
+                - 10\) Our closest nonhuman relatives are social animals. (Leave Unstated)
+                    - Inference G
+                        - 11\) Chimpanzees are our closest nonhuman relatives. (Stopping Point)
+                        - 12\) Chimpanzees are social animals. (Stopping Point)
+        - 9\) Social animals shouldn’t aspire to be as independent and autonomous as possible. (Stopping Point)
