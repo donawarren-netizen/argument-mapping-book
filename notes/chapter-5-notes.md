@@ -116,3 +116,4 @@ Entries written before Dec 4 use the old section numbers (introduction N.1, Exam
 - Word file still has the older wording that 4.8 fixed (e.g. "a claim", "After all [conclusion]", "succeeds establishing", "claims(s)", "This inference assume P", lowercase "principle of proximity", "3) Continue to the End" underlined); 4.8's versions kept.
 - New fixes flagged: "fill it in yourself." (Word: two periods); "Missing Premise Method" capitalized (Word: "method"); "(**NEW:** or a conclusion)" (Word: "(NEW: or a conclusion)" with the colon outside the highlight). Word highlight on NEW dropped, as before.
 - Checks: render with no warnings; build-handbooks makes Chapter-5-Handbook.docx (4 figures, appendix, 4 NEW items); axe 0 violations light/dark, desktop/phone; no sideways scrolling; print to PDF from dark mode: 7 pages, appendix and 4 "see the appendix" lines, download box hidden.
+- Dona approved the handbook as converted, including the flagged fixes (Dec 10).
