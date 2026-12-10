@@ -12,7 +12,7 @@
     - Inference E
         - 8\) Human beings are social animals.
             - Inference F
-                - 10\) Our closest nonhuman relatives are social animals. (Leave Unstated)
+                - 10\) Our closest nonhuman relatives are social animals. (Leave Unstated.)
                     - Inference G
                         - 11\) Chimpanzees are our closest nonhuman relatives. (Stopping Point)
                         - 12\) Chimpanzees are social animals. (Stopping Point)
