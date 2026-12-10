@@ -10,7 +10,7 @@ handbook: true
 :::
 :::
 
-*Note: Items that are new in Chapter 5 begin with "NEW:".*
+*Note: Items that are new in Chapter 5 begin with "NEW:". Items from Chapter 4 begin with "Chapter 4:".*
 
 ## Important Concepts and Terms
 
@@ -122,7 +122,7 @@ inference line):
 -   \[dependent reason\] and \[dependent reason\]
 -   \[dependent reason\] but \[dependent reason\]
 
-#### Independent Reasons
+#### Chapter 4: Independent Reasons
 
 -   Independent reasons can support a conclusion individually.
 
@@ -148,7 +148,7 @@ convince us that something is true, it contains an argument.
 
 -   Not all passages that contain inference indicator expressions are
     arguments (because explanations can contain them too).
--   Not all arguments contain inference indicator expressions
+-   **Chapter 4:** Not all arguments contain inference indicator expressions
     (because inferences aren't always indicated).
 
 ## II) Analyzing an Argument
@@ -170,8 +170,8 @@ Starting at the beginning of the passage, identify claims that are part
 of the argument and map the connections between those claims, following
 these general principles:
 
--   *Rephrase sentences*, *divide sentences into component claims*, and *recognize
-    repeated claims* when identifying claims, if
+-   *Rephrase sentences*, *divide sentences into component claims*, and **Chapter 4:**
+    *recognize repeated claims* when identifying claims, if
     necessary.
 -   *Think about only two things at a time.*
 
@@ -274,7 +274,7 @@ connections that compose the argument.
     premise assumed by the inference.
 -   If an inference is bad, we can say, "This inference assumes P and P
     is false because \[reasons for P's falsity\]."
--   *Inference Forms:* When appropriate, we can evaluate an
+-   **Chapter 4:** *Inference Forms:* When appropriate, we can evaluate an
     inference by identifying the form of the inference.
 -   If an inference is bad, we can say, "This inference commits the
     \[identify the fallacy\]."
@@ -285,12 +285,12 @@ connections that compose the argument.
 
 ### Evaluating Combinations
 
-#### Line of Reasoning (or path to the ultimate conclusion)
+#### Chapter 4: Line of Reasoning (or path to the ultimate conclusion)
 
 -   A line of reasoning is good if and only if all of its premises and
     inferences are good.
 
-#### Argument as a Whole
+#### Chapter 4: Argument as a Whole
 
 -   An argument is good if and only if it has at least one good line of
     reasoning.
@@ -319,7 +319,7 @@ connections that compose the argument.
 6.  If any of the claims require support, provide it.
 7.  Repeat the process until you arrive at claims that don't require
     support.
-8.  Supply a new line of reasoning by identifying another kind
+8.  **Chapter 4:** Supply a new line of reasoning by identifying another kind
     of reason to support a claim.
 
 ### Communicating an Argument
@@ -333,7 +333,7 @@ connections that compose the argument.
 
 -   Lead with the conclusion unless it would alienate your reader, in
     which case start with a claim that your reader would accept.
-    You may put the conclusion between lines of reasoning.
+    **Chapter 4:** You may put the conclusion between lines of reasoning.
 -   Try to write in a way that allows you to lift your finger as seldom
     as possible when you trace the reasoning on your map. When you do
     need to lift your finger, consider repeating a claim to make the
@@ -343,4 +343,4 @@ connections that compose the argument.
 #### 3) Make the connections clear.
 
 -   Make the connections between the claims clear to your audience by
-    using indicator expressions when appropriate.
+    using indicator expressions (**Chapter 4:** when appropriate).
