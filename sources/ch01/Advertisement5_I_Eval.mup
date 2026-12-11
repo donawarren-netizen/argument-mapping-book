@@ -1,0 +1,48 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "1) Commercials are a boon for students everywhere.",
+   "attr": {
+    "position": [
+     -89,
+     -42,
+     1
+    ],
+    "style": {
+     "width": 234
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A [Evaluation: This inference is good.]"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2) Studies have shown that each commercial watched safely and permanently increases the viewer’s I.Q. by an average of 5 points.\n\n[Evaluation: This premise is false.]",
+       "id": 3,
+       "attr": {
+        "style": {
+         "width": 232
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "1",
+   "attr": {
+    "position": [
+     -19,
+     -22,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2",
+       "id": 3
+      }
+     }
+    }
+   }
+  }
+ }
+}

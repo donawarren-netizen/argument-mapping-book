@@ -1,0 +1,40 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "Conclusion",
+   "attr": {
+    "position": [
+     -46,
+     -22,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 3,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "Reason",
+       "id": 4
+      }
+     }
+    }
+   }
+  }
+ }
+}

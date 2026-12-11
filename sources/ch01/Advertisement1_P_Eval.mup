@@ -1,0 +1,48 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "1) There’s no need to research items before making a major purchase.",
+   "attr": {
+    "position": [
+     -89,
+     -52,
+     1
+    ],
+    "style": {
+     "width": 268
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2) Every advertisement is designed to give the consumer completely accurate and comprehensive information about the product.\n\n[Evaluation: False]",
+       "id": 3,
+       "attr": {
+        "style": {
+         "width": 296
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

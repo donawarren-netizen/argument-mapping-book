@@ -1,0 +1,48 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "1) False advertisements are unethical.",
+   "attr": {
+    "position": [
+     -89,
+     -32,
+     1
+    ],
+    "style": {
+     "width": 236
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A [Evaluation: This inference is good.]"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2) False advertisements are a form of deception motivated by greed.\n\n[Evaluation: This premise is good.]",
+       "id": 3,
+       "attr": {
+        "style": {
+         "width": 222
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

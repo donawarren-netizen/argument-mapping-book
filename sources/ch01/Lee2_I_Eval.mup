@@ -1,0 +1,48 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "Lee believes in extra-terrestrial life.",
+   "attr": {
+    "position": [
+     -63,
+     -22,
+     1
+    ],
+    "style": {
+     "width": 219
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A [Evaluation: This inference is good but not perfect.]"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "Lee is a green-blooded Martian.",
+       "id": 3,
+       "attr": {
+        "style": {
+         "width": 205
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

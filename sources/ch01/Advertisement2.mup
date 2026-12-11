@@ -1,0 +1,57 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "1) Advertisements are designed to get people to buy the product.",
+   "attr": {
+    "position": [
+     -89,
+     -42,
+     1
+    ],
+    "style": {
+     "width": 195
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting"
+     },
+     "ideas": {}
+    },
+    "-1": {
+     "title": "group",
+     "id": 4,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2)  Advertisements are designed to sell the product.",
+       "id": 3,
+       "attr": {
+        "style": {
+         "width": 200
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

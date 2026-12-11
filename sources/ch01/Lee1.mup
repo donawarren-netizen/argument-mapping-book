@@ -1,0 +1,45 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "Lee is a Martian.",
+   "attr": {
+    "position": [
+     -63,
+     -22,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "Lee is a green-blooded Martian.",
+       "id": 3,
+       "attr": {
+        "style": {
+         "width": 205
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

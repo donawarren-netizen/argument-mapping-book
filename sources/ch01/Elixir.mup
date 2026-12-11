@@ -1,0 +1,48 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "(1) Dr. Quack’s Magic Elixir won’t cure your cold.",
+   "attr": {
+    "position": [
+     -77,
+     -34.999997079372406,
+     1
+    ],
+    "style": {
+     "width": 208.298
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "(2) Dr. Quack’s Magic Elixir is nothing but flavored water.",
+       "id": 3,
+       "attr": {
+        "style": {
+         "width": 198.298
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}
