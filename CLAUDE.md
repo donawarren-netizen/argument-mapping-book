@@ -155,3 +155,13 @@ base name), and any other images (e.g. flattened illustrations).
   map-outline.lua adds a print-only appendix of the descriptions and a
   print-only "see the appendix, Figure N" line under each map. Check by
   printing to PDF (Playwright `page.pdf`), from dark mode too.
+
+## Ideas Dona is considering (not decided; don't build unasked)
+- "Listen" button (Dec 11): read-aloud on section pages using the browser's own
+  speech voices (Web Speech API), with Pause/Stop and paragraph highlighting;
+  website only (not Word, hidden in print). Open questions: what it reads (map
+  descriptions?), handbooks too? Claude's recommendation: body text and
+  captions; map descriptions only when a student has opened one; handbooks
+  too; read one paragraph at a time (Chrome cuts off long passages); try it
+  on a few pages on the working branch first; ask the accessibility office.
+  Must pass axe and Silktide in light and dark mode.
