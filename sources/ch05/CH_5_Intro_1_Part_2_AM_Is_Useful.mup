@@ -1,0 +1,77 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "\n",
+   "id": 3,
+   "attr": {
+    "style": {
+     "width": 198
+    },
+    "position": [
+     -207.99996948242188,
+     -506.00000762939453,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 5,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference B"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "(3) To understand an argument, we need to understand the claims and connections that compose it.",
+       "id": 6,
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 8,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference A"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "(2) Arguments are composed of claims and connections.",
+           "id": 9
+          }
+         }
+        }
+       },
+       "attr": {
+        "style": {
+         "width": 186
+        }
+       }
+      },
+      "2": {
+       "title": "(4) Argument mapping helps us to understand the claims and connections that compose an argument.",
+       "id": 7,
+       "attr": {
+        "style": {
+         "width": 181
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "links": []
+}

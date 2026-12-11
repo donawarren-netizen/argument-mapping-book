@@ -1,0 +1,48 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "3) George isn’t rational.",
+   "attr": {
+    "position": [
+     -89,
+     -82,
+     1
+    ],
+    "style": {
+     "width": 158
+    }
+   },
+   "ideas": {
+    "2": {
+     "title": "group",
+     "id": 4,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference B"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "4) George is very emotional.",
+       "id": 3,
+       "attr": {
+        "style": {
+         "width": 177
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "(1) Argument mapping is useful.",
+   "attr": {
+    "position": [
+     380.0000305175781,
+     -646.0000076293945,
+     1
+    ],
+    "style": {
+     "width": 203
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference E"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "(5) Unstated Subconclusion: Argument mapping helps us to understand arguments.",
+       "id": 3,
+       "attr": {
+        "style": {
+         "width": 198,
+         "background": "#fafad2"
+        },
+        "styleNames": [
+         "attr_implicit_claim"
+        ]
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 5,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference B"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "(3) To understand an argument, we need to understand the claims and connections that compose it.",
+           "id": 6,
+           "ideas": {
+            "1": {
+             "title": "group",
+             "id": 8,
+             "attr": {
+              "contentLocked": true,
+              "group": "supporting",
+              "parentConnector": {
+               "label": "Inference A"
+              }
+             },
+             "ideas": {
+              "1": {
+               "title": "(2) Arguments are composed of claims and connections.",
+               "id": 9
+              }
+             }
+            }
+           },
+           "attr": {
+            "style": {
+             "width": 186
+            }
+           }
+          },
+          "2": {
+           "title": "(4) Argument mapping helps us to understand the claims and connections that compose an argument.",
+           "id": 7,
+           "attr": {
+            "style": {
+             "width": 181
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "2": {
+       "title": "(6) It's useful to understand arguments.",
+       "id": 4,
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 10,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference C"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "(7) Understanding arguments helps us to understand people who disagree with us.",
+           "id": 11,
+           "attr": {
+            "style": {
+             "width": 154
+            }
+           }
+          }
+         }
+        },
+        "2": {
+         "title": "group",
+         "id": 12,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference D"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "(8) Understanding arguments helps us to decide if we should change our minds. ",
+           "id": 13
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "links": []
+}

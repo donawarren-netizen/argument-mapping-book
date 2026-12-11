@@ -1,0 +1,57 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "Max needs regular haircuts or Max sheds moderately all year.\n",
+   "ideas": {
+    "1": {
+     "title": "group",
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "Max is a poodle or Max is a beagle.\n",
+       "attr": {
+        "style": {
+         "width": 153.996
+        }
+       },
+       "id": 9
+      },
+      "2": {
+       "title": "If Max is a poodle then Max needs regular haircuts.\n\n",
+       "id": 10
+      },
+      "3": {
+       "title": "If Max is a beagle then Max sheds moderately all year.",
+       "id": 11
+      }
+     },
+     "id": 8
+    }
+   },
+   "id": 7,
+   "attr": {
+    "position": [
+     -229.99624633789062,
+     -143.99433660507202,
+     1
+    ],
+    "style": {
+     "width": 400.975
+    }
+   }
+  }
+ },
+ "links": []
+}

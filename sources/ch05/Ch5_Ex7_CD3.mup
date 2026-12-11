@@ -1,0 +1,58 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "{Max needs regular haircuts} or <Max sheds moderately all year>.\n\n{R} or <S>",
+   "attr": {
+    "style": {
+     "width": 415.975
+    },
+    "position": [
+     -252.99813842773438,
+     -186.9962272644043,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference: Complex Dilemma"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "(Max is a poodle) or [Max is a beagle].\n\n(P) or [Q]",
+       "attr": {
+        "style": {
+         "width": 153.996
+        }
+       },
+       "id": 9
+      },
+      "2": {
+       "title": "If (Max is a poodle) then {Max needs regular haircuts}.\n\nIf (P) then {R}",
+       "id": 10,
+       "attr": {}
+      },
+      "3": {
+       "title": "If [Max is a beagle] then <Max sheds moderately all year>.\n\nIf [Q] then <S>",
+       "id": 11
+      }
+     },
+     "id": 8
+    }
+   },
+   "id": 7
+  }
+ },
+ "links": []
+}

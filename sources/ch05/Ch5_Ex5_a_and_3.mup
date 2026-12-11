@@ -1,0 +1,106 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "5": {
+   "title": "?",
+   "id": 12,
+   "attr": {
+    "position": [
+     136.0018310546875,
+     -368.99813079833984,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 13,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference C"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "a) Some people with strong emotions cannot think critically about their emotions.",
+       "id": 2,
+       "attr": {
+        "style": {
+         "width": 341.97
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 3,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference A"
+          }
+         },
+         "ideas": {
+          "1": {
+           "id": 1,
+           "title": "1) Some people with strong emotions aren’t introspective.\n\n"
+          },
+          "2": {
+           "title": "2) In order to think critically about one’s emotions, one needs to be somewhat introspective. ",
+           "id": 4,
+           "attr": {
+            "style": {
+             "width": 207.992
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "2": {
+       "title": "3) Good leaders need to think critically about their emotions.\n",
+       "attr": {
+        "style": {
+         "width": 286.989
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference B"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "4) Emotional reactions can be misleading.\n",
+           "id": 8
+          },
+          "2": {
+           "title": "5) Good leaders need to not be misled.",
+           "id": 9
+          }
+         },
+         "id": 7
+        }
+       },
+       "id": 6
+      }
+     }
+    }
+   }
+  }
+ },
+ "links": []
+}

@@ -1,0 +1,68 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "?",
+   "id": 6,
+   "attr": {
+    "position": [
+     84,
+     -113,
+     1
+    ]
+   },
+   "ideas": {
+    "2": {
+     "title": "group",
+     "id": 8,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference B"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2) Either George or Wanda will be selected as president of the college.",
+       "id": 9,
+       "attr": {
+        "style": {
+         "width": 171.989
+        }
+       }
+      },
+      "2": {
+       "id": 1,
+       "title": "3) If George is selected then the students will be happy. \n",
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 2,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference A"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "4) George has promised to lower tuition.",
+           "id": 3
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

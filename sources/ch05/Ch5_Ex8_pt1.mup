@@ -1,0 +1,58 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "3": {
+   "title": "3) Good leaders need to be able to empathize with those who work for them.",
+   "id": 10,
+   "ideas": {
+    "2": {
+     "title": "group",
+     "id": 17,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "4) A good leader cultivates loyalty to the organization.",
+       "id": 16,
+       "attr": {
+        "style": {
+         "width": 153.996
+        }
+       }
+      },
+      "2": {
+       "title": "5) People who feel appreciated at work are more likely to be loyal to the organization.",
+       "id": 15,
+       "attr": {
+        "style": {
+         "width": 200.994
+        }
+       }
+      }
+     }
+    }
+   },
+   "attr": {
+    "style": {
+     "width": 270.994
+    },
+    "position": [
+     -693.9962463378906,
+     -562.9943466186523,
+     1
+    ]
+   }
+  }
+ },
+ "links": []
+}

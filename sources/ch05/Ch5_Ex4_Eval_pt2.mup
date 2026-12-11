@@ -1,0 +1,146 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "3": {
+   "title": "1) Only people with strong emotions are good leaders.",
+   "id": 13,
+   "attr": {
+    "position": [
+     350.99993896484375,
+     -275.0000114440918,
+     1
+    ],
+    "style": {
+     "width": 345.994
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 14,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference D"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "b) Good leaders need to understand their own emotions.",
+       "id": 6,
+       "attr": {
+        "style": {
+         "width": 200.975
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 7,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference B"
+          }
+         },
+         "ideas": {
+          "1": {
+           "id": 1,
+           "title": "a) Good leaders engage people’s emotions.",
+           "attr": {
+            "style": {
+             "width": 153.996
+            }
+           },
+           "ideas": {
+            "1": {
+             "title": "group",
+             "id": 2,
+             "attr": {
+              "contentLocked": true,
+              "group": "supporting",
+              "parentConnector": {
+               "label": "Inference A"
+              }
+             },
+             "ideas": {
+              "1": {
+               "title": "2) Good leaders motivate people.",
+               "id": 3
+              },
+              "2": {
+               "title": "3) In order to motivate people, you need to engage their emotions.",
+               "id": 4,
+               "attr": {
+                "style": {
+                 "width": 153.996
+                }
+               }
+              }
+             }
+            }
+           }
+          },
+          "2": {
+           "title": "4) In order to engage other people’s emotions, you need to understand your own emotions.",
+           "id": 8,
+           "attr": {
+            "style": {
+             "width": 234.991
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "2": {
+       "title": "5) You can’t understand your own emotions unless you have strong emotions.",
+       "attr": {
+        "style": {
+         "width": 195.985
+        }
+       },
+       "ideas": {
+        "2": {
+         "title": "group",
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference C [Reasonably strong]"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "6) Only people with strong emotions spend much time thinking about them. \n\n[Probably false]",
+           "attr": {
+            "style": {
+             "width": 199.991
+            }
+           },
+           "id": 12
+          },
+          "2": {
+           "title": "c) Only people who spend time thinking about something can understand it.\n\n[Probably true]",
+           "id": 16
+          }
+         },
+         "id": 11
+        }
+       },
+       "id": 10
+      }
+     }
+    }
+   }
+  }
+ }
+}

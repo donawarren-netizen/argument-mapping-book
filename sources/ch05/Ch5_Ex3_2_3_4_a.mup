@@ -1,0 +1,81 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "a) George is trying to fool us.",
+   "id": 6,
+   "attr": {
+    "position": [
+     168,
+     -68,
+     1
+    ],
+    "style": {
+     "width": 193.987
+    }
+   },
+   "ideas": {
+    "2": {
+     "title": "group",
+     "id": 8,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference B"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2) Either George is as emotional as he seems to be or he’s trying to fool us.\n",
+       "id": 9,
+       "attr": {
+        "style": {
+         "width": 172.983
+        }
+       }
+      },
+      "2": {
+       "id": 1,
+       "title": "3) George isn’t as emotional as he seems to be. ",
+       "attr": {
+        "style": {
+         "width": 184.981
+        }
+       },
+       "ideas": {
+        "2": {
+         "title": "group",
+         "id": 4,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference A"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "4) George never sheds any tears when he cries.",
+           "id": 3,
+           "attr": {
+            "style": {
+             "width": 182.992
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

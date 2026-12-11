@@ -1,0 +1,47 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "3) Good leaders need to think critically about their emotions.\n",
+   "attr": {
+    "position": [
+     -89,
+     -42,
+     1
+    ],
+    "style": {
+     "width": 286.989
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference B"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "4) Emotional reactions can be misleading.\n",
+       "id": 3
+      },
+      "2": {
+       "title": "5) Good leaders need to not be misled.",
+       "id": 4
+      }
+     }
+    }
+   }
+  }
+ }
+}

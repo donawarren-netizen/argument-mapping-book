@@ -1,0 +1,50 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "{Max is a dog}.\n\n{R}",
+   "attr": {
+    "position": [
+     -18,
+     -22,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference: Simple Dilemma"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "(Max is a poodle) or [Max is a beagle].\n\n(P) or [Q]",
+       "id": 3
+      },
+      "2": {
+       "title": "If (Max is a poodle) then {Max is a dog}. \n\nIf (P) then {R}",
+       "id": 4,
+       "attr": {}
+      },
+      "3": {
+       "title": "If [Max is a beagle] then {Max is a dog}. \n\nIf [Q] then {R}",
+       "id": 5,
+       "attr": {}
+      }
+     }
+    }
+   }
+  }
+ }
+}

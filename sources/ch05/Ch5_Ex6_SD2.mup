@@ -1,0 +1,49 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "Max is a dog.",
+   "attr": {
+    "position": [
+     -18,
+     -22,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "Max is a poodle or Max is a beagle.",
+       "id": 3,
+       "attr": {}
+      },
+      "2": {
+       "title": "If Max is a poodle then Max is a dog. \n\n\n",
+       "id": 4
+      },
+      "3": {
+       "title": "If Max is a beagle then Max is a dog. ",
+       "id": 5
+      }
+     }
+    }
+   }
+  }
+ }
+}

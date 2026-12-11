@@ -1,0 +1,77 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "?",
+   "id": 6,
+   "attr": {
+    "position": [
+     173.0018310546875,
+     -163.0000228881836,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 7,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference B"
+      }
+     },
+     "ideas": {
+      "1": {
+       "id": 1,
+       "title": "a) If someone has deep emotional responses then they’ll be a good leader.",
+       "attr": {
+        "style": {
+         "width": 173.987
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 2,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference A"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "2) If someone has deep emotional responses then they care about people. ",
+           "id": 3,
+           "attr": {
+            "style": {
+             "width": 177.992
+            }
+           }
+          },
+          "2": {
+           "title": "3) If someone cares about people then they’ll be a good leader.",
+           "id": 4
+          }
+         }
+        }
+       }
+      },
+      "2": {
+       "title": "4) George has deep emotional responses.",
+       "id": 8
+      }
+     }
+    }
+   }
+  }
+ }
+}

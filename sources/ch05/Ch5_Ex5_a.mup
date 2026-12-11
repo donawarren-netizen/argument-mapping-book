@@ -1,0 +1,52 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "a) Some people with strong emotions cannot think critically about their emotions.",
+   "id": 2,
+   "attr": {
+    "position": [
+     166.005615234375,
+     -94.99813079833984,
+     1
+    ],
+    "style": {
+     "width": 341.97
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 3,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "id": 1,
+       "title": "1) Some people with strong emotions aren’t introspective.\n\n"
+      },
+      "2": {
+       "title": "2) In order to think critically about one’s emotions, one needs to be somewhat introspective. ",
+       "id": 4,
+       "attr": {
+        "style": {
+         "width": 207.992
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "1) George would be a good leader.",
+   "id": 6,
+   "attr": {
+    "position": [
+     175.0018310546875,
+     -229.0000228881836,
+     1
+    ],
+    "style": {
+     "width": 224.981
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 7,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference B [Modus Ponens - Valid]"
+      }
+     },
+     "ideas": {
+      "1": {
+       "id": 1,
+       "title": "a) If someone has deep emotional responses then they’ll be a good leader.\n\nIf (P) then {R}.",
+       "attr": {
+        "style": {
+         "width": 173.987
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 2,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference A [Hypothetical Syllogism - Valid]"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "2) If (someone has deep emotional responses) then [they care about people]. \n\nIf (P) then [Q].",
+           "id": 3,
+           "attr": {
+            "style": {
+             "width": 177.992
+            }
+           }
+          },
+          "2": {
+           "title": "3) If [someone cares about people] then {they’ll be a good leader}.\n\nIf [Q] then {R}.",
+           "id": 4,
+           "attr": {
+            "style": {
+             "width": 167.983
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "2": {
+       "title": "4) George has deep emotional responses.\n\n[This premise is fine.]",
+       "id": 8
+      }
+     }
+    }
+   }
+  }
+ }
+}

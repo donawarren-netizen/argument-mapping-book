@@ -1,0 +1,124 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "1) A college president should have high emotional intelligence.",
+   "attr": {
+    "style": {
+     "width": 403.996
+    },
+    "position": [
+     -400.994384765625,
+     -577.0000228881836,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference B"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2) The ability to empathize is part of emotional intelligence.",
+       "attr": {
+        "style": {
+         "width": 205.975
+        }
+       },
+       "id": 20
+      },
+      "2": {
+       "title": "3) Good leaders need to be able to empathize with those who work for them.",
+       "attr": {
+        "style": {
+         "width": 261.989
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference A2"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "a) A good leader makes people feel appreciated at work.",
+           "attr": {
+            "style": {
+             "width": 166.951
+            }
+           },
+           "ideas": {
+            "1": {
+             "title": "group",
+             "attr": {
+              "contentLocked": true,
+              "group": "supporting",
+              "parentConnector": {
+               "label": "Inference A1"
+              }
+             },
+             "ideas": {
+              "1": {
+               "title": "4) A good leader cultivates loyalty to the organization.",
+               "attr": {
+                "style": {
+                 "width": 153.996
+                }
+               },
+               "id": 25
+              },
+              "2": {
+               "title": "5) People who feel appreciated at work are more likely to be loyal to the organization.",
+               "attr": {
+                "style": {
+                 "width": 200.994
+                }
+               },
+               "id": 26
+              }
+             },
+             "id": 24
+            }
+           },
+           "id": 23
+          },
+          "2": {
+           "title": "b) Making someone feel appreciated requires empathy for that person.",
+           "id": 27,
+           "attr": {
+            "style": {
+             "width": 206.989
+            }
+           }
+          }
+         },
+         "id": 22
+        }
+       },
+       "id": 21
+      }
+     },
+     "id": 19
+    }
+   },
+   "id": 18
+  }
+ },
+ "links": []
+}

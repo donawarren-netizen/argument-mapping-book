@@ -1,0 +1,106 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "George shouldn’t be college president.",
+   "id": 9,
+   "attr": {
+    "position": [
+     16.00006103515625,
+     -220.99999237060547,
+     1
+    ],
+    "style": {
+     "width": 244
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 10,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference C"
+      }
+     },
+     "ideas": {
+      "1": {
+       "id": 1,
+       "title": "2) Our college president should be as rational as possible.",
+       "attr": {
+        "style": {
+         "width": 197
+        }
+       },
+       "ideas": {
+        "2": {
+         "title": "group",
+         "id": 4,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference A"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "1) Our college president will be called upon to make difficult decisions.",
+           "id": 3,
+           "attr": {
+            "style": {
+             "width": 177
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "2": {
+       "title": "3) George isn’t rational.",
+       "attr": {
+        "style": {
+         "width": 158
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference B"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "4) George is very emotional.",
+           "attr": {
+            "style": {
+             "width": 177
+            }
+           },
+           "id": 8
+          }
+         },
+         "id": 7
+        }
+       },
+       "id": 6
+      }
+     }
+    }
+   }
+  }
+ },
+ "links": []
+}

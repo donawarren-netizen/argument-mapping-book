@@ -1,0 +1,100 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "1) A college president should have high emotional intelligence.",
+   "attr": {
+    "position": [
+     -536.9981231689453,
+     -495.9943161010742,
+     1
+    ],
+    "style": {
+     "width": 412
+    }
+   },
+   "ideas": {
+    "2": {
+     "title": "group",
+     "id": 8,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference B"
+      }
+     },
+     "ideas": {
+      "3": {
+       "title": "2) The ability to empathize is part of emotional intelligence.",
+       "id": 9,
+       "attr": {
+        "style": {
+         "width": 205.975
+        }
+       }
+      },
+      "4": {
+       "title": "3) Good leaders need to be able to empathize with those who work for them.",
+       "id": 10,
+       "ideas": {
+        "2": {
+         "title": "group",
+         "id": 17,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference A"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "4) A good leader cultivates loyalty to the organization.",
+           "id": 16,
+           "attr": {
+            "style": {
+             "width": 153.996
+            }
+           }
+          },
+          "2": {
+           "title": "5) People who feel appreciated at work are more likely to be loyal to the organization.",
+           "id": 15,
+           "attr": {
+            "style": {
+             "width": 200.994
+            }
+           }
+          }
+         }
+        }
+       },
+       "attr": {
+        "style": {
+         "width": 270.994
+        }
+       }
+      }
+     }
+    },
+    "3": {
+     "title": "group",
+     "id": 18,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting"
+     },
+     "ideas": {}
+    }
+   }
+  }
+ },
+ "links": []
+}

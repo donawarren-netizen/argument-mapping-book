@@ -1,0 +1,114 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "3": {
+   "title": "1) We shouldn’t hire George.",
+   "id": 11,
+   "attr": {
+    "position": [
+     245.99993896484375,
+     -236.99242401123047,
+     1
+    ],
+    "style": {
+     "width": 192.983
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 12,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference C [This is strong.]"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "a) George is trying to fool us.",
+       "id": 6,
+       "attr": {
+        "style": {
+         "width": 193.987
+        }
+       },
+       "ideas": {
+        "2": {
+         "title": "group",
+         "id": 8,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference B"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "2) Either George is as emotional as he seems to be or he’s trying to fool us.\n",
+           "id": 9,
+           "attr": {
+            "style": {
+             "width": 172.983
+            }
+           }
+          },
+          "2": {
+           "id": 1,
+           "title": "3) George isn’t as emotional as he seems to be. ",
+           "attr": {
+            "style": {
+             "width": 184.981
+            }
+           },
+           "ideas": {
+            "2": {
+             "title": "group",
+             "id": 4,
+             "attr": {
+              "contentLocked": true,
+              "group": "supporting",
+              "parentConnector": {
+               "label": "Inference A"
+              }
+             },
+             "ideas": {
+              "1": {
+               "title": "4) George never sheds any tears when he cries.",
+               "id": 3,
+               "attr": {
+                "style": {
+                 "width": 182.992
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "2": {
+       "title": "5) We shouldn’t hire someone who is trying to fool us.\n\n[This is fine.]",
+       "id": 13,
+       "attr": {
+        "style": {
+         "width": 201.979
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

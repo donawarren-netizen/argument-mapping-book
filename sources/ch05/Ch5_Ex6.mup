@@ -1,0 +1,133 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "3": {
+   "title": "1) We can expect students to help with our orientation events this summer. ",
+   "id": 15,
+   "attr": {
+    "position": [
+     2.005615234375,
+     -296.99243927001953,
+     1
+    ],
+    "style": {
+     "width": 377.983
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 16,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference D"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "a) The students will be happy.",
+       "id": 6,
+       "attr": {
+        "style": {
+         "width": 208.987
+        }
+       },
+       "ideas": {
+        "2": {
+         "title": "group",
+         "id": 8,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference B [Valid, Simple Dilemma]"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "2) Either George or Wanda will be selected as president of the college.",
+           "id": 9,
+           "attr": {
+            "style": {
+             "width": 171.989
+            }
+           }
+          },
+          "2": {
+           "id": 1,
+           "title": "3) If George is selected then the students will be happy. \n",
+           "ideas": {
+            "1": {
+             "title": "group",
+             "id": 2,
+             "attr": {
+              "contentLocked": true,
+              "group": "supporting",
+              "parentConnector": {
+               "label": "Inference A"
+              }
+             },
+             "ideas": {
+              "1": {
+               "title": "4) George has promised to lower tuition.",
+               "id": 3
+              }
+             }
+            }
+           }
+          },
+          "3": {
+           "title": "5) If Wanda is selected then the students will be happy.",
+           "id": 11,
+           "attr": {},
+           "ideas": {
+            "1": {
+             "title": "group",
+             "id": 12,
+             "attr": {
+              "contentLocked": true,
+              "group": "supporting",
+              "parentConnector": {
+               "label": "Inference C"
+              }
+             },
+             "ideas": {
+              "1": {
+               "title": "6) Wanda has promised to shorten time to graduation.",
+               "id": 13,
+               "attr": {
+                "style": {
+                 "width": 181.989
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "2": {
+       "title": "7) If the students are happy then they'll help with our orientation events.",
+       "id": 17,
+       "attr": {
+        "style": {
+         "width": 196.989
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}
