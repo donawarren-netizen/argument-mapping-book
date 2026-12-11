@@ -39,7 +39,7 @@ base name), and any other images (e.g. flattened illustrations).
   Copy `<name>.png` to `images/chNN/` and `<name>_list.md` to `outlines/chNN/`.
   Save Dona's .mup and PDF (final versions, upload prefix removed) in
   `sources/chNN/`, committed with the section: they're the only backup of her
-  maps (Dec 10). Chapter 1's .mup files were added Dec 11 (no PDFs); Chapters
+  maps (Dec 10). Chapter 1's .mup and PDF files were added Dec 11; Chapters
   2–4 aren't saved yet — add them when she uploads them.
   The other outputs aren't used in the book; send them to Dona if she asks.
 - Use the display width from the converter's `_quarto.md` (`width=NNNpx`) as the
