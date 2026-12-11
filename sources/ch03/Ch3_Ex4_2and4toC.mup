@@ -1,0 +1,83 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "3": {
+   "title": "An important purpose of punishment demands that the murderer's own life be taken.",
+   "id": 5,
+   "attr": {
+    "position": [
+     5,
+     -126,
+     1
+    ],
+    "style": {
+     "width": 308
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 6,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference B"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2) An important purpose of punishment is exacting justice.",
+       "id": 3,
+       "attr": {
+        "style": {
+         "width": 198
+        }
+       },
+       "ideas": {}
+      },
+      "2": {
+       "id": 1,
+       "title": "4) Justice demands that the murderer’s own life be taken.",
+       "attr": {
+        "style": {
+         "width": 190
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 2,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference A"
+          }
+         },
+         "ideas": {
+          "2": {
+           "title": "3) Murder involves taking another person’s life.",
+           "id": 4,
+           "attr": {
+            "style": {
+             "width": 180
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "links": []
+}

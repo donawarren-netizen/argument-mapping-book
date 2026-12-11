@@ -1,0 +1,83 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "1) We shouldn’t have the death penalty.\n\nNORMATIVE",
+   "id": 4,
+   "attr": {
+    "position": [
+     -139,
+     -194,
+     1
+    ],
+    "style": {
+     "width": 251,
+     "background": "#fafad2"
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 5,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference B"
+      }
+     },
+     "ideas": {
+      "1": {
+       "id": 1,
+       "title": "3) If we have the death penalty then we send the message that human life isn’t important.\n\nDESCRIPTIVE",
+       "attr": {
+        "style": {
+         "width": 197,
+         "background": "#e0ffff"
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 2,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference A"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "2) The death penalty involves taking a human life.",
+           "id": 3,
+           "attr": {
+            "style": {
+             "width": 208
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "2": {
+       "title": "4) We shouldn’t send the message that human life is unimportant.\n\nNORMATIVE",
+       "id": 6,
+       "attr": {
+        "style": {
+         "background": "#fafad2"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

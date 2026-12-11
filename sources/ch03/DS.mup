@@ -1,0 +1,44 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "P",
+   "attr": {
+    "position": [
+     -19,
+     -22,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Disjunctive Syllogism"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "P or Q",
+       "id": 3
+      },
+      "2": {
+       "title": "Not Q",
+       "id": 4
+      }
+     }
+    }
+   }
+  }
+ }
+}

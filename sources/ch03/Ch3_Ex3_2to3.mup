@@ -1,0 +1,49 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "3": {
+   "id": 1,
+   "title": "3) If we have the death penalty then we send the message that human life isn’t important.",
+   "attr": {
+    "style": {
+     "width": 197
+    },
+    "position": [
+     5,
+     -237,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2) The death penalty involves taking a human life.",
+       "id": 3,
+       "attr": {
+        "style": {
+         "width": 208
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "links": []
+}

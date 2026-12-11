@@ -1,0 +1,57 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "5": {
+   "title": "Z",
+   "id": 13,
+   "attr": {
+    "position": [
+     -24,
+     -370,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 14,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "<b>X</b>",
+       "id": 7,
+       "attr": {
+        "style": {
+         "background": "#fafad2"
+        }
+       },
+       "ideas": {}
+      },
+      "2": {
+       "title": "Y",
+       "id": 9,
+       "attr": {
+        "style": {
+         "background": "#e0ffff"
+        }
+       },
+       "ideas": {}
+      }
+     }
+    }
+   }
+  }
+ },
+ "links": []
+}

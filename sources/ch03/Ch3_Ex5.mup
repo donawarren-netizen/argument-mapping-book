@@ -1,0 +1,92 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "1) We should have the death penalty.",
+   "id": 5,
+   "attr": {
+    "position": [
+     -138,
+     -201,
+     1
+    ],
+    "style": {
+     "width": 241
+    }
+   },
+   "ideas": {
+    "-1": {
+     "title": "group",
+     "id": 8,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference B"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2) We want to deter potential murderers.",
+       "id": 7,
+       "attr": {
+        "style": {
+         "width": 154
+        }
+       }
+      },
+      "2": {
+       "id": 1,
+       "title": "3) The death penalty will deter potential murderers.",
+       "attr": {
+        "style": {
+         "width": 220
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 2,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference A"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "4) People will realize that killing someone might result in their own execution.\n\n",
+           "id": 3,
+           "attr": {
+            "style": {
+             "width": 220
+            }
+           },
+           "ideas": {}
+          },
+          "2": {
+           "title": "5)  Nobody wants to be executed.",
+           "id": 11,
+           "attr": {
+            "style": {
+             "width": 219
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "links": []
+}

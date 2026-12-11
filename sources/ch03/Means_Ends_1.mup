@@ -1,0 +1,44 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "We should do M.",
+   "attr": {
+    "position": [
+     -64,
+     -22,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "We want E.",
+       "id": 3
+      },
+      "2": {
+       "title": "Doing M will get us E.",
+       "id": 4
+      }
+     }
+    }
+   }
+  }
+ }
+}

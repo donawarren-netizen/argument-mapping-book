@@ -1,0 +1,110 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "Serious criminals should be imprisoned without the possibility of parole.",
+   "id": 10,
+   "attr": {
+    "position": [
+     -137,
+     -88,
+     1
+    ],
+    "style": {
+     "width": 309
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 11,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference C"
+      }
+     },
+     "ideas": {
+      "2": {
+       "title": "3) Either serious criminals should be imprisoned without the possibility of parole or they should be given the death penalty.",
+       "attr": {
+        "style": {
+         "width": 174
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference A"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "2) Serious criminals should be removed from the general population forever.",
+           "attr": {
+            "style": {
+             "width": 180
+            }
+           },
+           "id": 15
+          }
+         },
+         "id": 14
+        }
+       },
+       "id": 13
+      },
+      "3": {
+       "id": 1,
+       "title": "4) The death penalty isn’t a good option.",
+       "attr": {
+        "style": {
+         "width": 154
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 2,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference B"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "5) There’s always a possibility that an innocent person could be convicted.",
+           "id": 3,
+           "attr": {
+            "style": {
+             "width": 180
+            }
+           }
+          },
+          "2": {
+           "title": "6) Executing an innocent person is a risk that we can’t run.",
+           "id": 5
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "links": []
+}

@@ -1,0 +1,128 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "1) Religion is a better choice than philosophy for prison education programs.",
+   "id": 11,
+   "attr": {
+    "position": [
+     52,
+     -157,
+     1
+    ],
+    "style": {
+     "width": 272
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 12,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference D"
+      }
+     },
+     "ideas": {
+      "1": {
+       "id": 1,
+       "title": "2) Philosophy doesn’t teach people how to be good.",
+       "attr": {
+        "style": {
+         "width": 193
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 2,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference A"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "3) Philosophy encourages people to think critically about what it means to be good.",
+           "id": 3,
+           "attr": {
+            "style": {
+             "width": 173
+            }
+           }
+          },
+          "2": {
+           "title": "4) Thinking critically about what it means to be good interferes with the process of actually becoming good.",
+           "id": 4,
+           "attr": {
+            "style": {
+             "width": 188
+            }
+           },
+           "ideas": {
+            "1": {
+             "title": "group",
+             "id": 5,
+             "attr": {
+              "contentLocked": true,
+              "group": "supporting",
+              "parentConnector": {
+               "label": "Inference B"
+              }
+             },
+             "ideas": {
+              "1": {
+               "title": "5) Thinking critically about what it means to be good naturally leads to endless self-justification.\n\n[Evaluation: This premise is false.]",
+               "id": 6,
+               "attr": {
+                "style": {
+                 "width": 183
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "2": {
+       "title": "6) Religion does teach people how to be good.",
+       "ideas": {
+        "1": {
+         "title": "group",
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference C"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "7) Religion gives people a moral code to follow.",
+           "id": 10
+          }
+         },
+         "id": 9
+        }
+       },
+       "id": 8
+      }
+     }
+    }
+   }
+  }
+ }
+}

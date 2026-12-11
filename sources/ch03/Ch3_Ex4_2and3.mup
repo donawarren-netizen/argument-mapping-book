@@ -1,0 +1,57 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "4) Justice demands that the murderer’s own life be taken.",
+   "attr": {
+    "position": [
+     -89,
+     -42,
+     1
+    ],
+    "style": {
+     "width": 190
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2) An important purpose of punishment is exacting justice.",
+       "id": 3,
+       "attr": {
+        "style": {
+         "width": 173
+        }
+       }
+      },
+      "2": {
+       "title": "3) Murder involves taking another person’s life.",
+       "id": 4,
+       "attr": {
+        "style": {
+         "width": 154
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

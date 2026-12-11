@@ -1,0 +1,138 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "1) We shouldn’t aspire to be as independent and autonomous as possible.",
+   "attr": {
+    "position": [
+     -89,
+     -62,
+     1
+    ],
+    "style": {
+     "width": 278
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2) Some virtues require a level of interdependence.",
+       "id": 3,
+       "attr": {
+        "style": {
+         "width": 234
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 4,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference B"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "3) Gratitude and forgiveness require interdependence.",
+           "id": 5,
+           "attr": {
+            "style": {
+             "width": 217
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "2": {
+       "title": "4) We shouldn’t aspire to anything that interferes with our attainment of virtue.",
+       "id": 6,
+       "attr": {
+        "style": {
+         "width": 259
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 7,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference C"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "5) Attaining virtues will bring us happiness.",
+           "id": 8,
+           "attr": {
+            "style": {
+             "width": 277
+            }
+           },
+           "ideas": {
+            "1": {
+             "title": "group",
+             "id": 11,
+             "attr": {
+              "contentLocked": true,
+              "group": "supporting",
+              "parentConnector": {
+               "label": "Inference D"
+              }
+             },
+             "ideas": {
+              "1": {
+               "title": "6) Virtues will attract friends to us.",
+               "id": 12,
+               "attr": {
+                "style": {
+                 "width": 154
+                }
+               }
+              },
+              "2": {
+               "title": "7) Friends make us happy.",
+               "id": 14,
+               "attr": {
+                "style": {
+                 "width": 154
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

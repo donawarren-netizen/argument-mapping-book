@@ -1,0 +1,59 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "1) Capital punishment has no place in our justice system.",
+   "attr": {
+    "style": {
+     "width": 363
+    },
+    "position": [
+     -49,
+     -168,
+     1
+    ]
+   },
+   "id": 5,
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 6,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2) Capital punishment is disproportionately applied to economically disadvantaged people.\n\n[Evaluation: Support would help.]",
+       "id": 3,
+       "attr": {
+        "style": {
+         "width": 157
+        }
+       },
+       "ideas": {}
+      },
+      "2": {
+       "id": 1,
+       "title": "3) If a punishment is disproportionately applied to economically disadvantaged people then it has no place in our justice system.\n\n[Evaluation: This premise is good.]",
+       "attr": {
+        "style": {
+         "width": 251
+        }
+       },
+       "ideas": {}
+      }
+     }
+    }
+   }
+  }
+ }
+}
