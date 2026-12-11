@@ -40,9 +40,8 @@ base name), and any other images (e.g. flattened illustrations).
   Save Dona's .mup and PDF (final versions, upload prefix removed) in
   `sources/chNN/`, committed with the section: they're the only backup of her
   maps (Dec 10). Chapters 1–4's .mup and PDF files were added Dec 11.
-  Chapter 5's followed (Dec 11). The saved
-  CH_5_Intro_1_3_DR_AM_Is_Useful reads "Inference. E" (book: "Inference
-  E"; Dona is fine with that) — fix the outline by hand if it's reconverted.
+  Chapter 5's followed (Dec 11), so every
+  chapter's maps are now backed up.
   The other outputs aren't used in the book; send them to Dona if she asks.
 - Use the display width from the converter's `_quarto.md` (`width=NNNpx`) as the
   figure width, so map text is the same size across maps; take a starting point
