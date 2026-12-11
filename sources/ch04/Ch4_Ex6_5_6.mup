@@ -1,0 +1,62 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "6) If cultural relativism is right then we can never correctly criticize another culture’s ethical stance.",
+   "id": 3,
+   "attr": {
+    "style": {
+     "width": 177
+    },
+    "position": [
+     -35.99993896484375,
+     -227.99999237060547,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 4,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference C"
+      }
+     },
+     "ideas": {
+      "1": {
+       "id": 1,
+       "title": "5) According to cultural relativism, whatever a culture says is ethically right is ethically right for that culture.",
+       "attr": {
+        "style": {
+         "width": 191
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 2,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference C"
+          }
+         },
+         "ideas": {}
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

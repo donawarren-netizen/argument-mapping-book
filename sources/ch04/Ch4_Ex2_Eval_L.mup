@@ -1,0 +1,89 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "1) Cultural relativism is right (i.e., there is no objective, culturally-transcendent, ethical truth).",
+   "id": 4,
+   "attr": {
+    "position": [
+     -191.99993896484375,
+     -337.99999237060547,
+     1
+    ],
+    "style": {
+     "width": 578
+    }
+   },
+   "ideas": {
+    "3": {
+     "title": "group",
+     "id": 8,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A [Evaluation: Weak]"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2) There’s no way to scientifically prove the truth of ethical claims.\n\n[Evaluation: Fine.]",
+       "id": 3,
+       "attr": {
+        "style": {
+         "width": 158
+        }
+       }
+      }
+     }
+    },
+    "4": {
+     "title": "group",
+     "id": 10,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference B"
+      }
+     },
+     "ideas": {
+      "1": {
+       "id": 1,
+       "title": "3) No ethical judgments are shared by all cultures.",
+       "attr": {
+        "style": {
+         "width": 154
+        }
+       },
+       "ideas": {}
+      }
+     }
+    },
+    "14": {
+     "title": "group",
+     "id": 11,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference C"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "4) Accepting that cultures determine what’s right and wrong will keep us from arrogantly forcing our values on other groups",
+       "id": 12
+      }
+     }
+    }
+   }
+  }
+ },
+ "links": []
+}

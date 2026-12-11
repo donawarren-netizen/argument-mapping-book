@@ -1,0 +1,62 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "2) There’s no way to scientifically prove the truth of ethical claims.",
+   "id": 3,
+   "attr": {
+    "style": {
+     "width": 309.981
+    },
+    "position": [
+     -295.9999694824219,
+     -277.99999237060547,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 4,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "id": 1,
+       "title": "3) No ethical judgments are shared by all cultures.",
+       "attr": {
+        "style": {
+         "width": 318.977
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 2,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference A"
+          }
+         },
+         "ideas": {}
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "2) We can correctly criticize another culture’s ethics.",
+   "attr": {
+    "position": [
+     -89,
+     -42,
+     1
+    ],
+    "style": {
+     "width": 178
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "3) We were correct to criticize Nazi Germany.",
+       "id": 3
+      }
+     }
+    },
+    "11": {
+     "title": "group",
+     "id": 4,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference B"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "4) We were correct to criticize the apartheid of South Africa.",
+       "id": 5
+      }
+     }
+    }
+   }
+  }
+ }
+}

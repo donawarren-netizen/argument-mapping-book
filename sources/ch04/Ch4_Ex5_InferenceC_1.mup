@@ -1,0 +1,45 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "1) Ethics aren’t objective.\n\nOpposite [BACK]",
+   "id": 4,
+   "attr": {
+    "position": [
+     -52.99993896484375,
+     -215.99999737739563,
+     1
+    ]
+   },
+   "ideas": {
+    "11": {
+     "title": "group",
+     "id": 7,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference C"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "5) If (all rational people agree in their moral judgments) then [ethics would be objective].\n\nIf (FRONT) then [BACK]",
+       "id": 8
+      },
+      "2": {
+       "title": "6) Not all rational people agree in their moral judgments.\n\nOpposite (FRONT)",
+       "id": 9
+      }
+     }
+    }
+   }
+  }
+ },
+ "links": []
+}

@@ -1,0 +1,51 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "1) Ethics aren’t objective.",
+   "id": 4,
+   "attr": {
+    "position": [
+     -51.99993896484375,
+     -196.99999237060547,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 5,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference B"
+      }
+     },
+     "ideas": {
+      "1": {
+       "id": 1,
+       "title": "3) If (ethics were objective) then [we’d get a list of moral rules when we take a course in ethics].\n\nIf (FRONT) then [BACK]",
+       "attr": {
+        "style": {
+         "width": 213
+        }
+       },
+       "ideas": {}
+      },
+      "2": {
+       "title": "4) We don’t get a list of moral rules when we take a course in ethics.\n\nOpposite [BACK]",
+       "id": 6
+      }
+     }
+    }
+   }
+  }
+ },
+ "links": []
+}

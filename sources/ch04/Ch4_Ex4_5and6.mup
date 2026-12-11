@@ -1,0 +1,61 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "?",
+   "id": 2,
+   "attr": {
+    "position": [
+     169,
+     -92,
+     1
+    ],
+    "style": {
+     "width": 13.3333
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 3,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting"
+     },
+     "ideas": {}
+    },
+    "-1": {
+     "title": "group",
+     "id": 4,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference C"
+      }
+     },
+     "ideas": {
+      "1": {
+       "id": 1,
+       "title": "5) If there were an objective moral truth then some ethical opinions would be shared across cultures. ",
+       "attr": {
+        "style": {
+         "width": 217
+        }
+       }
+      },
+      "2": {
+       "title": "6) Some ethical opinions are shared across cultures.",
+       "id": 5
+      }
+     }
+    }
+   }
+  }
+ }
+}

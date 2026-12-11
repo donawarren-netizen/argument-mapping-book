@@ -1,0 +1,65 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "7) We can correctly criticize the ethical stance of our own culture.",
+   "attr": {
+    "position": [
+     -89,
+     -42,
+     1
+    ],
+    "style": {
+     "width": 178
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference E"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "8) Americans before the Civil War were correct when they criticized the practice of slavery.",
+       "id": 3
+      }
+     }
+    },
+    "11": {
+     "title": "group",
+     "id": 4,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference F"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "9) Americans before the passage of the 19th amendment were correct when they criticized women’s inability to vote. ",
+       "id": 5,
+       "attr": {
+        "style": {
+         "width": 214
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

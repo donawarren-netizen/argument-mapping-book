@@ -1,0 +1,99 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "1) Ethics aren’t objective.",
+   "id": 4,
+   "attr": {
+    "position": [
+     -52.99993896484375,
+     -215.99999737739563,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 5,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference B [Evaluation: Valid, Modus Tollens]"
+      }
+     },
+     "ideas": {
+      "1": {
+       "id": 1,
+       "title": "3) If ethics were objective then we’d get a list of moral rules when we take a course in ethics.",
+       "attr": {
+        "style": {
+         "width": 164
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 2,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference A"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "2) Objective facts can be taught as facts. ",
+           "id": 3,
+           "attr": {
+            "style": {
+             "width": 156
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "2": {
+       "title": "4) We don’t get a list of moral rules when we take a course in ethics.",
+       "id": 6,
+       "attr": {
+        "style": {
+         "width": 154
+        }
+       }
+      }
+     }
+    },
+    "11": {
+     "title": "group",
+     "id": 7,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference C"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "5) If all rational people agree in their moral judgments then ethics would be objective.",
+       "id": 8
+      },
+      "2": {
+       "title": "6) Not all rational people agree in their moral judgments.",
+       "id": 9
+      }
+     }
+    }
+   }
+  }
+ }
+}

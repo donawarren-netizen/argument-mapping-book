@@ -1,0 +1,97 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "4) There is an objective moral truth. ",
+   "id": 5,
+   "attr": {
+    "position": [
+     65,
+     -159.9999771118164,
+     1
+    ],
+    "style": {
+     "width": 243.992
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 6,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference B [Evaluation: Valid, Modus Ponens]"
+      }
+     },
+     "ideas": {
+      "1": {
+       "id": 1,
+       "title": "2) If there is such a thing as moral progress then there has to be objective moral truth.",
+       "attr": {
+        "style": {
+         "width": 204
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 2,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference A"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "1) Progress is nothing more than movement toward an objectively better state of affairs.",
+           "id": 3,
+           "attr": {
+            "style": {
+             "width": 209
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "2": {
+       "title": "3) There is such a thing as moral progress.\n\n[Evaluation: Assumes the Conclusion]",
+       "id": 7
+      }
+     }
+    },
+    "11": {
+     "title": "group",
+     "id": 10,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference C"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "5) If there were an objective moral truth then some ethical opinions would be shared across cultures.",
+       "id": 11
+      },
+      "2": {
+       "title": "6) Some ethical opinions are shared across cultures.",
+       "id": 12
+      }
+     }
+    }
+   }
+  }
+ }
+}

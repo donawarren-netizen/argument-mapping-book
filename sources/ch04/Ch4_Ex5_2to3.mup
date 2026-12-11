@@ -1,0 +1,48 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "3) If ethics were objective then we’d get a list of moral rules when we take a course in ethics.",
+   "attr": {
+    "position": [
+     -89,
+     -62,
+     1
+    ],
+    "style": {
+     "width": 204
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2) Objective facts can be taught as facts. ",
+       "id": 3,
+       "attr": {
+        "style": {
+         "width": 201
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,240 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "1) Cultural relativism is wrong.",
+   "id": 10,
+   "attr": {
+    "position": [
+     -383,
+     -640,
+     1
+    ],
+    "style": {
+     "width": 197
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 11,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference D"
+      }
+     },
+     "ideas": {
+      "1": {
+       "id": 1,
+       "title": "2) We can correctly criticize another culture’s ethics.",
+       "attr": {
+        "style": {
+         "width": 154
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 2,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference A"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "3) We were correct to criticize Nazi Germany.",
+           "id": 3,
+           "attr": {
+            "style": {
+             "width": 154
+            }
+           }
+          }
+         }
+        },
+        "11": {
+         "title": "group",
+         "id": 4,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference B"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "4) We were correct to criticize the apartheid of South Africa.",
+           "id": 5,
+           "attr": {
+            "style": {
+             "width": 154
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "2": {
+       "title": "6) If cultural relativism is right then we can never correctly criticize another culture’s ethical stance.",
+       "attr": {
+        "style": {
+         "width": 154
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference C"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "5) According to cultural relativism, whatever a culture says is ethically right is ethically right for that culture.",
+           "attr": {
+            "style": {
+             "width": 154
+            }
+           },
+           "ideas": {},
+           "id": 9
+          }
+         },
+         "id": 8
+        }
+       },
+       "id": 7
+      }
+     }
+    },
+    "2": {
+     "title": "group",
+     "id": 23,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference H"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "7) We can correctly criticize the ethical stance of our own culture.",
+       "attr": {
+        "style": {
+         "width": 178
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference E"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "8) Americans before the Civil War were correct when they criticized the practice of slavery.",
+           "id": 17,
+           "attr": {
+            "style": {
+             "width": 154
+            }
+           }
+          }
+         },
+         "id": 16
+        },
+        "2": {
+         "title": "group",
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference F"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "9) Americans before the passage of the 19th amendment were correct when they criticized women’s inability to vote. ",
+           "attr": {
+            "style": {
+             "width": 154
+            }
+           },
+           "id": 19
+          }
+         },
+         "id": 18
+        }
+       },
+       "id": 15
+      },
+      "2": {
+       "title": "10) If cultural relativism is right then we can never correctly criticize our own culture’s ethical stance.",
+       "attr": {
+        "style": {
+         "width": 154
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference G"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "5) According to cultural relativism, whatever a culture says is ethically right is ethically right for that culture.",
+           "attr": {
+            "style": {
+             "width": 154
+            }
+           },
+           "ideas": {},
+           "id": 22
+          }
+         },
+         "id": 21
+        }
+       },
+       "id": 20
+      }
+     }
+    },
+    "-1": {
+     "title": "group",
+     "id": 12,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting"
+     },
+     "ideas": {}
+    }
+   }
+  }
+ },
+ "links": []
+}
