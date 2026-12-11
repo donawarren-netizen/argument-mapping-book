@@ -1,0 +1,82 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "Ultimate Conclusion",
+   "attr": {
+    "position": [
+     -77.99993896484375,
+     -24.999977111816406,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "Premise 1",
+       "id": 3,
+       "ideas": {}
+      },
+      "2": {
+       "title": "Subconclusion",
+       "id": 4,
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 8,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference B"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "Premise 2",
+           "id": 9
+          }
+         }
+        },
+        "2": {
+         "title": "group",
+         "id": 11,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference C"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "Premise 3",
+           "id": 12
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "links": []
+}

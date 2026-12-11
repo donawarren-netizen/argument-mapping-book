@@ -1,0 +1,48 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "2) Only the administration had the ability to make the website vanish.",
+   "attr": {
+    "position": [
+     -92.99993896484375,
+     -74.9999771118164,
+     1
+    ],
+    "style": {
+     "width": 226
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "3)  Only the administration has the high-level network permissions required to do something like making the website vanish.",
+       "id": 3,
+       "attr": {
+        "style": {
+         "width": 234
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

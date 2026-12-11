@@ -1,0 +1,55 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "Ultimate Conclusion",
+   "attr": {
+    "position": [
+     -75,
+     -22,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "Premise",
+       "id": 3,
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 4,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference"
+          }
+         },
+         "ideas": {}
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "links": []
+}

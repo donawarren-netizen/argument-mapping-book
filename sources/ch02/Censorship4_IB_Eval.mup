@@ -1,0 +1,72 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "1) The administration should oversee the student newspaper.",
+   "id": 6,
+   "attr": {
+    "position": [
+     -86,
+     -165.99999237060547,
+     1
+    ],
+    "style": {
+     "width": 223
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 7,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference B [Evaluation: This inference is bad.]"
+      }
+     },
+     "ideas": {
+      "1": {
+       "id": 1,
+       "title": "3) Students are incapable of running the paper responsibly.",
+       "attr": {
+        "style": {
+         "width": 222
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 4,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference A"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "2) The last twelve editions were riddled with libelous errors.",
+           "id": 5,
+           "attr": {
+            "style": {
+             "width": 221
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

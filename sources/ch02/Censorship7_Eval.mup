@@ -1,0 +1,96 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "4": {
+   "title": "1) Readings in introductory courses should be more carefully controlled.",
+   "id": 8,
+   "attr": {
+    "position": [
+     -84,
+     -379,
+     1
+    ],
+    "style": {
+     "width": 224
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 9,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference C"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2) We should protect new college students from ideas that make them uncomfortable.",
+       "id": 6,
+       "attr": {
+        "style": {
+         "width": 216
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 7,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference B"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "4)<b> We shouldn’t impose additional stress upon entering students.</b>",
+           "id": 2,
+           "attr": {
+            "style": {
+             "width": 206
+            }
+           },
+           "ideas": {
+            "1": {
+             "title": "group",
+             "id": 3,
+             "attr": {
+              "contentLocked": true,
+              "group": "supporting",
+              "parentConnector": {
+               "label": "Inference A [Evaluation: This inference is bad.]"
+              }
+             },
+             "ideas": {
+              "1": {
+               "id": 1,
+               "title": "<b>3) Entering students are already adjusting to a lot of changes.</b>",
+               "attr": {
+                "style": {
+                 "width": 217
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

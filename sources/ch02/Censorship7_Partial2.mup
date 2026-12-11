@@ -1,0 +1,72 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "3": {
+   "title": "2) We should protect new college students from ideas that make them uncomfortable.",
+   "id": 6,
+   "attr": {
+    "position": [
+     -181.9999985396862,
+     -288.9999970793724,
+     1
+    ],
+    "style": {
+     "width": 216
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 7,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference B"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "4)<b> We shouldn’t impose additional stress upon entering students.</b>",
+       "id": 2,
+       "attr": {
+        "style": {
+         "width": 206
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 3,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference A"
+          }
+         },
+         "ideas": {
+          "1": {
+           "id": 1,
+           "title": "<b>3) Entering students are already adjusting to a lot of changes.</b>",
+           "attr": {
+            "style": {
+             "width": 217
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

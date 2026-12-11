@@ -1,0 +1,72 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "1) Any kind of censorship is wrong.",
+   "id": 4,
+   "attr": {
+    "position": [
+     -13,
+     -210,
+     1
+    ],
+    "style": {
+     "width": 227
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 5,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference B"
+      }
+     },
+     "ideas": {
+      "1": {
+       "id": 1,
+       "title": "2) Science can’t advance without the free dissemination of ideas. ",
+       "attr": {
+        "style": {
+         "width": 223
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "id": 2,
+         "attr": {
+          "contentLocked": true,
+          "group": "supporting",
+          "parentConnector": {
+           "label": "Inference A"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "3) The practice of science requires scientists to share their theories and experiments with each other.",
+           "id": 3,
+           "attr": {
+            "style": {
+             "width": 210
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}
