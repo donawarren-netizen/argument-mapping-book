@@ -95,3 +95,6 @@ Entries written before Dec 4 use the old section numbers (introduction N.1, Exam
 
 ## Sources saved (Dec 11)
 - Dona sent all Chapter 4 .mup and PDF files in one zip: 50 pairs, matching the 50 map images and outlines by name, one to one (the other 6 images in `images/ch04/` are illustrations). Ch4_Ch5_5and6 saved as Ch4_Ex5_5and6, as in 4.5. Saved in `sources/ch04/`. The converter's image from each is identical to the book's; its outline is identical except the known hand-fixes: "(blank claim)" → "? (conclusion not yet identified)" roots (Ch4_Ex2_2_and_3, Ch4_Ex4_2and3, Ch4_Ex4_5and6, Ch4_Ex5_3and4, Ch4_Ex5_5and6) and Independent_Reasons' Inference A before B. Book unchanged.
+
+## Chapter title (Dec 15)
+- Dona: part name now "Chapter 4: Independent Reasons" (was "Chapter 4: Arguments with Independent Reasons"), matching the Chapter 5 handbook's "Chapter 4: Independent Reasons" heading. See the Dec 15 entry in `notes/textbook-platform-plan.md`.

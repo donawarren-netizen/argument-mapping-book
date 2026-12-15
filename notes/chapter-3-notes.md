@@ -92,3 +92,6 @@ Companion to `textbook-platform-plan.md` (workflow, decisions, conventions). Ent
 
 ## Sources saved (Dec 11)
 - Dona sent all Chapter 3 .mup and PDF files in one zip: 63 pairs, matching the 63 map images and outlines by name, one to one (the other 8 images in `images/ch03/` are illustrations). Saved in `sources/ch03/`. The converter's image from each is identical to the book's; its outline is identical except the four known hand-fixed roots ("(blank claim)" → "? (conclusion not yet identified)": Ch3_Ex3_3and4, Ch3_Ex4_2and4, Ch3_Ex5_2and3, Ch3_Ex6_3and4). Book unchanged.
+
+## Chapter title (Dec 15)
+- Dona: part name now "Chapter 3: Dependent Reasons" (was "Chapter 3: Arguments with Dependent Reasons"). See the Dec 15 entry in `notes/textbook-platform-plan.md`.

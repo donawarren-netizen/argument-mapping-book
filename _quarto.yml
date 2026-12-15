@@ -26,7 +26,7 @@ book:
         - chapters/ch01/01-07-example-7.qmd
         - chapters/ch01/01-08-constructing-arguments.qmd
         - chapters/ch01/01-09-handbook.qmd
-    - part: "Chapter 2: Premise / Subconclusion / Ultimate Conclusion Arguments"
+    - part: "Chapter 2: Subconclusions"
       chapters:
         - chapters/ch02/02-00-introduction.qmd
         - chapters/ch02/02-01-example-1.qmd
@@ -38,7 +38,7 @@ book:
         - chapters/ch02/02-07-example-7.qmd
         - chapters/ch02/02-08-constructing-arguments.qmd
         - chapters/ch02/02-09-handbook.qmd
-    - part: "Chapter 3: Arguments with Dependent Reasons"
+    - part: "Chapter 3: Dependent Reasons"
       chapters:
         - chapters/ch03/03-00-introduction.qmd
         - chapters/ch03/03-01-example-1.qmd
@@ -50,7 +50,7 @@ book:
         - chapters/ch03/03-07-example-7.qmd
         - chapters/ch03/03-08-constructing-arguments.qmd
         - chapters/ch03/03-09-handbook.qmd
-    - part: "Chapter 4: Arguments with Independent Reasons"
+    - part: "Chapter 4: Independent Reasons"
       chapters:
         - chapters/ch04/04-00-introduction.qmd
         - chapters/ch04/04-01-example-1.qmd
