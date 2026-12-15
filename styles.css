@@ -174,3 +174,40 @@ body.quarto-dark .nav-page-text {
    (see @media print above). */
 .new-label, .new-label strong { color: #A4161A; }
 body.quarto-dark .new-label, body.quarto-dark .new-label strong { color: #FF8A80; }
+
+/* ---------- WCAG 2.2 AA (Silktide, Dec 15) ----------
+   2.4.7 Visible focus: Quarto leaves most links and buttons to the browser's
+   own focus ring, which shows only for keyboard focus and which Silktide does
+   not count. Give every link, button and field a clear 2px outline whenever
+   it has focus (3:1+ against the page in light and dark mode). */
+a:focus, button:focus, input:focus, select:focus, textarea:focus,
+summary:focus, [tabindex]:focus, .nav-link:focus {
+  outline: 2px solid #1a56c4 !important;
+  outline-offset: 2px;
+}
+body.quarto-dark a:focus, body.quarto-dark button:focus,
+body.quarto-dark input:focus, body.quarto-dark select:focus,
+body.quarto-dark textarea:focus, body.quarto-dark summary:focus,
+body.quarto-dark [tabindex]:focus, body.quarto-dark .nav-link:focus {
+  outline-color: #8ab4f8 !important;
+}
+/* The search field keeps its own ring (white inside the dark frame) */
+.aa-Form .aa-Input:focus { outline: 2px solid #ffffff !important; outline-offset: 0; }
+
+/* 2.5.8 Target size: sidebar and table-of-contents links, the book title,
+   the collapse arrows and the footer link are at least 24px tall. */
+#quarto-sidebar .sidebar-link,
+#quarto-sidebar .sidebar-item-toggle,
+#quarto-sidebar .sidebar-title a,
+#TOC .nav-link,
+.nav-footer a,
+.nav-page a,
+.anchorjs-link {
+  min-height: 24px;
+  display: inline-flex;
+  align-items: center;
+}
+#quarto-sidebar .sidebar-item-toggle,
+.anchorjs-link { min-width: 24px; justify-content: center; }
+/* Map images open in a lightbox: make the link as big as the image it holds */
+a.lightbox { display: inline-block; }
