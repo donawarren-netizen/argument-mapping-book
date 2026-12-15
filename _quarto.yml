@@ -74,6 +74,9 @@ book:
         - chapters/ch05/05-08-example-8.qmd
         - chapters/ch05/05-09-constructing-arguments.qmd
         - chapters/ch05/05-10-handbook.qmd
+    - part: "Chapter 6: Objections"
+      chapters:
+        - chapters/ch06/06-00-introduction.qmd
 
 lang: en
 license: "CC BY-NC-SA"

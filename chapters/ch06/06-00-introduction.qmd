@@ -1,0 +1,77 @@
+# 6.0 Introduction
+
+## Tracking the Teams
+
+Welcome to Chapter 6!
+
+So far, all the arguments we've seen have been one-sided. Each has been
+solely concerned with establishing the truth of its ultimate conclusion.
+There *have* been objections to these arguments, but *we've* supplied
+them. The author of the argument didn't state them for us.
+
+In practice, of course, authors *do* frequently state objections to
+their arguments. In particular, it's common to see an author:
+
+-   Set out an argument.
+-   Anticipate objections.
+-   Respond to those objections.
+-   Consider objections to the responses to the objections.
+-   Respond to those objections to the responses to the objections.
+-   *And so on...*
+
+It can get quite complex, but there's a trick that helps a lot: we'll
+think about the author as a sports announcer giving a play-by-play of a
+game.
+
+-   The **home team** (the side that the author champions) is trying to
+    establish the truth of the ultimate conclusion of the argument.
+-   The **visiting team** is out to oppose the home team.
+
+![](/images/ch06/baseball_play.png){.illustration width=400px fig-alt="A play at home plate in a baseball game. A runner in a blue helmet sprints toward home, kicking up dust, while the catcher crouches at the plate with his mitt raised. A player in a red and gray uniform, number 5, throws the ball toward the catcher."}
+
+When we map an argument, we record two things:
+
+1)  What **team** each claim is on.
+2)  The **play** each claim is making.
+
+If two claims are on the *same* team, there are two basic plays
+available to them:
+
+1)  One claim can be given as a reason to believe that the other claim
+    is true.
+2)  They can act as dependent reasons.
+
+Similarly, if two claims are on *different* teams, there are two basic
+plays available to them:
+
+1)  One claim can be given as a reason to believe that the other claim
+    is *false*.
+2)  One claim can be given as a reason to believe that the other claim
+    is *irrelevant*.
+
+## What You'll Learn in this Chapter
+
+In this chapter, you'll learn how to keep track of the game played in
+the argument.
+
+You'll learn more about **analyzing arguments**. In particular, you'll
+learn:
+
+-   how to recognize when a claim is playing for the home team or
+    playing for the visiting team.
+-   how to recognize when a claim is challenging the truth of an
+    opposing claim.
+-   how to recognize when a claim is challenging the relevance of an
+    opposing claim.
+
+You'll learn more about **evaluating arguments**. In particular, you'll
+learn:
+
+-   how to determine the effectiveness of an objection to truth or
+    relevance
+
+You'll learn more about **constructing arguments**. In particular,
+you'll learn:
+
+-   how to include objections and responses to objections in your own
+    arguments.
