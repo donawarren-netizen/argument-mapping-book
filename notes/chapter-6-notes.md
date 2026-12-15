@@ -9,3 +9,4 @@
 - Other fixes: section number in the title; Word "*irrelevant.*" → "*irrelevant*." (as "*false*."); Word image size removed. The "1)" lists show as "1." on the web, as elsewhere.
 - Mentions no other sections.
 - Checks: render with no warnings; fix-duplicate-ids 0 warnings; axe 0 violations light/dark, desktop/phone; no sideways scrolling; Word file has "Chapter 6: Objections" as a new chapter after the Chapter 5 handbook, then 6.0 with the illustration and its alt text; no Chapter 6 appendix (no maps).
+- Dona (Dec 15): chapter title "Chapter 6: Objections" confirmed; the section approved with the other points left as they are (drawing, alt text, Evaluating bullet).
