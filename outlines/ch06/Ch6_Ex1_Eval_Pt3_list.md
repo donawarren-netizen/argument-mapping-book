@@ -1,0 +1,10 @@
+- 1\) Someone stole Leslie's prize-winning cookie recipe.
+    - Inference A \[Strong\]
+        - 2\) The recipe is missing from the recipe box. \[Granted\] (Stopping Point)
+        - 3\) The only way any recipe could be missing from that box is if someone stole it.
+            - Outference B  - Not So \[Strong\]
+                - 4 r2) Leslie might have misplaced the recipe the last time Leslie made cookies.
+                    - Outference C  - Not So \[Strong\]
+                        - 5\) Leslie never takes the recipe out of the box.
+                            - Inference D
+                                - 6\) Leslie doesn't need to refer to the recipe anymore. (Stopping Point)

@@ -1,0 +1,4 @@
+- 1\) Someone stole Leslie's prize-winning cookie recipe.
+    - Inference A
+        - 2\) The recipe is missing from the recipe box. (Stopping Point)
+        - 3\) The only way any recipe could be missing from that box is if someone stole it. (Stopping Point)

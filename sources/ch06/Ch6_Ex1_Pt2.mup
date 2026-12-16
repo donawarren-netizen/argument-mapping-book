@@ -1,0 +1,77 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "1) Someone stole Leslie's prize-winning cookie recipe.",
+   "attr": {
+    "position": [
+     -431.9999694824219,
+     -236,
+     1
+    ],
+    "style": {
+     "width": 347.992
+    }
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2) The recipe is missing from the recipe box.",
+       "id": 3
+      },
+      "2": {
+       "title": "3) The only way any recipe could be missing from that box is if someone stole it.",
+       "id": 4,
+       "attr": {
+        "style": {
+         "width": 202.983
+        }
+       },
+       "ideas": {
+        "3": {
+         "title": "group",
+         "id": 8,
+         "attr": {
+          "contentLocked": true,
+          "group": "opposing",
+          "parentConnector": {
+           "label": "Outference B - Not So"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "<b>4 r2) Leslie might have misplaced the recipe the last time Leslie made cookies.</b>",
+           "id": 6,
+           "attr": {
+            "style": {
+             "background": "#eceaea",
+             "width": 203
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

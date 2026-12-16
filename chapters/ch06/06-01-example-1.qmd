@@ -1,0 +1,209 @@
+# 6.1 Example 1
+
+## Step 1 – Recognizing an Argument
+
+Let's consider this passage:
+
+> "Someone stole Leslie's prize-winning cookie recipe. I know this because the recipe is missing from the recipe box and the only way any recipe could be missing from that box is if someone stole it. Of course, someone might deny that theft is the only way a recipe could have gone missing by saying that Leslie might have misplaced the recipe the last time Leslie made cookies. But that's certainly false. Leslie never takes the recipe out of the box because Leslie doesn't need to refer to it anymore."
+
+Does it convey an argument? I'd say so.
+
+## Step 2 – Analyzing the Argument
+
+This passage is trying to convince us that someone stole Leslie's prize-winning cookie recipe, so the first sentence gives us the ultimate conclusion. The second sentence gives us two claims, and they work as dependent reasons to support the ultimate conclusion. Let's map that.
+
+> "(1) Someone stole Leslie's prize-winning cookie recipe. I know this because (2) the recipe is missing from the recipe box and (3) the only way any recipe could be missing from that box is if someone stole it. Of course, someone might deny that theft is the only way a recipe could have gone missing by saying that Leslie might have misplaced the recipe the last time Leslie made cookies. But that's certainly false. Leslie never takes the recipe out of the box because Leslie doesn't need to refer to it anymore."
+
+![Map with Claims 2 and 3 as dependent reasons for Claim 1.](/images/ch06/Ch6_Ex1_Pt1.png){#fig-6-1-pt1-1 width=456px fig-alt="Argument map concluding: 1) Someone stole Leslie's prize-winning cookie recipe, supported by Claims 2 and 3 together through Inference A: The recipe is missing from the recipe box; and the only way any recipe could be missing from that box is if someone stole it. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-1-pt1-1"}
+{{< include /outlines/ch06/Ch6_Ex1_Pt1_list.md >}}
+:::
+
+### Distancing Language
+
+At this point, something *very interesting* happens. The author considers how someone might object to something previously said.
+
+Notice how the author introduces this objection by saying "someone might deny that\..."
+
+> "(1) Someone stole Leslie's prize-winning cookie recipe. I know this because (2) the recipe is missing from the recipe box and (3) the only way any recipe could be missing from that box is if someone stole it. Of course, **someone might deny that** theft is the only way a recipe could have gone missing **by saying that** Leslie might have misplaced the recipe the last time Leslie made cookies. But that's certainly false. Leslie never takes the recipe out of the box because Leslie doesn't need to refer to it anymore."
+
+![Map with Claims 2 and 3 as dependent reasons for Claim 1.](/images/ch06/Ch6_Ex1_Pt1.png){#fig-6-1-pt1-2 width=456px fig-alt="Argument map concluding: 1) Someone stole Leslie's prize-winning cookie recipe, supported by Claims 2 and 3 together through Inference A: The recipe is missing from the recipe box; and the only way any recipe could be missing from that box is if someone stole it. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-1-pt1-2"}
+{{< include /outlines/ch06/Ch6_Ex1_Pt1_list.md >}}
+:::
+
+Let's call expressions that attribute a claim to someone else "distancing language" because the author uses those expressions to distance themselves from the claim that follows. You see this a lot. "Others might say that\..." "One could wonder whether\..." "Someone could point out that\...." It's all distancing language and it shows that an objection to the main argument is likely to follow. **The visiting team is entering the field**.
+
+Just like players for different teams wear different jerseys, it's *very useful* to distinguish claims that object to the main argument from claims that compose the main argument. I'll do that by placing "r2" after the number of the claim, where "r2" stands for "role 2." I'll also give the box containing that claim in the map a different color.
+
+In this passage, we'll give "Leslie might have misplaced the recipe the last time Leslie made cookies," "(4 r2)."
+
+> "(1) Someone stole Leslie's prize-winning cookie recipe. I know this because (2) the recipe is missing from the recipe box and (3) the only way any recipe could be missing from that box is if someone stole it. Of course, someone might deny that theft is the only way a recipe could have gone missing by saying that **(4 r2) Leslie might have misplaced the recipe the last time Leslie made cookies**. But that's certainly false. Leslie never takes the recipe out of the box because Leslie doesn't need to refer to it anymore."
+
+![Map with Claims 2 and 3 as dependent reasons for Claim 1.](/images/ch06/Ch6_Ex1_Pt1.png){#fig-6-1-pt1-3 width=456px fig-alt="Argument map concluding: 1) Someone stole Leslie's prize-winning cookie recipe, supported by Claims 2 and 3 together through Inference A: The recipe is missing from the recipe box; and the only way any recipe could be missing from that box is if someone stole it. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-1-pt1-3"}
+{{< include /outlines/ch06/Ch6_Ex1_Pt1_list.md >}}
+:::
+
+Now, what is that claim doing in the argument? What play is it making?
+
+### Outferences
+
+Because the author says that Claim 4 r2 is reason to deny Claim 3, Claim 4 r2 is being given as a reason to believe that Claim 3 is *untrue*. We will represent that relationship by putting Claim 4 r2 beneath Claim 3 with a *red* vertical line connecting them.
+
+A red vertical line indicates that the claim on the bottom is given as a reason to think that the claim on the top is *untrue*. Because that's the opposite of an inference (where the claim on the bottom is given as a reason to think that the claim on the top is *true*), we'll call that relationship an "**outference.**"
+
+> "(1) Someone stole Leslie's prize-winning cookie recipe. I know this because (2) the recipe is missing from the recipe box and (3) the only way any recipe could be missing from that box is if someone stole it. Of course, someone might deny that theft is the only way a recipe could have gone missing by saying that **(4 r2) Leslie might have misplaced the recipe the last time Leslie made cookies**. But that's certainly false. Leslie never takes the recipe out of the box because Leslie doesn't need to refer to it anymore."
+
+![Map with Claim 4 r2 as a not so objection to Claim 3.](/images/ch06/Ch6_Ex1_Pt2.png){#fig-6-1-pt2-1 width=456px fig-alt="Argument map concluding: 1) Someone stole Leslie's prize-winning cookie recipe, supported by Claims 2 and 3 together through Inference A. Beneath Claim 3, a red line, Outference B - Not So, leads to Claim 4 r2, in a gray box: Leslie might have misplaced the recipe the last time Leslie made cookies. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-1-pt2-1"}
+{{< include /outlines/ch06/Ch6_Ex1_Pt2_list.md >}}
+:::
+
+### Not So Objections
+
+Because this objection asserts that a claim is untrue, we'll call it a "not so" objection. The claim below is essentially looking up at the claim above it and saying "not so!" Claim 4 r2 is a not so objection to Claim 3.
+
+### Rebuttals
+
+Continuing with our argument, we notice the transition words, "But that's certainly false."
+
+> "(1) Someone stole Leslie's prize-winning cookie recipe. I know this because (2) the recipe is missing from the recipe box and (3) the only way any recipe could be missing from that box is if someone stole it. Of course, someone might deny that theft is the only way a recipe could have gone missing by saying that (4 r2) Leslie might have misplaced the recipe the last time Leslie made cookies. **But that's certainly false**. Leslie never takes the recipe out of the box because Leslie doesn't need to refer to it anymore."
+
+![Map with Claim 4 r2 as a not so objection to Claim 3.](/images/ch06/Ch6_Ex1_Pt2.png){#fig-6-1-pt2-2 width=456px fig-alt="Argument map concluding: 1) Someone stole Leslie's prize-winning cookie recipe, supported by Claims 2 and 3 together through Inference A. Beneath Claim 3, a red line, Outference B - Not So, leads to Claim 4 r2, in a gray box: Leslie might have misplaced the recipe the last time Leslie made cookies. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-1-pt2-2"}
+{{< include /outlines/ch06/Ch6_Ex1_Pt2_list.md >}}
+:::
+
+This shows us that **the home team has regained the field**.
+
+And we have two new claims, or players, entering the game: the claim that Leslie never takes the recipe out of the box (Claim 5) and the claim that Leslie doesn't need to refer to the recipe anymore (Claim 6).
+
+"Because" tells us that Claim 6 is being given as a reason to accept Claim 5, and "But that's certainly false," tells us that Claim 5 is being given as a reason to reject Claim 4 r2.
+
+> "(1) Someone stole Leslie's prize-winning cookie recipe. I know this because (2) the recipe is missing from the recipe box and (3) the only way any recipe could be missing from that box is if someone stole it. Of course, someone might deny that theft is the only way a recipe could have gone missing by saying that (4 r2) Leslie might have misplaced the recipe the last time Leslie made cookies. **But that's certainly false**. (5) Leslie never takes the recipe out of the box **because** (6) Leslie doesn't need to refer to it anymore."
+
+![Map with Claim 5 as a not so objection to Claim 4 r2, and Claim 6 as a reason for Claim 5.](/images/ch06/Ch6_Ex1_Pt3.png){#fig-6-1-pt3-1 width=566px fig-alt="Argument map concluding: 1) Someone stole Leslie's prize-winning cookie recipe, supported by Claims 2 and 3 together through Inference A. Claim 3 is opposed by Claim 4 r2, in a gray box, through Outference B - Not So, shown in red. Claim 4 r2 is opposed in turn by Claim 5 through Outference C - Not So: Leslie never takes the recipe out of the box. Claim 5 is supported by Claim 6 through Inference D: Leslie doesn't need to refer to the recipe anymore. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-1-pt3-1"}
+{{< include /outlines/ch06/Ch6_Ex1_Pt3_list.md >}}
+:::
+
+As we can see, the home team is giving a Not So Objection to a Not So Objection. **Objections to objections are sometimes called "rebuttals,"** but it's a mistake to think of rebuttals as something else you need to learn. They aren't anything new. A rebuttal is just an objection to an objection.
+
+## Step 3 – Evaluating the Argument
+
+Now that we have analyzed this argument, we can evaluate it.
+
+Inference A looks strong to me, and we can grant Claim 2 for the sake of discussion.
+
+> "(1) Someone stole Leslie's prize-winning cookie recipe. I know this because (2) the recipe is missing from the recipe box and (3) the only way any recipe could be missing from that box is if someone stole it. Of course, someone might deny that theft is the only way a recipe could have gone missing by saying that (4 r2) Leslie might have misplaced the recipe the last time Leslie made cookies. But that's certainly false. (5) Leslie never takes the recipe out of the box because (6) Leslie doesn't need to refer to it anymore."
+
+![Evaluated map: Inference A is strong and Claim 2 is granted.](/images/ch06/Ch6_Ex1_Eval_Pt1.png){#fig-6-1-eval1 width=566px fig-alt="Argument map concluding: 1) Someone stole Leslie's prize-winning cookie recipe, supported by Claims 2 and 3 together through Inference A, evaluated as strong. Claim 2 is evaluated as granted. Claim 3 is opposed by Claim 4 r2 through Outference B - Not So, Claim 4 r2 by Claim 5 through Outference C - Not So, and Claim 5 is supported by Claim 6 through Inference D. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-1-eval1"}
+{{< include /outlines/ch06/Ch6_Ex1_Eval_Pt1_list.md >}}
+:::
+
+### Evaluating Not So Outferences
+
+But how about Outference B? How should we go about evaluating that?
+
+Well, because a Not So Objection attempts to show that the claim above it is untrue, we could ask, "If a rational person believes the claim(s) at the bottom of this outference line, how likely will that person be to reject the claim at the top of this outference line on that basis?"
+
+We could also consider the *inference* that would take us from the claim at the bottom of the outference line to the *negation* of the claim at the top of the outference line and evaluate that inference. (In fact, when we ask, "If a rational person believes the claim(s) at the bottom of this outference line, how likely will that person be to reject the claim at the top of this outference line on that basis?" we are essentially doing this with the Gully Test. We can think of it as a "Reverse Gully.")
+
+So, if a rational person believes Claim 4 r2, "Leslie might have misplaced the recipe the last time Leslie made cookies," how likely will that person be to reject Claim 3, "The only way any recipe could be missing from that box is if someone stole it"? Pretty likely, I think. Outference B is strong.
+
+> "(1) Someone stole Leslie's prize-winning cookie recipe. I know this because (2) the recipe is missing from the recipe box and (3) the only way any recipe could be missing from that box is if someone stole it. Of course, someone might deny that theft is the only way a recipe could have gone missing by saying that (4 r2) Leslie might have misplaced the recipe the last time Leslie made cookies. But that's certainly false. (5) Leslie never takes the recipe out of the box because (6) Leslie doesn't need to refer to it anymore."
+
+![Evaluated map: Outference B is strong.](/images/ch06/Ch6_Ex1_Eval_Pt2.png){#fig-6-1-eval2 width=566px fig-alt="Argument map concluding: 1) Someone stole Leslie's prize-winning cookie recipe, supported by Claims 2 and 3 together through Inference A, evaluated as strong; Claim 2 is granted. Claim 3 is opposed by Claim 4 r2 through Outference B - Not So, evaluated as strong. Claim 4 r2 is opposed by Claim 5 through Outference C - Not So, and Claim 5 is supported by Claim 6 through Inference D. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-1-eval2"}
+{{< include /outlines/ch06/Ch6_Ex1_Eval_Pt2_list.md >}}
+:::
+
+Now, what about Outference C? If a rational person believes Claim 5, "Leslie never takes the recipe out of the box," how likely will that person be to reject Claim 4 r2, "Leslie might have misplaced the recipe the last time Leslie made cookies"? Once again, pretty likely! Outference C is strong as well.
+
+> "(1) Someone stole Leslie's prize-winning cookie recipe. I know this because (2) the recipe is missing from the recipe box and (3) the only way any recipe could be missing from that box is if someone stole it. Of course, someone might deny that theft is the only way a recipe could have gone missing by saying that (4 r2) Leslie might have misplaced the recipe the last time Leslie made cookies. But that's certainly false. (5) Leslie never takes the recipe out of the box because (6) Leslie doesn't need to refer to it anymore."
+
+![Evaluated map: Outference C is strong.](/images/ch06/Ch6_Ex1_Eval_Pt3.png){#fig-6-1-eval3 width=566px fig-alt="Argument map concluding: 1) Someone stole Leslie's prize-winning cookie recipe, supported by Claims 2 and 3 together through Inference A, evaluated as strong; Claim 2 is granted. Claim 3 is opposed by Claim 4 r2 through Outference B - Not So, and Claim 4 r2 by Claim 5 through Outference C - Not So, both evaluated as strong. Claim 5 is supported by Claim 6 through Inference D. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-1-eval3"}
+{{< include /outlines/ch06/Ch6_Ex1_Eval_Pt3_list.md >}}
+:::
+
+Claim 5 is a subconclusion so we'll skip over it and evaluate Inference D and Claim 6 (a premise) instead.
+
+Inference D seems strong. From Claim 6, "Leslie doesn't need to refer to the recipe," it's reasonable to conclude Claim 5, "Leslie never takes the recipe out of the box."
+
+Furthermore, I think we can grant Claim 6. Presumably, this is a widely known truth about Leslie.
+
+> "(1) Someone stole Leslie's prize-winning cookie recipe. I know this because (2) the recipe is missing from the recipe box and (3) the only way any recipe could be missing from that box is if someone stole it. Of course, someone might deny that theft is the only way a recipe could have gone missing by saying that (4 r2) Leslie might have misplaced the recipe the last time Leslie made cookies. But that's certainly false. (5) Leslie never takes the recipe out of the box because (6) Leslie doesn't need to refer to it anymore."
+
+![Evaluated map: Inference D is strong and Claim 6 is granted.](/images/ch06/Ch6_Ex1_Eval_Pt4.png){#fig-6-1-eval4-1 width=566px fig-alt="Argument map concluding: 1) Someone stole Leslie's prize-winning cookie recipe, supported by Claims 2 and 3 together through Inference A, evaluated as strong; Claim 2 is granted. Claim 3 is opposed by Claim 4 r2 through Outference B - Not So, and Claim 4 r2 by Claim 5 through Outference C - Not So, both evaluated as strong. Claim 5 is supported by Claim 6 through Inference D, evaluated as strong, and Claim 6 is granted. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-1-eval4-1"}
+{{< include /outlines/ch06/Ch6_Ex1_Eval_Pt4_list.md >}}
+:::
+
+This argument looks good and so we can reasonably accept that the ultimate conclusion is probably true. Someone stole Leslie's prize-winning cookie recipe.
+
+The only question is *who?* We'll take a look at some suspects next.
+
+## Summary of Example 1
+
+This example presented us with the following passage:
+
+> "Someone stole Leslie's prize-winning cookie recipe. I know this because the recipe is missing from the recipe box and the only way any recipe could be missing from that box is if someone stole it. Of course, someone might deny that theft is the only way a recipe could have gone missing by saying that Leslie might have misplaced the recipe the last time Leslie made cookies. But that's certainly false. Leslie never takes the recipe out of the box because Leslie doesn't need to refer to it anymore."
+
+### Step 1 – Recognizing an Argument
+
+We decided that this passage does contain an argument.
+
+### Step 2 – Analyzing the Argument
+
+We identified the first sentence, "Someone stole Leslie's prize-winning cookie recipe," as the ultimate conclusion and noted that the next sentence gave us two dependent reasons in support of that conclusion.
+
+> "(1) Someone stole Leslie's prize-winning cookie recipe. I know this because (2) the recipe is missing from the recipe box and (3) the only way any recipe could be missing from that box is if someone stole it. Of course, someone might deny that theft is the only way a recipe could have gone missing by saying that Leslie might have misplaced the recipe the last time Leslie made cookies. But that's certainly false. Leslie never takes the recipe out of the box because Leslie doesn't need to refer to it anymore."
+
+![Map with Claims 2 and 3 as dependent reasons for Claim 1.](/images/ch06/Ch6_Ex1_Pt1.png){#fig-6-1-pt1-4 width=456px fig-alt="Argument map concluding: 1) Someone stole Leslie's prize-winning cookie recipe, supported by Claims 2 and 3 together through Inference A: The recipe is missing from the recipe box; and the only way any recipe could be missing from that box is if someone stole it. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-1-pt1-4"}
+{{< include /outlines/ch06/Ch6_Ex1_Pt1_list.md >}}
+:::
+
+Noticing the distancing language in the third sentence, we expected that an objection to the argument would probably follow. We dubbed the relationship that obtains between two claims when one challenges the other an "outference."
+
+True to our expectation, the third sentence introduced a not so objection. That objection was, in turn, followed by a not so rebuttal.
+
+> "(1) Someone stole Leslie's prize-winning cookie recipe. I know this because (2) the recipe is missing from the recipe box and (3) the only way any recipe could be missing from that box is if someone stole it. Of course, someone might deny that theft is the only way a recipe could have gone missing by saying that (4 r2) Leslie might have misplaced the recipe the last time Leslie made cookies. But that's certainly false. (5) Leslie never takes the recipe out of the box because (6) Leslie doesn't need to refer to it anymore."
+
+![Map with Claim 5 as a not so objection to Claim 4 r2, and Claim 6 as a reason for Claim 5.](/images/ch06/Ch6_Ex1_Pt3.png){#fig-6-1-pt3-2 width=566px fig-alt="Argument map concluding: 1) Someone stole Leslie's prize-winning cookie recipe, supported by Claims 2 and 3 together through Inference A. Claim 3 is opposed by Claim 4 r2, in a gray box, through Outference B - Not So, shown in red. Claim 4 r2 is opposed in turn by Claim 5 through Outference C - Not So: Leslie never takes the recipe out of the box. Claim 5 is supported by Claim 6 through Inference D: Leslie doesn't need to refer to the recipe anymore. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-1-pt3-2"}
+{{< include /outlines/ch06/Ch6_Ex1_Pt3_list.md >}}
+:::
+
+### Step 3 – Evaluating the Argument
+
+We decided that Inference A was strong and we granted Claim 2.
+
+We evaluated the outferences by asking, "If a rational person believes the claim(s) at the bottom of this outference line, how likely will that person be to reject the claim at the top of this outference line on that basis?" This led us to decide that the outferences were good.
+
+We decided that Inference D and Claim 6 were also fine.
+
+This argument was reasonably solid!
+
+> "(1) Someone stole Leslie's prize-winning cookie recipe. I know this because (2) the recipe is missing from the recipe box and (3) the only way any recipe could be missing from that box is if someone stole it. Of course, someone might deny that theft is the only way a recipe could have gone missing by saying that (4 r2) Leslie might have misplaced the recipe the last time Leslie made cookies. But that's certainly false. (5) Leslie never takes the recipe out of the box because (6) Leslie doesn't need to refer to it anymore."
+
+![Evaluated map: Inference D is strong and Claim 6 is granted.](/images/ch06/Ch6_Ex1_Eval_Pt4.png){#fig-6-1-eval4-2 width=566px fig-alt="Argument map concluding: 1) Someone stole Leslie's prize-winning cookie recipe, supported by Claims 2 and 3 together through Inference A, evaluated as strong; Claim 2 is granted. Claim 3 is opposed by Claim 4 r2 through Outference B - Not So, and Claim 4 r2 by Claim 5 through Outference C - Not So, both evaluated as strong. Claim 5 is supported by Claim 6 through Inference D, evaluated as strong, and Claim 6 is granted. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-1-eval4-2"}
+{{< include /outlines/ch06/Ch6_Ex1_Eval_Pt4_list.md >}}
+:::
