@@ -15,6 +15,8 @@ into headings (one per list item) in an "Appendix to Chapter N" placed
 after the chapter's last section. Each map there is labelled in bold
 ("Section 5.1, Figure 3"), with a link back to the figure, and its top
 claim is Heading 2 — leaving Heading 2–9 (8 levels) for the map.
+Items deeper than Heading 9 (Word has no more) become plain paragraphs,
+indented half an inch per extra level.
 
 Chapters and sections are recognised from section titles that start
 with their number: "# 5.1 Introduction".
@@ -51,6 +53,10 @@ local function is_docx()
   return quarto.doc.is_format("docx")
 end
 
+local function xml_escape(t)
+  return (t:gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;"))
+end
+
 -- Turn a nested bullet list into headings, starting at `level`.
 local function list_to_headings(list, level, out, map_id)
   for _, item in ipairs(list.content) do
@@ -65,13 +71,18 @@ local function list_to_headings(list, level, out, map_id)
       end
     end
     if level > MAX_WORD_LEVEL then
-      io.stderr:write(string.format(
-        "WARNING [map-outline]: %s needs heading level %d; Word stops at %d.\n",
-        map_id, level, MAX_WORD_LEVEL))
+      -- Word has no Heading 10: deeper items become plain paragraphs,
+      -- indented half an inch per level past 9, so they still read as
+      -- belonging under the Heading 9 above them (Dona, Dec 16).
+      local indent = (level - MAX_WORD_LEVEL) * 720
+      table.insert(out, pandoc.RawBlock("openxml",
+        '<w:p><w:pPr><w:ind w:left="' .. indent .. '"/></w:pPr>' ..
+        '<w:r><w:t xml:space="preserve">' ..
+        xml_escape(pandoc.utils.stringify(inlines)) .. '</w:t></w:r></w:p>'))
+    else
+      table.insert(out, pandoc.Header(level, inlines,
+        pandoc.Attr("", {"unnumbered", "unlisted"})))
     end
-    local h = pandoc.Header(math.min(level, MAX_WORD_LEVEL), inlines,
-      pandoc.Attr("", {"unnumbered", "unlisted"}))
-    table.insert(out, h)
     for _, sl in ipairs(sublists) do
       list_to_headings(sl, level + 1, out, map_id)
     end

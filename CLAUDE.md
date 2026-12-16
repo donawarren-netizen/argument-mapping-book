@@ -92,8 +92,9 @@ base name), and any other images (e.g. flattened illustrations).
 - Local rendering: `pip install --break-system-packages quarto-cli==1.10.19`
   (the version pinned in the workflow; downloading from GitHub may be blocked).
   `soffice --headless --convert-to pdf` shows the Word output.
-- `quarto render` with no warnings. map-outline.lua warns if a map needs more
-  than 9 Word heading levels (map root sits at H2) — report it to Dona.
+- `quarto render` with no warnings. Map items deeper than Word's Heading 9
+  (map root sits at H2) become plain paragraphs, indented half an inch per
+  extra level (map-outline.lua; Dona, Dec 16; first needed in 6.1).
 - axe-core WCAG 2.x A/AA on the rendered pages, light and dark: 0 violations.
   Test dark mode by calling `window.quartoToggleColorScheme()` — Quarto ignores
   the browser's prefers-color-scheme, so emulating it still shows light mode.
