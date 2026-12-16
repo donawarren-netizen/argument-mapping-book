@@ -33,3 +33,7 @@
 ## 6.0 Introduction, names for the two plays (Dec 16)
 - Dona asked for two sentences after the plays for claims on different teams: "We'll call this a "Not So Objection."" and "We'll call this a "So What Objection."" Added as she wrote them, in plain text. (6.1 writes "not so" objection, not so objection and Not So Objection; Dona kept those as in Word.)
 - Checks: render with no warnings; axe 0 violations light/dark, desktop/phone; no sideways scrolling.
+
+## 6.1 Example 1, "Not So Objection" capitals (Dec 16)
+- Dona: use the introduction's "Not So Objection" capitals in 6.1. Changed: "we'll call it a "Not So Objection."" (Word: a "not so" objection.); "Claim 4 r2 is a Not So Objection to Claim 3"; the summary's "introduced a Not So Objection"; and Claude's captions of Figures 4, 5, 6 and 12. Left: "saying "not so!"" (the phrase itself) and the summary's "a not so rebuttal" (asked Dona).
+- Checks: render with no warnings; axe 0 violations light/dark, desktop/phone; no sideways scrolling.

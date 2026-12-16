@@ -58,7 +58,7 @@ A red vertical line indicates that the claim on the bottom is given as a reason 
 
 > "(1) Someone stole Leslie's prize-winning cookie recipe. I know this because (2) the recipe is missing from the recipe box and (3) the only way any recipe could be missing from that box is if someone stole it. Of course, someone might deny that theft is the only way a recipe could have gone missing by saying that **(4 r2) Leslie might have misplaced the recipe the last time Leslie made cookies**. But that's certainly false. Leslie never takes the recipe out of the box because Leslie doesn't need to refer to it anymore."
 
-![Map with Claim 4 r2 as a not so objection to Claim 3.](/images/ch06/Ch6_Ex1_Pt2.png){#fig-6-1-pt2-1 width=456px fig-alt="Argument map concluding: 1) Someone stole Leslie's prize-winning cookie recipe, supported by Claims 2 and 3 together through Inference A. Beneath Claim 3, a red line, Outference B - Not So, leads to Claim 4 r2, in a gray box: Leslie might have misplaced the recipe the last time Leslie made cookies. A full text description is provided."}
+![Map with Claim 4 r2 as a Not So Objection to Claim 3.](/images/ch06/Ch6_Ex1_Pt2.png){#fig-6-1-pt2-1 width=456px fig-alt="Argument map concluding: 1) Someone stole Leslie's prize-winning cookie recipe, supported by Claims 2 and 3 together through Inference A. Beneath Claim 3, a red line, Outference B - Not So, leads to Claim 4 r2, in a gray box: Leslie might have misplaced the recipe the last time Leslie made cookies. A full text description is provided."}
 
 ::: {.map-outline fig="fig-6-1-pt2-1"}
 {{< include /outlines/ch06/Ch6_Ex1_Pt2_list.md >}}
@@ -66,7 +66,7 @@ A red vertical line indicates that the claim on the bottom is given as a reason 
 
 ### Not So Objections
 
-Because this objection asserts that a claim is untrue, we'll call it a "not so" objection. The claim below is essentially looking up at the claim above it and saying "not so!" Claim 4 r2 is a not so objection to Claim 3.
+Because this objection asserts that a claim is untrue, we'll call it a "Not So Objection." The claim below is essentially looking up at the claim above it and saying "not so!" Claim 4 r2 is a Not So Objection to Claim 3.
 
 ### Rebuttals
 
@@ -74,7 +74,7 @@ Continuing with our argument, we notice the transition words, "But that's certai
 
 > "(1) Someone stole Leslie's prize-winning cookie recipe. I know this because (2) the recipe is missing from the recipe box and (3) the only way any recipe could be missing from that box is if someone stole it. Of course, someone might deny that theft is the only way a recipe could have gone missing by saying that (4 r2) Leslie might have misplaced the recipe the last time Leslie made cookies. **But that's certainly false**. Leslie never takes the recipe out of the box because Leslie doesn't need to refer to it anymore."
 
-![Map with Claim 4 r2 as a not so objection to Claim 3.](/images/ch06/Ch6_Ex1_Pt2.png){#fig-6-1-pt2-2 width=456px fig-alt="Argument map concluding: 1) Someone stole Leslie's prize-winning cookie recipe, supported by Claims 2 and 3 together through Inference A. Beneath Claim 3, a red line, Outference B - Not So, leads to Claim 4 r2, in a gray box: Leslie might have misplaced the recipe the last time Leslie made cookies. A full text description is provided."}
+![Map with Claim 4 r2 as a Not So Objection to Claim 3.](/images/ch06/Ch6_Ex1_Pt2.png){#fig-6-1-pt2-2 width=456px fig-alt="Argument map concluding: 1) Someone stole Leslie's prize-winning cookie recipe, supported by Claims 2 and 3 together through Inference A. Beneath Claim 3, a red line, Outference B - Not So, leads to Claim 4 r2, in a gray box: Leslie might have misplaced the recipe the last time Leslie made cookies. A full text description is provided."}
 
 ::: {.map-outline fig="fig-6-1-pt2-2"}
 {{< include /outlines/ch06/Ch6_Ex1_Pt2_list.md >}}
@@ -88,7 +88,7 @@ And we have two new claims, or players, entering the game: the claim that Leslie
 
 > "(1) Someone stole Leslie's prize-winning cookie recipe. I know this because (2) the recipe is missing from the recipe box and (3) the only way any recipe could be missing from that box is if someone stole it. Of course, someone might deny that theft is the only way a recipe could have gone missing by saying that (4 r2) Leslie might have misplaced the recipe the last time Leslie made cookies. **But that's certainly false**. (5) Leslie never takes the recipe out of the box **because** (6) Leslie doesn't need to refer to it anymore."
 
-![Map with Claim 5 as a not so objection to Claim 4 r2, and Claim 6 as a reason for Claim 5.](/images/ch06/Ch6_Ex1_Pt3.png){#fig-6-1-pt3-1 width=566px fig-alt="Argument map concluding: 1) Someone stole Leslie's prize-winning cookie recipe, supported by Claims 2 and 3 together through Inference A. Claim 3 is opposed by Claim 4 r2, in a gray box, through Outference B - Not So, shown in red. Claim 4 r2 is opposed in turn by Claim 5 through Outference C - Not So: Leslie never takes the recipe out of the box. Claim 5 is supported by Claim 6 through Inference D: Leslie doesn't need to refer to the recipe anymore. A full text description is provided."}
+![Map with Claim 5 as a Not So Objection to Claim 4 r2, and Claim 6 as a reason for Claim 5.](/images/ch06/Ch6_Ex1_Pt3.png){#fig-6-1-pt3-1 width=566px fig-alt="Argument map concluding: 1) Someone stole Leslie's prize-winning cookie recipe, supported by Claims 2 and 3 together through Inference A. Claim 3 is opposed by Claim 4 r2, in a gray box, through Outference B - Not So, shown in red. Claim 4 r2 is opposed in turn by Claim 5 through Outference C - Not So: Leslie never takes the recipe out of the box. Claim 5 is supported by Claim 6 through Inference D: Leslie doesn't need to refer to the recipe anymore. A full text description is provided."}
 
 ::: {.map-outline fig="fig-6-1-pt3-1"}
 {{< include /outlines/ch06/Ch6_Ex1_Pt3_list.md >}}
@@ -180,11 +180,11 @@ We identified the first sentence, "Someone stole Leslie's prize-winning cookie r
 
 Noticing the distancing language in the third sentence, we expected that an objection to the argument would probably follow. We dubbed the relationship that obtains between two claims when one challenges the other an "outference."
 
-True to our expectation, the third sentence introduced a not so objection. That objection was, in turn, followed by a not so rebuttal.
+True to our expectation, the third sentence introduced a Not So Objection. That objection was, in turn, followed by a not so rebuttal.
 
 > "(1) Someone stole Leslie's prize-winning cookie recipe. I know this because (2) the recipe is missing from the recipe box and (3) the only way any recipe could be missing from that box is if someone stole it. Of course, someone might deny that theft is the only way a recipe could have gone missing by saying that (4 r2) Leslie might have misplaced the recipe the last time Leslie made cookies. But that's certainly false. (5) Leslie never takes the recipe out of the box because (6) Leslie doesn't need to refer to it anymore."
 
-![Map with Claim 5 as a not so objection to Claim 4 r2, and Claim 6 as a reason for Claim 5.](/images/ch06/Ch6_Ex1_Pt3.png){#fig-6-1-pt3-2 width=566px fig-alt="Argument map concluding: 1) Someone stole Leslie's prize-winning cookie recipe, supported by Claims 2 and 3 together through Inference A. Claim 3 is opposed by Claim 4 r2, in a gray box, through Outference B - Not So, shown in red. Claim 4 r2 is opposed in turn by Claim 5 through Outference C - Not So: Leslie never takes the recipe out of the box. Claim 5 is supported by Claim 6 through Inference D: Leslie doesn't need to refer to the recipe anymore. A full text description is provided."}
+![Map with Claim 5 as a Not So Objection to Claim 4 r2, and Claim 6 as a reason for Claim 5.](/images/ch06/Ch6_Ex1_Pt3.png){#fig-6-1-pt3-2 width=566px fig-alt="Argument map concluding: 1) Someone stole Leslie's prize-winning cookie recipe, supported by Claims 2 and 3 together through Inference A. Claim 3 is opposed by Claim 4 r2, in a gray box, through Outference B - Not So, shown in red. Claim 4 r2 is opposed in turn by Claim 5 through Outference C - Not So: Leslie never takes the recipe out of the box. Claim 5 is supported by Claim 6 through Inference D: Leslie doesn't need to refer to the recipe anymore. A full text description is provided."}
 
 ::: {.map-outline fig="fig-6-1-pt3-2"}
 {{< include /outlines/ch06/Ch6_Ex1_Pt3_list.md >}}
