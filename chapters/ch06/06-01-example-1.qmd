@@ -180,7 +180,7 @@ We identified the first sentence, "Someone stole Leslie's prize-winning cookie r
 
 Noticing the distancing language in the third sentence, we expected that an objection to the argument would probably follow. We dubbed the relationship that obtains between two claims when one challenges the other an "outference."
 
-True to our expectation, the third sentence introduced a Not So Objection. That objection was, in turn, followed by a not so rebuttal.
+True to our expectation, the third sentence introduced a Not So Objection. That objection was, in turn, followed by a Not So rebuttal.
 
 > "(1) Someone stole Leslie's prize-winning cookie recipe. I know this because (2) the recipe is missing from the recipe box and (3) the only way any recipe could be missing from that box is if someone stole it. Of course, someone might deny that theft is the only way a recipe could have gone missing by saying that (4 r2) Leslie might have misplaced the recipe the last time Leslie made cookies. But that's certainly false. (5) Leslie never takes the recipe out of the box because (6) Leslie doesn't need to refer to it anymore."
 

@@ -35,5 +35,5 @@
 - Checks: render with no warnings; axe 0 violations light/dark, desktop/phone; no sideways scrolling.
 
 ## 6.1 Example 1, "Not So Objection" capitals (Dec 16)
-- Dona: use the introduction's "Not So Objection" capitals in 6.1. Changed: "we'll call it a "Not So Objection."" (Word: a "not so" objection.); "Claim 4 r2 is a Not So Objection to Claim 3"; the summary's "introduced a Not So Objection"; and Claude's captions of Figures 4, 5, 6 and 12. Left: "saying "not so!"" (the phrase itself) and the summary's "a not so rebuttal" (asked Dona).
+- Dona: use the introduction's "Not So Objection" capitals in 6.1. Changed: "we'll call it a "Not So Objection."" (Word: a "not so" objection.); "Claim 4 r2 is a Not So Objection to Claim 3"; the summary's "introduced a Not So Objection"; and Claude's captions of Figures 4, 5, 6 and 12. Left: "saying "not so!"" (the phrase itself) and the summary's "a not so rebuttal", which Dona then asked to capitalize: "a Not So rebuttal."
 - Checks: render with no warnings; axe 0 violations light/dark, desktop/phone; no sideways scrolling.
