@@ -182,6 +182,8 @@ maps in Because will give the best results:
   - Role 2 claims: type  (r2)  anywhere in the claim's text. It is read as
     a "Role 2:" prefix. (An asterisk also works, for older maps, but some
     screen reader settings skip asterisks, so (r2) is preferred.)
+    r2 typed right after the claim's number also works: "4 r2) Leslie
+    might..." is read as "Role 2: 4) Leslie might...".
   - A claim with nothing beneath it is marked "(Stopping Point)."
   - Empty connector groups and sticky notes are left out.
   - Boxes with no words in them (blank, or just "." used for spacing)

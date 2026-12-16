@@ -24,6 +24,8 @@ entries, following the pattern established in Test_3_long_description.docx:
   a bare "*" is still recognized too, for older maps, but "(r2)" is the
   current convention since it reads reliably regardless of a screen
   reader's punctuation-verbosity setting.
+  "4 r2) Leslie might..." (r2 right after the claim's number, as in the
+  Chapter 6 maps) is recognized too: -> "Role 2: 4) Leslie might...".
 - Connector heading text is the connector's parentConnector.label with
   abbreviations expanded: "Inf." -> "Inference", "Outf." -> "Outference"
   (checking the longer "Not So Outf." / "So What Outf." forms first). If a
@@ -87,6 +89,10 @@ def cap(level):
 
 
 ROLE2_PATTERN = re.compile(r"\s*\(r2\)\s*", re.IGNORECASE)
+# "4 r2) Leslie..." -- r2 written straight after the claim's number or
+# letter, inside its ")" or "." (Chapter 6 maps, Dec 16).
+ROLE2_NUMBER_PATTERN = re.compile(r"^(\s*(?:\d+|[a-z]))\s*r2(?=[).])",
+                                  re.IGNORECASE)
 # Only the lowercase formatting tags an editor writes: authors also use angle
 # brackets as text, e.g. "<Max sheds moderately all year>" and "<S>" marking
 # the parts of an inference form, which must stay (Complex Dilemma, 5.7).
@@ -111,6 +117,10 @@ def clean_claim_title(title):
     # claim, and a screen reader would read them aloud, so drop them.
     title = HTML_TAG_PATTERN.sub("", title)
     title = html.unescape(title)
+
+    if ROLE2_NUMBER_PATTERN.search(title):
+        is_role2 = True
+        title = ROLE2_NUMBER_PATTERN.sub(r"\1", title)
 
     if ROLE2_PATTERN.search(title):
         is_role2 = True
