@@ -48,7 +48,7 @@ plays available to them:
     is ***untrue***.
 2)  One claim can be given as a reason to believe that the other claim
     is ***unable*** to perform its function in the argument (e.g.,
-    showing another claim be true or false).
+    showing another claim to be true or false).
 
 ## What You'll Learn in this Chapter
 
