@@ -45,10 +45,11 @@ Similarly, if two claims are on *different* teams, there are two basic
 plays available to them:
 
 1)  One claim can be given as a reason to believe that the other claim
-    is ***untrue***.
+    is ***untrue***. We'll call this a "Not So Objection."
 2)  One claim can be given as a reason to believe that the other claim
     is ***unable*** to perform its function in the argument (e.g.,
-    showing another claim to be true or false).
+    showing another claim to be true or false). We'll call this a "So
+    What Objection."
 
 ## What You'll Learn in this Chapter
 

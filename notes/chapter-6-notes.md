@@ -29,3 +29,7 @@
 - Mentions no other sections.
 - Checks: render with no warnings (after the Heading 9 fix); fix-duplicate-ids 0 warnings; axe 0 violations light/dark, desktop/phone; no sideways scrolling; maps read fine in dark mode; Word file has 6.1 after 6.0, Figures 1–13, and "Appendix to Chapter 6" with Section 6.1, Figures 1–13.
 - Dona (Dec 16): approved 6.1 as converted: typo fixes kept; Claim 6 quote without "anymore" and the varying "not so objection" capitals left as in Word; Claude's captions and alt text kept.
+
+## 6.0 Introduction, names for the two plays (Dec 16)
+- Dona asked for two sentences after the plays for claims on different teams: "We'll call this a "Not So Objection."" and "We'll call this a "So What Objection."" Added as she wrote them, in plain text. (6.1 writes "not so" objection, not so objection and Not So Objection; Dona kept those as in Word.)
+- Checks: render with no warnings; axe 0 violations light/dark, desktop/phone; no sideways scrolling.
