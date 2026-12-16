@@ -45,9 +45,10 @@ Similarly, if two claims are on *different* teams, there are two basic
 plays available to them:
 
 1)  One claim can be given as a reason to believe that the other claim
-    is *false*.
+    is ***untrue***.
 2)  One claim can be given as a reason to believe that the other claim
-    is *irrelevant*.
+    is ***unable*** to perform its function in the argument (e.g.,
+    showing another claim be true or false).
 
 ## What You'll Learn in this Chapter
 
@@ -59,16 +60,16 @@ learn:
 
 -   how to recognize when a claim is playing for the home team or
     playing for the visiting team.
--   how to recognize when a claim is challenging the truth of an
+-   how to recognize when a claim is challenging the **truth** of an
     opposing claim.
--   how to recognize when a claim is challenging the relevance of an
+-   how to recognize when a claim is challenging the **ability** of an
     opposing claim.
 
 You'll learn more about **evaluating arguments**. In particular, you'll
 learn:
 
 -   how to determine the effectiveness of an objection to truth or
-    relevance
+    ability.
 
 You'll learn more about **constructing arguments**. In particular,
 you'll learn:

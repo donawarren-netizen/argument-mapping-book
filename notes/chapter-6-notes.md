@@ -10,3 +10,8 @@
 - Mentions no other sections.
 - Checks: render with no warnings; fix-duplicate-ids 0 warnings; axe 0 violations light/dark, desktop/phone; no sideways scrolling; Word file has "Chapter 6: Objections" as a new chapter after the Chapter 5 handbook, then 6.0 with the illustration and its alt text; no Chapter 6 appendix (no maps).
 - Dona (Dec 15): chapter title "Chapter 6: Objections" confirmed; the section approved with the other points left as they are (drawing, alt text, Evaluating bullet).
+
+## 6.0 Introduction, revised (Dec 16)
+- Dona sent a new Word version of the introduction. Changes from her document: the two plays for claims on different teams are now "a reason to believe that the other claim is ***untrue***" (was *false*) and "... is ***unable*** to perform its function in the argument (e.g., showing another claim be true or false)" (was *irrelevant*), both bold italic as in Word; the analyzing bullets now challenge the **truth** / the **ability** (was relevance) of an opposing claim, bold as in Word; the Evaluating bullet is now "an objection to truth or ability." (now ends with a period). Everything else, the illustration included, is unchanged.
+- Flagged to Dona, left as in Word: "showing another claim be true or false" (perhaps "showing another claim to be true or false"?).
+- Checks: render with no warnings; fix-duplicate-ids 0 warnings; axe 0 violations light/dark, desktop/phone; no sideways scrolling; Word file shows the new wording.
