@@ -1,0 +1,5 @@
+- Claim Z
+    - Inference
+        - Claim X
+            - Outference - So What
+                - Role 2: Claim Y (Stopping Point)

@@ -1,0 +1,3 @@
+- 1\) Pat stole Leslie's prize-winning cookie recipe.
+    - Inference A
+        - 2\) Pat has always been jealous of Leslie. (Stopping Point)

@@ -1,0 +1,75 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "3": {
+   "title": "Claim Z",
+   "ideas": {
+    "1": {
+     "title": "group",
+     "attr": {
+      "contentLocked": true,
+      "group": "opposing",
+      "parentConnector": {
+       "label": "Outference - Not So"
+      }
+     },
+     "ideas": {},
+     "id": 4
+    },
+    "2": {
+     "title": "group",
+     "id": 6,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "Claim X",
+       "id": 7
+      },
+      "2": {
+       "title": "group",
+       "id": 8,
+       "attr": {
+        "contentLocked": true,
+        "group": "opposing",
+        "parentConnector": {
+         "label": "Outference - So What"
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "r2) Claim Y",
+         "id": 9,
+         "attr": {
+          "style": {
+           "background": "#eceaea"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "id": 3,
+   "attr": {
+    "position": [
+     -198.99249267578125,
+     -164.99813079833984,
+     1
+    ]
+   }
+  }
+ },
+ "links": []
+}

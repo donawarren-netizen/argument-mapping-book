@@ -1,0 +1,4 @@
+- Claim Z
+    - Inference
+        - Claim X (Stopping Point)
+        - Claim Y (Stopping Point)

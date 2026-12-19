@@ -1,0 +1,3 @@
+- Claim X
+    - Outference - Not So
+        - Role 2: Claim Y (Stopping Point)

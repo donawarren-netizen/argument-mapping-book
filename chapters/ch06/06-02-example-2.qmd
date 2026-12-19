@@ -1,0 +1,279 @@
+# 6.2 Example 2
+
+## Step 1 – Recognizing an Argument
+
+Let's consider this passage:
+
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! After all, Pat has always been jealous of Leslie. One might respond that Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for her baking abilities and Pat has always been particularly jealous of that."
+
+It looks like this passage is trying to convince us of something, so let's analyze it.
+
+## Step 2 – Analyzing the Argument
+
+This passage is trying to establish that Pat stole Leslie's prize-winning cookie recipe, and the "after all" points to why we should accept that: Pat has always been jealous of Leslie.
+
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. One might respond that Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for her baking abilities and Pat has always been particularly jealous of that."
+
+![Map with Claim 2 supporting Claim 1.](/images/ch06/Ch6_Ex2_pt1.png){#fig-6-2-pt1-1 width=362px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-2-pt1-1"}
+{{< include /outlines/ch06/Ch6_Ex2_pt1_list.md >}}
+:::
+
+We might recognize "One might respond that" as distancing language introducing an objection, and sure enough, "Pat would deal with Pat's jealousy in other ways," *does* seem to object to something somehow. But to what? And how?
+
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. **One might respond that** (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for her baking abilities and Pat has always been particularly jealous of that."
+
+![Map with Claim 2 supporting Claim 1.](/images/ch06/Ch6_Ex2_pt1.png){#fig-6-2-pt1-2 width=362px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-2-pt1-2"}
+{{< include /outlines/ch06/Ch6_Ex2_pt1_list.md >}}
+:::
+
+### So What Objections
+
+Claim 3 r2, "Pat would deal with Pat's jealousy in other ways," and Claim 2, "Pat has always been jealous of Leslie," both talk about jealousy, so they are probably related in some way.
+
+Maybe Claim 3 r2 objects to the truth of Claim 2, like this:
+
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. **One might respond that** (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for her baking abilities and Pat has always been particularly jealous of that."
+
+![Map with Claim 3 r2 as a Not So Objection to Claim 2.](/images/ch06/Ch6_Ex2_pt2.png){#fig-6-2-pt2 width=362px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. Beneath Claim 2, a red line, Outference B - Not So, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-2-pt2"}
+{{< include /outlines/ch06/Ch6_Ex2_pt2_list.md >}}
+:::
+
+Let's check. If we read down Outference B, we'd get something like "It's not true that Pat has always been jealous of Leslie because Pat would deal with Pat's jealousy in other ways." But that sounds wrong. It doesn't look like Claim 3 r2 objects to the *truth* of Claim 2.
+
+Maybe Claim 3 r2 is objecting to the *ability* of Claim 2 to support Claim 1. Such an objection doesn't assert that the targeted claim is *untrue*. It isn't a Not So Objection. Instead, it asserts that the targeted claim is *unable* to fulfill the role that it attempts to play. It points to the targeted claim and says, in effect, "So what?" so we call them "So What Objections."
+
+We'll put So What Objections to the right of the claim being challenged, like this:
+
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. **One might respond that** (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for her baking abilities and Pat has always been particularly jealous of that."
+
+![Map with Claim 3 r2 as a So What Objection to Claim 2.](/images/ch06/Ch6_Ex2_pt3.png){#fig-6-2-pt3-1 width=407px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. To the right of Claim 2, under the same Inference A bracket, a red line, Outference B - So What, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-2-pt3-1"}
+{{< include /outlines/ch06/Ch6_Ex2_pt3_list.md >}}
+:::
+
+To read that Outference B, we'd say something like "Maybe Pat has always been jealous of Leslie, but so what? Pat would deal with Pat's jealousy in other ways." We could also say, "Just because Pat has always been jealous of Leslie, it doesn't follow that Pat stole Leslie's prize-winning cookie recipe because Pat would deal with Pat's jealousy in other ways."
+
+That sounds just right. Claim 3 r2 is a So What Objection to Claim 2.
+
+### The Try It Out Test
+
+In Chapter 3, Example 2, we saw that it's easier to see that two claims (let's call them Claim X and Claim Y) work together *somehow* than it is to decide *exactly how* they work together.
+
+Does one claim support the other?
+
+![Map with Claim Y supporting Claim X.](/images/ch06/TIO1.png){#fig-6-2-tio1-1 width=102px fig-alt="Argument map: Claim X at the top, supported through an Inference by Claim Y beneath it. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-2-tio1-1"}
+{{< include /outlines/ch06/TIO1_list.md >}}
+:::
+
+Or do the two claims work together as dependent reasons?
+
+![Map with Claims X and Y as dependent reasons supporting Claim Z.](/images/ch06/TIO2.png){#fig-6-2-tio2 width=191px fig-alt="Argument map: Claim Z at the top, supported through an Inference by Claims X and Y together. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-2-tio2"}
+{{< include /outlines/ch06/TIO2_list.md >}}
+:::
+
+To address this common problem, we introduced the "Try It Out Test," which encouraged us to map the support relationship first and to read down that relationship with "because." If that sounded off, it was a good indication that the two claims were dependent reasons.
+
+This example has shown us that we can take *exactly* the same approach to objections. It's often easier to see that one claim objects to another *somehow* than it is to decide *exactly how* it objects to that claim.
+
+Does it object to the **truth** of the claim? Is it a **Not So** Objection?
+
+![Map with Claim Y as a Not So Objection to Claim X.](/images/ch06/TIO3.png){#fig-6-2-tio3-1 width=136px fig-alt="Argument map: Claim X at the top, with a red line, Outference - Not So, leading to r2) Claim Y beneath it, in a gray box. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-2-tio3-1"}
+{{< include /outlines/ch06/TIO3_list.md >}}
+:::
+
+Or does it object to the **ability** of that claim to fulfill its role? Is it a **So What** Objection?
+
+![Map with Claim Y as a So What Objection to Claim X.](/images/ch06/TIO4.png){#fig-6-2-tio4 width=212px fig-alt="Argument map: Claim Z at the top, supported through an Inference by Claim X. To the right of Claim X, under the same Inference bracket, a red line, Outference - So What, leads to r2) Claim Y, in a gray box. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-2-tio4"}
+{{< include /outlines/ch06/TIO4_list.md >}}
+:::
+
+The Try It Out Test applied to objections encourages us to map the Not So relationship first and to read down that relationship with "\... isn't true because\..." If that sounds off, it's a good indication that the claim is a So What Objection.
+
+### Supporting Reasons & Not So Objections
+
+At this point, you might have noticed that supporting reasons and Not So Objections are parallel to each other and so are mapped similarly.
+
+If Claim Y is a supporting reason for Claim X, then Claim Y gives us reason to think that Claim X is *true* and Claim Y is mapped below Claim X.
+
+![Map with Claim Y supporting Claim X.](/images/ch06/TIO1.png){#fig-6-2-tio1-2 width=102px fig-alt="Argument map: Claim X at the top, supported through an Inference by Claim Y beneath it. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-2-tio1-2"}
+{{< include /outlines/ch06/TIO1_list.md >}}
+:::
+
+If Claim Y is a Not So Objection to Claim X, then Claim Y gives us reason to think that Claim X is *untrue* and, again, Claim Y is mapped below Claim X.
+
+![Map with Claim Y as a Not So Objection to Claim X.](/images/ch06/TIO3.png){#fig-6-2-tio3-2 width=136px fig-alt="Argument map: Claim X at the top, with a red line, Outference - Not So, leading to r2) Claim Y beneath it, in a gray box. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-2-tio3-2"}
+{{< include /outlines/ch06/TIO3_list.md >}}
+:::
+
+The relationships are parallel and the maps are similar. All is as it should be.
+
+### Dependent Reasons & So What Objections
+
+But what about dependent reasons and So What Objections? Their maps are similar, too, but why?
+
+Remember how we think about adding missing premises. We add the missing premise that is presupposed by the inference. In other words, **the dependent reason that we provide shows why the stated reason is *able* to fulfill the role of supporting the conclusion**.
+
+![Map with Claim Y as a dependent reason showing why Claim X is able to support Claim Z.](/images/ch06/DRSchema.png){#fig-6-2-drschema width=319px fig-alt="Argument map: Claim Z at the top, supported through an Inference by Claim X together with Claim Y, in a dashed box: This shows why Claim X is able to support Claim Z. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-2-drschema"}
+{{< include /outlines/ch06/DRSchema_list.md >}}
+:::
+
+When we supply a So What Objection, we add **the objection that shows why the stated reason is *unable* to fulfill the role of supporting the conclusion**.
+
+![Map with Claim Y as a So What Objection showing why Claim X is unable to support Claim Z.](/images/ch06/SoWhatSchema.png){#fig-6-2-sowhatschema width=319px fig-alt="Argument map: Claim Z at the top, supported through an Inference by Claim X. To the right of Claim X, under the same Inference bracket, a red line, Outference - So What, leads to r2) Claim Y, in a gray dashed box: This shows why Claim X is unable to support Claim Z. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-2-sowhatschema"}
+{{< include /outlines/ch06/SoWhatSchema_list.md >}}
+:::
+
+The cases are parallel again, and that's why the maps are similar.
+
+### Inference Objections & So What Objections
+
+Finally, you might be asking yourself, "What about objections to *inferences*? When we evaluate an argument, we assess both the claims *and* the inferences in that argument, but so far, we've only considered objections to claims."
+
+And that's partly true, but we've considered *two kinds* of objections to claims. The Not So Objection targets the truth of the claim, but the So What Objection targets the ability of that claim to support the claim above it.
+
+Targeting the ability of a claim to support the claim above it is functionally equivalent to criticizing the inference that takes us from that claim to the claim above it, so in offering a So What Objection, we just *are* objecting to the inference, and any objection to an inference can be reframed as a So What Objection to the claim or claims at the bottom of that inference.
+
+**Inference Objections and So What Objections are the same thing.** They're just framed differently.
+
+### The Rebuttal
+
+Continuing with our argument, we notice the transition words, "But think about it." This tells us that the home team is about to retake the field.
+
+The following sentence gives us two claims, "Leslie is known for her baking abilities" (Claim 4) and "Pat has always been particularly jealous of that" (Claim 5). It's reasonable to take those claims as dependent reasons working together to show that Claim 3 r2 is untrue, giving us the following map of the argument.
+
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. One might respond that (3 r2) Pat would deal with Pat's jealousy in other ways. **But think about it.** (4) Leslie is known for her baking abilities and (5) Pat has always been particularly jealous of that."
+
+![Map with Claim 3 r2 as a So What Objection to Claim 2, and Claims 4 and 5 as a Not So rebuttal to Claim 3 r2.](/images/ch06/Ch6_Ex2_pt4.png){#fig-6-2-pt4-1 width=516px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. To the right of Claim 2, under the same Inference A bracket, a red line, Outference B - So What, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. Beneath Claim 3 r2, a red line, Outference C - Not So, leads to Claims 4 and 5 together: Leslie is known for her baking abilities; and Pat has always been particularly jealous of that. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-2-pt4-1"}
+{{< include /outlines/ch06/Ch6_Ex2_pt4_list.md >}}
+:::
+
+## Step 3 – Evaluating the Argument
+
+So, is this argument good?
+
+We might normally start by evaluating Inference A, but the visiting team has already offered an objection to that inference with Claim 3 r2, so let's take a look at that.
+
+### Evaluating So What Outferences
+
+How should we go about evaluating So What Outferences, like Outference B?
+
+Well, a So What Outference attempts to show that the claim on the left is unable to support the claim above it, so we could ask, "If a rational person believed the claim on the right (i.e., the objecting claim), how likely would that person be to think that the claim to the left fails to support the claim above it?"
+
+We could also evaluate the *inference* that would take us from the claim on the right (i.e., the objecting claim) to a sentence of the form "It's possible that \[claim to the left\] is true but \[claim above\] is false."
+
+Because this can be tricky at first, let's evaluate our So What Outference both ways.
+
+First, if a rational person believed that Pat would deal with Pat's jealousy in other ways (Claim 3 r2), how likely would that person be to think that Pat's longstanding jealousy of Leslie (Claim 2) fails to support the conviction that Pat stole Leslie's prize-winning cookie recipe (Claim 1)? Fairly likely, I think. If Pat would deal with Pat's jealousy in other ways, then Pat's jealousy is not a reason to think that Pat stole Leslie's recipe.
+
+Second, let's consider the inference that would take us from Pat would deal with Pat's jealousy in other ways (Claim 3 r2) to the sentence, "It's possible that Pat has always been jealous of Leslie (Claim 2) but did not steal Leslie's prize-winning cookie recipe (Denial of Claim 1)." Is that inference good? I think so. If a perfectly gullible but perfectly rational person (Gully) thinks that Pat would deal with Pat's jealousy in other ways, Gully would be likely to accept that it's possible that Pat has always been jealous of Leslie but did not steal Leslie's prize-winning cookie recipe.
+
+Outference B looks strong.
+
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. One might respond that (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. (4) Leslie is known for her baking abilities and (5) Pat has always been particularly jealous of that."
+
+![Evaluated map: Outference B is strong.](/images/ch06/Ch6_Ex2_Eval1.png){#fig-6-2-eval1 width=516px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. To the right of Claim 2, under the same Inference A bracket, a red line, Outference B - So What, marked Strong, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. Beneath Claim 3 r2, a red line, Outference C - Not So, leads to Claims 4 and 5 together: Leslie is known for her baking abilities; and Pat has always been particularly jealous of that. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-2-eval1"}
+{{< include /outlines/ch06/Ch6_Ex2_Eval1_list.md >}}
+:::
+
+Because Outference B is strong, if Claim 3 r2 is true then Claim 2 can't support Claim 1 and the argument is bad.
+
+But *is* Claim 3 r2 true? Well, the home team gives us reason to reject that claim, so let's evaluate Outference C.
+
+If a rational person believed Claims 4 and 5, how likely would that person be to reject Claim 3 r2? Not very likely, I'm afraid. We could accept that Leslie is known for her baking abilities (Claim 4) and that Pat has always been particularly jealous of that (Claim 5), while still thinking that Pat would deal with that jealousy in ways other than stealing a recipe (Claim 3 r2). Claims 4 and 5 fail to show that Claim 3 r2 is untrue, so Outference C is weak.
+
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. One might respond that (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. (4) Leslie is known for her baking abilities and (5) Pat has always been particularly jealous of that."
+
+![Evaluated map: Outference B is strong and Outference C is weak.](/images/ch06/Ch6_Ex2_Eval2.png){#fig-6-2-eval2-1 width=516px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. To the right of Claim 2, under the same Inference A bracket, a red line, Outference B - So What, marked Strong, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. Beneath Claim 3 r2, a red line, Outference C - Not So, marked Weak, leads to Claims 4 and 5 together: Leslie is known for her baking abilities; and Pat has always been particularly jealous of that. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-2-eval2-1"}
+{{< include /outlines/ch06/Ch6_Ex2_Eval2_list.md >}}
+:::
+
+Because the objection to Claim 3 r2 fails, unless we can find some other reason to reject it (and I'm not sure we can), this argument is bad. Claim 2 does not give us reason to accept Claim 1.
+
+## Summary of Example 2
+
+This example presented us with the following passage:
+
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! After all, Pat has always been jealous of Leslie. One might respond that Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for her baking abilities and Pat has always been particularly jealous of that."
+
+### Step 1 – Recognizing an Argument
+
+We decided that this passage does contain an argument.
+
+### Step 2 – Analyzing the Argument
+
+We identified "Pat stole Leslie's prize-winning cookie recipe" as the ultimate conclusion and noted that the next sentence gave us a reason to accept that claim.
+
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. One might respond that Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for her baking abilities and Pat has always been particularly jealous of that."
+
+![Map with Claim 2 supporting Claim 1.](/images/ch06/Ch6_Ex2_pt1.png){#fig-6-2-pt1-3 width=362px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-2-pt1-3"}
+{{< include /outlines/ch06/Ch6_Ex2_pt1_list.md >}}
+:::
+
+Noticing the distancing language in the next sentence, we saw that the following claim was an objection to Claim 2. It did not, however, deny that Claim 2 was *true*. Instead, it denied that Claim 2 was able to support Claim 1. Claim 3 r2 was a So What Objection.
+
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. **One might respond that** (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for her baking abilities and Pat has always been particularly jealous of that."
+
+![Map with Claim 3 r2 as a So What Objection to Claim 2.](/images/ch06/Ch6_Ex2_pt3.png){#fig-6-2-pt3-2 width=407px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. To the right of Claim 2, under the same Inference A bracket, a red line, Outference B - So What, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-2-pt3-2"}
+{{< include /outlines/ch06/Ch6_Ex2_pt3_list.md >}}
+:::
+
+Transition words indicated that the author was about to respond to the objection, and that response was given in the next two claims, which worked together to challenge the truth of Claim 3 r2.
+
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. One might respond that (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. (4) Leslie is known for her baking abilities and (5) Pat has always been particularly jealous of that."
+
+![Map with Claim 3 r2 as a So What Objection to Claim 2, and Claims 4 and 5 as a Not So rebuttal to Claim 3 r2.](/images/ch06/Ch6_Ex2_pt4.png){#fig-6-2-pt4-2 width=516px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. To the right of Claim 2, under the same Inference A bracket, a red line, Outference B - So What, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. Beneath Claim 3 r2, a red line, Outference C - Not So, leads to Claims 4 and 5 together: Leslie is known for her baking abilities; and Pat has always been particularly jealous of that. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-2-pt4-2"}
+{{< include /outlines/ch06/Ch6_Ex2_pt4_list.md >}}
+:::
+
+### Step 3 – Evaluating the Argument
+
+We decided that Outference B was fairly strong. If Pat would deal with Pat's jealousy in other ways, the fact that Pat has always been jealous of Leslie doesn't establish that Pat stole Leslie's recipe. Claim 3 r2 succeeds in showing that Claim 2 is unable to support Claim 1.
+
+Outference C, on the other hand, was weak. We could accept that Leslie is known for her baking abilities and that Pat has always been particularly jealous of that, while still thinking that Pat would deal with that jealousy in ways other than stealing a recipe. Claims 4 and 5 fail to show that Claim 3 r2 is false.
+
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. One might respond that (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. (4) Leslie is known for her baking abilities and (5) Pat has always been particularly jealous of that."
+
+![Evaluated map: Outference B is strong and Outference C is weak.](/images/ch06/Ch6_Ex2_Eval2.png){#fig-6-2-eval2-2 width=516px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. To the right of Claim 2, under the same Inference A bracket, a red line, Outference B - So What, marked Strong, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. Beneath Claim 3 r2, a red line, Outference C - Not So, marked Weak, leads to Claims 4 and 5 together: Leslie is known for her baking abilities; and Pat has always been particularly jealous of that. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-2-eval2-2"}
+{{< include /outlines/ch06/Ch6_Ex2_Eval2_list.md >}}
+:::
+
+Because Outference C is weak, Claim 3 r2 stands, and because Outference B is strong it shows that Claim 2 fails to establish Claim 1.
+
+This argument is bad. We haven't established that Pat stole the recipe. But, if not Pat, who?

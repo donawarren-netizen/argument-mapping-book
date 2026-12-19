@@ -1,0 +1,65 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "Claim Z",
+   "ideas": {
+    "1": {
+     "title": "group",
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "Claim X",
+       "id": 5
+      },
+      "2": {
+       "title": "group",
+       "attr": {
+        "contentLocked": true,
+        "group": "opposing",
+        "parentConnector": {
+         "label": "Outference - So What"
+        }
+       },
+       "ideas": {},
+       "id": 6
+      },
+      "3": {
+       "title": "Claim Y\n\nThis shows why Claim X is able to support Claim Z.",
+       "attr": {
+        "style": {
+         "width": 173.987
+        },
+        "styleNames": [
+         "attr_implicit_claim"
+        ]
+       },
+       "id": 7
+      }
+     },
+     "id": 4
+    }
+   },
+   "id": 3,
+   "attr": {
+    "position": [
+     -156.00006103515625,
+     -175.99242401123047,
+     1
+    ]
+   }
+  }
+ },
+ "links": []
+}

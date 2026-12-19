@@ -1,0 +1,4 @@
+- Claim Z
+    - Inference
+        - Claim X (Stopping Point)
+        - Claim Y This shows why Claim X is able to support Claim Z. (Stopping Point)

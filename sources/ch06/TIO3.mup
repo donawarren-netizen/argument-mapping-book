@@ -1,0 +1,47 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "Claim X",
+   "ideas": {
+    "1": {
+     "title": "group",
+     "attr": {
+      "contentLocked": true,
+      "group": "opposing",
+      "parentConnector": {
+       "label": "Outference - Not So"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "r2) Claim Y",
+       "id": 5,
+       "ideas": {},
+       "attr": {
+        "style": {
+         "background": "#eceaea"
+        }
+       }
+      }
+     },
+     "id": 4
+    }
+   },
+   "id": 3,
+   "attr": {
+    "position": [
+     -64.99627685546875,
+     -169.99813079833984,
+     1
+    ]
+   }
+  }
+ },
+ "links": []
+}

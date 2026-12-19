@@ -1,0 +1,5 @@
+- 1\) Pat stole Leslie's prize-winning cookie recipe.
+    - Inference A
+        - 2\) Pat has always been jealous of Leslie.
+            - Outference B - Not So
+                - Role 2: 3) Pat would deal with Pat’s jealousy in other ways. (Stopping Point)

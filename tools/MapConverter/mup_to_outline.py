@@ -26,6 +26,8 @@ entries, following the pattern established in Test_3_long_description.docx:
   reader's punctuation-verbosity setting.
   "4 r2) Leslie might..." (r2 right after the claim's number, as in the
   Chapter 6 maps) is recognized too: -> "Role 2: 4) Leslie might...".
+  So is "r2) Claim Y" with no number (Chapter 6 schema maps): -> "Role 2:
+  Claim Y".
 - Connector heading text is the connector's parentConnector.label with
   abbreviations expanded: "Inf." -> "Inference", "Outf." -> "Outference"
   (checking the longer "Not So Outf." / "So What Outf." forms first). If a
@@ -93,6 +95,9 @@ ROLE2_PATTERN = re.compile(r"\s*\(r2\)\s*", re.IGNORECASE)
 # letter, inside its ")" or "." (Chapter 6 maps, Dec 16).
 ROLE2_NUMBER_PATTERN = re.compile(r"^(\s*(?:\d+|[a-z]))\s*r2(?=[).])",
                                   re.IGNORECASE)
+# "r2) Claim Y" -- r2 with no claim number, as in the Chapter 6 schema maps
+# (Dec 19): -> "Role 2: Claim Y".
+ROLE2_LEAD_PATTERN = re.compile(r"^\s*r2[).]\s*", re.IGNORECASE)
 # Only the lowercase formatting tags an editor writes: authors also use angle
 # brackets as text, e.g. "<Max sheds moderately all year>" and "<S>" marking
 # the parts of an inference form, which must stay (Complex Dilemma, 5.7).
@@ -121,6 +126,10 @@ def clean_claim_title(title):
     if ROLE2_NUMBER_PATTERN.search(title):
         is_role2 = True
         title = ROLE2_NUMBER_PATTERN.sub(r"\1", title)
+
+    if ROLE2_LEAD_PATTERN.search(title):
+        is_role2 = True
+        title = ROLE2_LEAD_PATTERN.sub("", title)
 
     if ROLE2_PATTERN.search(title):
         is_role2 = True
