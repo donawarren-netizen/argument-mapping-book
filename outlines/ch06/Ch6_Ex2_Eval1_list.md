@@ -4,5 +4,5 @@
             - Outference B - So What \[Strong\]
                 - Role 2: 3) Pat would deal with Pat’s jealousy in other ways.
                     - Outference C - Not So
-                        - 4\) Leslie is known for her baking abilities. (Stopping Point)
+                        - 4\) Leslie is known for Leslie's baking abilities. (Stopping Point)
                         - 5\) Pat has always been particularly jealous of that. (Stopping Point)
