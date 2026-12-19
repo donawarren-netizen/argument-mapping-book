@@ -26,6 +26,8 @@ entries, following the pattern established in Test_3_long_description.docx:
   reader's punctuation-verbosity setting.
   "4 r2) Leslie might..." (r2 right after the claim's number, as in the
   Chapter 6 maps) is recognized too: -> "Role 2: 4) Leslie might...".
+  A box written in paragraphs is read as one line; a paragraph that ends
+  in a letter or digit gets a period ("Claim Y. This shows why...").
   So is "r2) Claim Y" with no number (Chapter 6 schema maps): -> "Role 2:
   Claim Y".
 - Connector heading text is the connector's parentConnector.label with
@@ -140,6 +142,10 @@ def clean_claim_title(title):
         title = title.replace("*", "")
 
     clean = title.strip()
+    # A box written in paragraphs ("Claim Y" / "This shows why..."): the
+    # paragraphs are joined with a space, so end any that ends in a letter
+    # or digit (no punctuation, bracket or quote) with a period (Dona, Dec 19; DRSchema, 6.2).
+    clean = re.sub(r"(?<=\w)[ \t]*\n\s*\n\s*", ". ", clean)
     clean = re.sub(r"\s{2,}", " ", clean)  # collapse any doubled-up spaces
     clean = re.sub(r"\s+([.,;:!?])", r"\1", clean)  # drop space before punctuation
     if is_role2:

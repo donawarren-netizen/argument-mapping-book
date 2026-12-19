@@ -4,7 +4,7 @@
 
 Let's consider this passage:
 
-> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! After all, Pat has always been jealous of Leslie. One might respond that Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for her baking abilities and Pat has always been particularly jealous of that."
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! After all, Pat has always been jealous of Leslie. One might respond that Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for Leslie's baking abilities and Pat has always been particularly jealous of that."
 
 It looks like this passage is trying to convince us of something, so let's analyze it.
 
@@ -12,7 +12,7 @@ It looks like this passage is trying to convince us of something, so let's analy
 
 This passage is trying to establish that Pat stole Leslie's prize-winning cookie recipe, and the "after all" points to why we should accept that: Pat has always been jealous of Leslie.
 
-> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. One might respond that Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for her baking abilities and Pat has always been particularly jealous of that."
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. One might respond that Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for Leslie's baking abilities and Pat has always been particularly jealous of that."
 
 ![Map with Claim 2 supporting Claim 1.](/images/ch06/Ch6_Ex2_pt1.png){#fig-6-2-pt1-1 width=362px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. A full text description is provided."}
 
@@ -22,7 +22,7 @@ This passage is trying to establish that Pat stole Leslie's prize-winning cookie
 
 We might recognize "One might respond that" as distancing language introducing an objection, and sure enough, "Pat would deal with Pat's jealousy in other ways," *does* seem to object to something somehow. But to what? And how?
 
-> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. **One might respond that** (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for her baking abilities and Pat has always been particularly jealous of that."
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. **One might respond that** (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for Leslie's baking abilities and Pat has always been particularly jealous of that."
 
 ![Map with Claim 2 supporting Claim 1.](/images/ch06/Ch6_Ex2_pt1.png){#fig-6-2-pt1-2 width=362px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. A full text description is provided."}
 
@@ -36,7 +36,7 @@ Claim 3 r2, "Pat would deal with Pat's jealousy in other ways," and Claim 2, "Pa
 
 Maybe Claim 3 r2 objects to the truth of Claim 2, like this:
 
-> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. **One might respond that** (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for her baking abilities and Pat has always been particularly jealous of that."
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. **One might respond that** (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for Leslie's baking abilities and Pat has always been particularly jealous of that."
 
 ![Map with Claim 3 r2 as a Not So Objection to Claim 2.](/images/ch06/Ch6_Ex2_pt2.png){#fig-6-2-pt2 width=362px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. Beneath Claim 2, a red line, Outference B - Not So, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. A full text description is provided."}
 
@@ -50,7 +50,7 @@ Maybe Claim 3 r2 is objecting to the *ability* of Claim 2 to support Claim 1. Su
 
 We'll put So What Objections to the right of the claim being challenged, like this:
 
-> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. **One might respond that** (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for her baking abilities and Pat has always been particularly jealous of that."
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. **One might respond that** (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for Leslie's baking abilities and Pat has always been particularly jealous of that."
 
 ![Map with Claim 3 r2 as a So What Objection to Claim 2.](/images/ch06/Ch6_Ex2_pt3.png){#fig-6-2-pt3-1 width=407px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. To the right of Claim 2, under the same Inference A bracket, a red line, Outference B - So What, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. A full text description is provided."}
 
@@ -162,11 +162,11 @@ Targeting the ability of a claim to support the claim above it is functionally e
 
 Continuing with our argument, we notice the transition words, "But think about it." This tells us that the home team is about to retake the field.
 
-The following sentence gives us two claims, "Leslie is known for her baking abilities" (Claim 4) and "Pat has always been particularly jealous of that" (Claim 5). It's reasonable to take those claims as dependent reasons working together to show that Claim 3 r2 is untrue, giving us the following map of the argument.
+The following sentence gives us two claims, "Leslie is known for Leslie's baking abilities" (Claim 4) and "Pat has always been particularly jealous of that" (Claim 5). It's reasonable to take those claims as dependent reasons working together to show that Claim 3 r2 is untrue, giving us the following map of the argument.
 
-> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. One might respond that (3 r2) Pat would deal with Pat's jealousy in other ways. **But think about it.** (4) Leslie is known for her baking abilities and (5) Pat has always been particularly jealous of that."
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. One might respond that (3 r2) Pat would deal with Pat's jealousy in other ways. **But think about it.** (4) Leslie is known for Leslie's baking abilities and (5) Pat has always been particularly jealous of that."
 
-![Map with Claim 3 r2 as a So What Objection to Claim 2, and Claims 4 and 5 as a Not So rebuttal to Claim 3 r2.](/images/ch06/Ch6_Ex2_pt4.png){#fig-6-2-pt4-1 width=516px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. To the right of Claim 2, under the same Inference A bracket, a red line, Outference B - So What, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. Beneath Claim 3 r2, a red line, Outference C - Not So, leads to Claims 4 and 5 together: Leslie is known for her baking abilities; and Pat has always been particularly jealous of that. A full text description is provided."}
+![Map with Claim 3 r2 as a So What Objection to Claim 2, and Claims 4 and 5 as a Not So rebuttal to Claim 3 r2.](/images/ch06/Ch6_Ex2_pt4.png){#fig-6-2-pt4-1 width=516px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. To the right of Claim 2, under the same Inference A bracket, a red line, Outference B - So What, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. Beneath Claim 3 r2, a red line, Outference C - Not So, leads to Claims 4 and 5 together: Leslie is known for Leslie's baking abilities; and Pat has always been particularly jealous of that. A full text description is provided."}
 
 ::: {.map-outline fig="fig-6-2-pt4-1"}
 {{< include /outlines/ch06/Ch6_Ex2_pt4_list.md >}}
@@ -194,9 +194,9 @@ Second, let's consider the inference that would take us from Pat would deal with
 
 Outference B looks strong.
 
-> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. One might respond that (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. (4) Leslie is known for her baking abilities and (5) Pat has always been particularly jealous of that."
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. One might respond that (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. (4) Leslie is known for Leslie's baking abilities and (5) Pat has always been particularly jealous of that."
 
-![Evaluated map: Outference B is strong.](/images/ch06/Ch6_Ex2_Eval1.png){#fig-6-2-eval1 width=516px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. To the right of Claim 2, under the same Inference A bracket, a red line, Outference B - So What, marked Strong, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. Beneath Claim 3 r2, a red line, Outference C - Not So, leads to Claims 4 and 5 together: Leslie is known for her baking abilities; and Pat has always been particularly jealous of that. A full text description is provided."}
+![Evaluated map: Outference B is strong.](/images/ch06/Ch6_Ex2_Eval1.png){#fig-6-2-eval1 width=516px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. To the right of Claim 2, under the same Inference A bracket, a red line, Outference B - So What, marked Strong, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. Beneath Claim 3 r2, a red line, Outference C - Not So, leads to Claims 4 and 5 together: Leslie is known for Leslie's baking abilities; and Pat has always been particularly jealous of that. A full text description is provided."}
 
 ::: {.map-outline fig="fig-6-2-eval1"}
 {{< include /outlines/ch06/Ch6_Ex2_Eval1_list.md >}}
@@ -206,11 +206,11 @@ Because Outference B is strong, if Claim 3 r2 is true then Claim 2 can't support
 
 But *is* Claim 3 r2 true? Well, the home team gives us reason to reject that claim, so let's evaluate Outference C.
 
-If a rational person believed Claims 4 and 5, how likely would that person be to reject Claim 3 r2? Not very likely, I'm afraid. We could accept that Leslie is known for her baking abilities (Claim 4) and that Pat has always been particularly jealous of that (Claim 5), while still thinking that Pat would deal with that jealousy in ways other than stealing a recipe (Claim 3 r2). Claims 4 and 5 fail to show that Claim 3 r2 is untrue, so Outference C is weak.
+If a rational person believed Claims 4 and 5, how likely would that person be to reject Claim 3 r2? Not very likely, I'm afraid. We could accept that Leslie is known for Leslie's baking abilities (Claim 4) and that Pat has always been particularly jealous of that (Claim 5), while still thinking that Pat would deal with that jealousy in ways other than stealing a recipe (Claim 3 r2). Claims 4 and 5 fail to show that Claim 3 r2 is untrue, so Outference C is weak.
 
-> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. One might respond that (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. (4) Leslie is known for her baking abilities and (5) Pat has always been particularly jealous of that."
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. One might respond that (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. (4) Leslie is known for Leslie's baking abilities and (5) Pat has always been particularly jealous of that."
 
-![Evaluated map: Outference B is strong and Outference C is weak.](/images/ch06/Ch6_Ex2_Eval2.png){#fig-6-2-eval2-1 width=516px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. To the right of Claim 2, under the same Inference A bracket, a red line, Outference B - So What, marked Strong, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. Beneath Claim 3 r2, a red line, Outference C - Not So, marked Weak, leads to Claims 4 and 5 together: Leslie is known for her baking abilities; and Pat has always been particularly jealous of that. A full text description is provided."}
+![Evaluated map: Outference B is strong and Outference C is weak.](/images/ch06/Ch6_Ex2_Eval2.png){#fig-6-2-eval2-1 width=516px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. To the right of Claim 2, under the same Inference A bracket, a red line, Outference B - So What, marked Strong, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. Beneath Claim 3 r2, a red line, Outference C - Not So, marked Weak, leads to Claims 4 and 5 together: Leslie is known for Leslie's baking abilities; and Pat has always been particularly jealous of that. A full text description is provided."}
 
 ::: {.map-outline fig="fig-6-2-eval2-1"}
 {{< include /outlines/ch06/Ch6_Ex2_Eval2_list.md >}}
@@ -222,7 +222,7 @@ Because the objection to Claim 3 r2 fails, unless we can find some other reason 
 
 This example presented us with the following passage:
 
-> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! After all, Pat has always been jealous of Leslie. One might respond that Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for her baking abilities and Pat has always been particularly jealous of that."
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! After all, Pat has always been jealous of Leslie. One might respond that Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for Leslie's baking abilities and Pat has always been particularly jealous of that."
 
 ### Step 1 – Recognizing an Argument
 
@@ -232,7 +232,7 @@ We decided that this passage does contain an argument.
 
 We identified "Pat stole Leslie's prize-winning cookie recipe" as the ultimate conclusion and noted that the next sentence gave us a reason to accept that claim.
 
-> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. One might respond that Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for her baking abilities and Pat has always been particularly jealous of that."
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. One might respond that Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for Leslie's baking abilities and Pat has always been particularly jealous of that."
 
 ![Map with Claim 2 supporting Claim 1.](/images/ch06/Ch6_Ex2_pt1.png){#fig-6-2-pt1-3 width=362px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. A full text description is provided."}
 
@@ -242,7 +242,7 @@ We identified "Pat stole Leslie's prize-winning cookie recipe" as the ultimate c
 
 Noticing the distancing language in the next sentence, we saw that the following claim was an objection to Claim 2. It did not, however, deny that Claim 2 was *true*. Instead, it denied that Claim 2 was able to support Claim 1. Claim 3 r2 was a So What Objection.
 
-> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. **One might respond that** (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for her baking abilities and Pat has always been particularly jealous of that."
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. **One might respond that** (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. Leslie is known for Leslie's baking abilities and Pat has always been particularly jealous of that."
 
 ![Map with Claim 3 r2 as a So What Objection to Claim 2.](/images/ch06/Ch6_Ex2_pt3.png){#fig-6-2-pt3-2 width=407px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. To the right of Claim 2, under the same Inference A bracket, a red line, Outference B - So What, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. A full text description is provided."}
 
@@ -252,9 +252,9 @@ Noticing the distancing language in the next sentence, we saw that the following
 
 Transition words indicated that the author was about to respond to the objection, and that response was given in the next two claims, which worked together to challenge the truth of Claim 3 r2.
 
-> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. One might respond that (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. (4) Leslie is known for her baking abilities and (5) Pat has always been particularly jealous of that."
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. One might respond that (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. (4) Leslie is known for Leslie's baking abilities and (5) Pat has always been particularly jealous of that."
 
-![Map with Claim 3 r2 as a So What Objection to Claim 2, and Claims 4 and 5 as a Not So rebuttal to Claim 3 r2.](/images/ch06/Ch6_Ex2_pt4.png){#fig-6-2-pt4-2 width=516px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. To the right of Claim 2, under the same Inference A bracket, a red line, Outference B - So What, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. Beneath Claim 3 r2, a red line, Outference C - Not So, leads to Claims 4 and 5 together: Leslie is known for her baking abilities; and Pat has always been particularly jealous of that. A full text description is provided."}
+![Map with Claim 3 r2 as a So What Objection to Claim 2, and Claims 4 and 5 as a Not So rebuttal to Claim 3 r2.](/images/ch06/Ch6_Ex2_pt4.png){#fig-6-2-pt4-2 width=516px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. To the right of Claim 2, under the same Inference A bracket, a red line, Outference B - So What, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. Beneath Claim 3 r2, a red line, Outference C - Not So, leads to Claims 4 and 5 together: Leslie is known for Leslie's baking abilities; and Pat has always been particularly jealous of that. A full text description is provided."}
 
 ::: {.map-outline fig="fig-6-2-pt4-2"}
 {{< include /outlines/ch06/Ch6_Ex2_pt4_list.md >}}
@@ -264,11 +264,11 @@ Transition words indicated that the author was about to respond to the objection
 
 We decided that Outference B was fairly strong. If Pat would deal with Pat's jealousy in other ways, the fact that Pat has always been jealous of Leslie doesn't establish that Pat stole Leslie's recipe. Claim 3 r2 succeeds in showing that Claim 2 is unable to support Claim 1.
 
-Outference C, on the other hand, was weak. We could accept that Leslie is known for her baking abilities and that Pat has always been particularly jealous of that, while still thinking that Pat would deal with that jealousy in ways other than stealing a recipe. Claims 4 and 5 fail to show that Claim 3 r2 is false.
+Outference C, on the other hand, was weak. We could accept that Leslie is known for Leslie's baking abilities and that Pat has always been particularly jealous of that, while still thinking that Pat would deal with that jealousy in ways other than stealing a recipe. Claims 4 and 5 fail to show that Claim 3 r2 is false.
 
-> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. One might respond that (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. (4) Leslie is known for her baking abilities and (5) Pat has always been particularly jealous of that."
+> "Who stole Leslie's prize-winning cookie recipe? Obviously, Pat! \[(1) Pat stole Leslie's prize-winning cookie recipe.\] After all, (2) Pat has always been jealous of Leslie. One might respond that (3 r2) Pat would deal with Pat's jealousy in other ways. But think about it. (4) Leslie is known for Leslie's baking abilities and (5) Pat has always been particularly jealous of that."
 
-![Evaluated map: Outference B is strong and Outference C is weak.](/images/ch06/Ch6_Ex2_Eval2.png){#fig-6-2-eval2-2 width=516px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. To the right of Claim 2, under the same Inference A bracket, a red line, Outference B - So What, marked Strong, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. Beneath Claim 3 r2, a red line, Outference C - Not So, marked Weak, leads to Claims 4 and 5 together: Leslie is known for her baking abilities; and Pat has always been particularly jealous of that. A full text description is provided."}
+![Evaluated map: Outference B is strong and Outference C is weak.](/images/ch06/Ch6_Ex2_Eval2.png){#fig-6-2-eval2-2 width=516px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. To the right of Claim 2, under the same Inference A bracket, a red line, Outference B - So What, marked Strong, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. Beneath Claim 3 r2, a red line, Outference C - Not So, marked Weak, leads to Claims 4 and 5 together: Leslie is known for Leslie's baking abilities; and Pat has always been particularly jealous of that. A full text description is provided."}
 
 ::: {.map-outline fig="fig-6-2-eval2-2"}
 {{< include /outlines/ch06/Ch6_Ex2_Eval2_list.md >}}
