@@ -1,0 +1,8 @@
+- 1\) Ali stole Leslie's prize-winning cookie recipe.
+    - Inference A \[Weak\]
+        - 2\) Ali has always wanted Leslie's recipe. (Stopping Point)
+        - 3\) Ali had the opportunity to secretly access Leslie’s recipe box during the holiday party.
+            - Outference B - Not So
+                - Role 2: 4) Ali came to the party with Jordan.
+                    - Outference C - So What \[Strong\]
+                        - 5\) Jordan wasn't with Ali every minute. \[We'll grant this.\] (Stopping Point)

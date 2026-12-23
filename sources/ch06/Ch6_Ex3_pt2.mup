@@ -1,0 +1,90 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "1) Ali stole Leslie's prize-winning cookie recipe.",
+   "attr": {
+    "style": {
+     "width": 306.97
+    },
+    "position": [
+     -102.99819946289062,
+     -254.00000762939453,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2) Ali has always wanted Leslie's recipe.",
+       "id": 5
+      },
+      "2": {
+       "title": "3) Ali had the opportunity to secretly access Leslie’s recipe box during the holiday party.",
+       "attr": {
+        "style": {
+         "width": 199.962
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "group",
+         "attr": {
+          "contentLocked": true,
+          "group": "opposing",
+          "parentConnector": {
+           "label": "Outference B - Not So"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "4 r2) Ali came to the party with Jordan.",
+           "attr": {
+            "style": {
+             "background": "#eceaea",
+             "width": 239.991
+            }
+           },
+           "id": 8
+          },
+          "2": {
+           "title": "group",
+           "attr": {
+            "contentLocked": true,
+            "group": "opposing",
+            "parentConnector": {
+             "label": "Outference C - So What"
+            }
+           },
+           "ideas": {},
+           "id": 9
+          }
+         },
+         "id": 7
+        }
+       },
+       "id": 6
+      }
+     },
+     "id": 4
+    }
+   },
+   "id": 3
+  }
+ },
+ "links": []
+}

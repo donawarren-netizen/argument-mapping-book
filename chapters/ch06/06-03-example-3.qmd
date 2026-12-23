@@ -1,0 +1,183 @@
+# 6.3 Example 3
+
+## Step 1 – Recognizing an Argument
+
+Let's consider this passage:
+
+> "If Pat didn't steal Leslie's prize-winning cookie recipe, who did? Ali, that's who. Ali has always wanted Leslie's recipe and Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Someone could deny that Ali was able to secretly access the recipe box by noting that Ali came to the party with Jordan, and that's true, but Jordan wasn't with Ali every minute."
+
+This passage is trying to convince us of something, so let's analyze it.
+
+## Step 2 – Analyzing the Argument
+
+The ultimate conclusion of this argument is that Ali stole Leslie's prize-winning cookie recipe, and the following sentence gives us two dependent reasons in support of that conclusion.
+
+> "If Pat didn't steal Leslie's prize-winning cookie recipe, who did? Ali, that's who. \[(1) Ali stole Leslie's prize-winning cookie recipe.\] (2) Ali has always wanted Leslie's recipe and (3) Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Someone could deny that Ali was able to secretly access the recipe box by noting that Ali came to the party with Jordan, and that's true, but Jordan wasn't with Ali every minute."
+
+![Map with Claims 2 and 3 as dependent reasons supporting Claim 1.](/images/ch06/Ch6_Ex3_pt1.png){#fig-6-3-pt1-1 width=453px fig-alt="Argument map concluding: 1) Ali stole Leslie's prize-winning cookie recipe, supported through Inference A by Claims 2 and 3 together: Ali has always wanted Leslie's recipe; and Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-3-pt1-1"}
+{{< include /outlines/ch06/Ch6_Ex3_pt1_list.md >}}
+:::
+
+The distancing language, "someone could deny that," tells us both that an objection is coming and what the objection is about to do. The claim "Ali came to the party with Jordan" is being offered as a reason to think that "Ali had the opportunity to secretly access Leslie's recipe box during the holiday party" is untrue.
+
+> "If Pat didn't steal Leslie's prize-winning cookie recipe, who did? Ali, that's who. \[(1) Ali stole Leslie's prize-winning cookie recipe.\] (2) Ali has always wanted Leslie's recipe and (3) Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. **Someone could deny that Ali was able to secretly access the recipe box** by noting that (4 r2) Ali came to the party with Jordan, and that's true, but Jordan wasn't with Ali every minute."
+
+![Map with Claim 4 r2 as a Not So Objection to Claim 3.](/images/ch06/Ch6_Ex3_pt2.png){#fig-6-3-pt2 width=473px fig-alt="Argument map concluding: 1) Ali stole Leslie's prize-winning cookie recipe, supported through Inference A by Claims 2 and 3 together: Ali has always wanted Leslie's recipe; and Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Beneath Claim 3, a red line, Outference B - Not So, leads to Claim 4 r2, in a gray box: Ali came to the party with Jordan. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-3-pt2"}
+{{< include /outlines/ch06/Ch6_Ex3_pt2_list.md >}}
+:::
+
+Finally, the author responds that Jordan wasn't with Ali every minute.
+
+> "If Pat didn't steal Leslie's prize-winning cookie recipe, who did? Ali, that's who. \[(1) Ali stole Leslie's prize-winning cookie recipe.\] (2) Ali has always wanted Leslie's recipe and (3) Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Someone could deny that Ali was able to secretly access the recipe box by noting that (4 r2) Ali came to the party with Jordan, and that's true, but (5) Jordan wasn't with Ali every minute."
+
+The author doesn't take "Jordan wasn't with Ali every minute" to show that "Ali came to the party with Jordan" is *untrue*. (In fact, the author explicitly acknowledges that "Ali came to the party with Jordan" *is* true.) Instead, the author is taking "Jordan wasn't with Ali every minute" as a reason to think it doesn't *matter* that Ali came to the party with Jordan. The author is giving a So What Objection.
+
+> "If Pat didn't steal Leslie's prize-winning cookie recipe, who did? Ali, that's who. \[(1) Ali stole Leslie's prize-winning cookie recipe.\] (2) Ali has always wanted Leslie's recipe and (3) Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Someone could deny that Ali was able to secretly access the recipe box by noting that (4 r2) Ali came to the party with Jordan, and that's true, but (5) Jordan wasn't with Ali every minute."
+
+![Map with Claim 4 r2 as a Not So Objection to Claim 3, and Claim 5 as a So What Objection to Claim 4 r2.](/images/ch06/Ch6_Ex3_pt3.png){#fig-6-3-pt3-1 width=529px fig-alt="Argument map concluding: 1) Ali stole Leslie's prize-winning cookie recipe, supported through Inference A by Claims 2 and 3 together: Ali has always wanted Leslie's recipe; and Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Beneath Claim 3, a red line, Outference B - Not So, leads to Claim 4 r2, in a gray box: Ali came to the party with Jordan. To the right of Claim 4 r2, under the same Outference B bracket, a red line, Outference C - So What, leads to Claim 5: Jordan wasn't with Ali every minute. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-3-pt3-1"}
+{{< include /outlines/ch06/Ch6_Ex3_pt3_list.md >}}
+:::
+
+### So What Objections to Supporting Reasons and to Not So Objections
+
+In the previous example, we saw a **So What Objection to a supporting reason**. Here's the relevant portion of that map.
+
+![From Example 2: Claim 3 r2 as a So What Objection to a supporting reason, Claim 2.](/images/ch06/Ch6_Ex2_pt3.png){#fig-6-3-ex2-pt3 width=407px fig-alt="Argument map concluding: 1) Pat stole Leslie's prize-winning cookie recipe, supported through Inference A by Claim 2: Pat has always been jealous of Leslie. To the right of Claim 2, under the same Inference A bracket, a red line, Outference B - So What, leads to Claim 3 r2, in a gray box: Pat would deal with Pat's jealousy in other ways. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-3-ex2-pt3"}
+{{< include /outlines/ch06/Ch6_Ex2_pt3_list.md >}}
+:::
+
+In this example, we see a **So What Objection to a Not So Objection**. Here's the relevant portion of this map.
+
+![From Example 3: Claim 5 as a So What Objection to a Not So Objection, Claim 4 r2.](/images/ch06/Ch6_Ex3_partial.png){#fig-6-3-partial width=407px fig-alt="Part of an argument map: Claim 3 at the top: Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Beneath Claim 3, a red line, Outference B - Not So, leads to Claim 4 r2, in a gray box: Ali came to the party with Jordan. To the right of Claim 4 r2, under the same Outference B bracket, a red line, Outference C - So What, leads to Claim 5: Jordan wasn't with Ali every minute. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-3-partial"}
+{{< include /outlines/ch06/Ch6_Ex3_partial_list.md >}}
+:::
+
+We needn't let this faze us, but **in both cases, the So What Objection attempts to show that the claim on its left is unable to do the work in the argument that it's supposed to do**. It's just that the work is different.
+
+If the So What Objection targets a supporting reason, it attempts to show that the reason is unable to establish that the claim above it is true.
+
+If the So What Objection targets a Not So Objection, it attempts to show that the Not So Objection is unable to establish that the claim above it is false.
+
+In both cases, the So What Objection targets a claim and says, in effect, "You might be true, but it doesn't matter."
+
+## Step 3 – Evaluating the Argument
+
+So, is this argument good?
+
+> "If Pat didn't steal Leslie's prize-winning cookie recipe, who did? Ali, that's who. \[(1) Ali stole Leslie's prize-winning cookie recipe.\] (2) Ali has always wanted Leslie's recipe and (3) Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Someone could deny that Ali was able to secretly access the recipe box by noting that (4 r2) Ali came to the party with Jordan, and that's true, but (5) Jordan wasn't with Ali every minute."
+
+![Map with Claim 4 r2 as a Not So Objection to Claim 3, and Claim 5 as a So What Objection to Claim 4 r2.](/images/ch06/Ch6_Ex3_pt3.png){#fig-6-3-pt3-2 width=529px fig-alt="Argument map concluding: 1) Ali stole Leslie's prize-winning cookie recipe, supported through Inference A by Claims 2 and 3 together: Ali has always wanted Leslie's recipe; and Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Beneath Claim 3, a red line, Outference B - Not So, leads to Claim 4 r2, in a gray box: Ali came to the party with Jordan. To the right of Claim 4 r2, under the same Outference B bracket, a red line, Outference C - So What, leads to Claim 5: Jordan wasn't with Ali every minute. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-3-pt3-2"}
+{{< include /outlines/ch06/Ch6_Ex3_pt3_list.md >}}
+:::
+
+Let's start by evaluating Outference C.
+
+### Evaluating So What Outferences to Not So Outferences
+
+How should we go about evaluating So What Outferences to Not So Outferences, like Outference C?
+
+Well, a So What Outference attempts to show that the claim to its left is unable to fulfill its role. In this case, that role is objecting to the claim above it. This means we can evaluate the So What Outference by asking, "If a rational person believed the claim on the right (i.e., the objecting claim), how likely would that person be to think that the claim to the left fails to object to the claim above it?"
+
+We could also evaluate the *inference* that would take us from the claim on the right (i.e., the objecting claim) to a sentence of the form "It's possible that \[claim to the left\] is true and \[claim above\] is *also* true."
+
+As before, because this can be tricky at first, let's evaluate the So What Outference both ways.
+
+First, if a rational person believed that Jordan wasn't with Ali every minute (Claim 5), how likely would that person be to think that Ali's coming to the party with Jordan (Claim 4 r2) *fails to disprove* the claim that Ali had the opportunity to secretly access Leslie's recipe box during the party (Claim 3)? Fairly likely, I think. If Jordan wasn't always with Ali, then the fact that Ali came to the party with Jordan doesn't give us reason to doubt that Ali had the opportunity to secretly access the recipe box.
+
+Second, let's consider the inference that would take us from "Jordan wasn't with Ali every minute" (Claim 5), to "It's possible that Ali came to the party with Jordan (Claim 4 r2), and still had the opportunity to secretly access Leslie's recipe box (Claim 3)." Is that inference good? Absolutely. If someone thinks that Jordan wasn't with Ali every minute, then they'd probably accept that Ali could have come to the party with Jordan and still had a chance to access the recipe box.
+
+Outference C looks strong.
+
+Furthermore, Claim 5 looks good too. I think we can grant it.
+
+> "If Pat didn't steal Leslie's prize-winning cookie recipe, who did? Ali, that's who. \[(1) Ali stole Leslie's prize-winning cookie recipe.\] (2) Ali has always wanted Leslie's recipe and (3) Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Someone could deny that Ali was able to secretly access the recipe box by noting that (4 r2) Ali came to the party with Jordan, and that's true, but (5) Jordan wasn't with Ali every minute."
+
+![Evaluated map: Outference C is strong and Claim 5 is granted.](/images/ch06/Ch6_Ex3_Eval_pt1.png){#fig-6-3-eval1-1 width=529px fig-alt="Argument map concluding: 1) Ali stole Leslie's prize-winning cookie recipe, supported through Inference A by Claims 2 and 3 together: Ali has always wanted Leslie's recipe; and Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Beneath Claim 3, a red line, Outference B - Not So, leads to Claim 4 r2, in a gray box: Ali came to the party with Jordan. To the right of Claim 4 r2, under the same Outference B bracket, a red line, Outference C - So What, marked Strong, leads to Claim 5: Jordan wasn't with Ali every minute, marked We'll grant this. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-3-eval1-1"}
+{{< include /outlines/ch06/Ch6_Ex3_Eval_pt1_list.md >}}
+:::
+
+What does this tell us about the argument as a whole? It tells us that the Home Team has successfully defeated the Visiting Team's attempt to undermine Claim 3. In other words, it tells us that the Visiting Team has failed to show that the argument is bad. And that, of course, is *not* the same as telling us that the argument is *good*. To make that decision, we need to evaluate the Home Team's argument ourselves.
+
+Let's start at the top, with Inference A. If Gully, our perfectly gullible, perfectly rational friend, believes that Ali has always wanted Leslie's recipe (Claim 2) and believes that Ali had the opportunity to secretly access Leslie's recipe box during the holiday party (Claim 3), how likely will Gully be to conclude that Ali stole Leslie's prize-winning cookie recipe (Claim 1)? Not very likely. The most Claims 2 and 3 establish is that Ali had the motive and opportunity to steal the recipe. Presumably others had the motive and opportunity, too. Motive and opportunity isn't enough to establish that Ali committed the recipe theft.
+
+This is enough to establish that the argument fails as a whole. Unlike in most sports, the Home Team and the Visiting Team can both lose.
+
+> "If Pat didn't steal Leslie's prize-winning cookie recipe, who did? Ali, that's who. \[(1) Ali stole Leslie's prize-winning cookie recipe.\] (2) Ali has always wanted Leslie's recipe and (3) Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Someone could deny that Ali was able to secretly access the recipe box by noting that (4 r2) Ali came to the party with Jordan, and that's true, but (5) Jordan wasn't with Ali every minute."
+
+![Evaluated map: Inference A is weak, Outference C is strong, and Claim 5 is granted.](/images/ch06/Ch6_Ex3_Eval_pt2.png){#fig-6-3-eval2-1 width=529px fig-alt="Argument map concluding: 1) Ali stole Leslie's prize-winning cookie recipe, supported through Inference A, marked Weak, by Claims 2 and 3 together: Ali has always wanted Leslie's recipe; and Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Beneath Claim 3, a red line, Outference B - Not So, leads to Claim 4 r2, in a gray box: Ali came to the party with Jordan. To the right of Claim 4 r2, under the same Outference B bracket, a red line, Outference C - So What, marked Strong, leads to Claim 5: Jordan wasn't with Ali every minute, marked We'll grant this. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-3-eval2-1"}
+{{< include /outlines/ch06/Ch6_Ex3_Eval_pt2_list.md >}}
+:::
+
+## Summary of Example 3
+
+In this example, we saw the following passage:
+
+> "If Pat didn't steal Leslie's prize-winning cookie recipe, who did? Ali, that's who. Ali has always wanted Leslie's recipe and Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Someone could deny that Ali was able to secretly access the recipe box by noting that Ali came to the party with Jordan, and that's true, but Jordan wasn't with Ali every minute."
+
+### Step 1 – Recognizing an Argument
+
+We decided that this passage does contain an argument.
+
+### Step 2 – Analyzing the Argument
+
+We identified "Ali stole Leslie's prize-winning cookie recipe" as the ultimate conclusion and noted that the following sentence gave us dependent reasons to accept that claim.
+
+> "If Pat didn't steal Leslie's prize-winning cookie recipe, who did? Ali, that's who. \[(1) Ali stole Leslie's prize-winning cookie recipe.\] (2) Ali has always wanted Leslie's recipe and (3) Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Someone could deny that Ali was able to secretly access the recipe box by noting that Ali came to the party with Jordan, and that's true, but Jordan wasn't with Ali every minute."
+
+![Map with Claims 2 and 3 as dependent reasons supporting Claim 1.](/images/ch06/Ch6_Ex3_pt1.png){#fig-6-3-pt1-2 width=453px fig-alt="Argument map concluding: 1) Ali stole Leslie's prize-winning cookie recipe, supported through Inference A by Claims 2 and 3 together: Ali has always wanted Leslie's recipe; and Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-3-pt1-2"}
+{{< include /outlines/ch06/Ch6_Ex3_pt1_list.md >}}
+:::
+
+The author anticipates the objection that Ali came to the party with Jordan and so didn't have the opportunity to secretly access the recipe box, but then notes that this objection fails not because it's false but because it's unable to establish that Ali lacked access.
+
+> "If Pat didn't steal Leslie's prize-winning cookie recipe, who did? Ali, that's who. \[(1) Ali stole Leslie's prize-winning cookie recipe.\] (2) Ali has always wanted Leslie's recipe and (3) Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Someone could deny that Ali was able to secretly access the recipe box by noting that (4 r2) Ali came to the party with Jordan, and that's true, but (5) Jordan wasn't with Ali every minute."
+
+![Map with Claim 4 r2 as a Not So Objection to Claim 3, and Claim 5 as a So What Objection to Claim 4 r2.](/images/ch06/Ch6_Ex3_pt3.png){#fig-6-3-pt3-3 width=529px fig-alt="Argument map concluding: 1) Ali stole Leslie's prize-winning cookie recipe, supported through Inference A by Claims 2 and 3 together: Ali has always wanted Leslie's recipe; and Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Beneath Claim 3, a red line, Outference B - Not So, leads to Claim 4 r2, in a gray box: Ali came to the party with Jordan. To the right of Claim 4 r2, under the same Outference B bracket, a red line, Outference C - So What, leads to Claim 5: Jordan wasn't with Ali every minute. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-3-pt3-3"}
+{{< include /outlines/ch06/Ch6_Ex3_pt3_list.md >}}
+:::
+
+### Step 3 – Evaluating the Argument
+
+We began our evaluation of this argument by looking at Outference C and we decided that this outference was strong. If a rational person believed that Jordan wasn't with Ali every minute (Claim 5), that person would be very likely to think that Ali's coming to the party with Jordan (Claim 4 r2) *fails to disprove* that Ali had the opportunity to secretly access Leslie's recipe box during the party (Claim 3).
+
+We then decided that Claim 5 was a reasonable assertion to grant, and this showed us that the Home Team successfully defeated the Visiting Team's attempt to undermine Claim 3.
+
+> "If Pat didn't steal Leslie's prize-winning cookie recipe, who did? Ali, that's who. \[(1) Ali stole Leslie's prize-winning cookie recipe.\] (2) Ali has always wanted Leslie's recipe and (3) Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Someone could deny that Ali was able to secretly access the recipe box by noting that (4 r2) Ali came to the party with Jordan, and that's true, but (5) Jordan wasn't with Ali every minute."
+
+![Evaluated map: Outference C is strong and Claim 5 is granted.](/images/ch06/Ch6_Ex3_Eval_pt1.png){#fig-6-3-eval1-2 width=529px fig-alt="Argument map concluding: 1) Ali stole Leslie's prize-winning cookie recipe, supported through Inference A by Claims 2 and 3 together: Ali has always wanted Leslie's recipe; and Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Beneath Claim 3, a red line, Outference B - Not So, leads to Claim 4 r2, in a gray box: Ali came to the party with Jordan. To the right of Claim 4 r2, under the same Outference B bracket, a red line, Outference C - So What, marked Strong, leads to Claim 5: Jordan wasn't with Ali every minute, marked We'll grant this. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-3-eval1-2"}
+{{< include /outlines/ch06/Ch6_Ex3_Eval_pt1_list.md >}}
+:::
+
+All this, of course, only told us that the Visiting Team failed to show that the argument was bad. That's not the same as showing that the argument is good, so we evaluated the argument ourselves, starting at the top with Inference A. We saw a problem with that inference right away. Claims 2 and 3 fail to establish that Claim 1 is true and so the argument fails as a whole.
+
+> "If Pat didn't steal Leslie's prize-winning cookie recipe, who did? Ali, that's who. \[(1) Ali stole Leslie's prize-winning cookie recipe.\] (2) Ali has always wanted Leslie's recipe and (3) Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Someone could deny that Ali was able to secretly access the recipe box by noting that (4 r2) Ali came to the party with Jordan, and that's true, but (5) Jordan wasn't with Ali every minute."
+
+![Evaluated map: Inference A is weak, Outference C is strong, and Claim 5 is granted.](/images/ch06/Ch6_Ex3_Eval_pt2.png){#fig-6-3-eval2-2 width=529px fig-alt="Argument map concluding: 1) Ali stole Leslie's prize-winning cookie recipe, supported through Inference A, marked Weak, by Claims 2 and 3 together: Ali has always wanted Leslie's recipe; and Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Beneath Claim 3, a red line, Outference B - Not So, leads to Claim 4 r2, in a gray box: Ali came to the party with Jordan. To the right of Claim 4 r2, under the same Outference B bracket, a red line, Outference C - So What, marked Strong, leads to Claim 5: Jordan wasn't with Ali every minute, marked We'll grant this. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-3-eval2-2"}
+{{< include /outlines/ch06/Ch6_Ex3_Eval_pt2_list.md >}}
+:::
+
+This argument is bad. We haven't established that Ali stole the recipe. But again, if not Ali, then who?

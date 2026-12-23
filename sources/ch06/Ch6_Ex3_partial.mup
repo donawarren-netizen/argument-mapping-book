@@ -1,0 +1,66 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "3) Ali had the opportunity to secretly access Leslie’s recipe box during the holiday party.",
+   "attr": {
+    "style": {
+     "width": 199.962
+    },
+    "position": [
+     -322.9981994628906,
+     -389.99434661865234,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "attr": {
+      "contentLocked": true,
+      "group": "opposing",
+      "parentConnector": {
+       "label": "Outference B - Not So"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "4 r2) Ali came to the party with Jordan.",
+       "attr": {
+        "style": {
+         "background": "#eceaea"
+        }
+       },
+       "id": 5
+      },
+      "2": {
+       "title": "group",
+       "attr": {
+        "contentLocked": true,
+        "group": "opposing",
+        "parentConnector": {
+         "label": "Outference C - So What"
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "5) Jordan wasn't with Ali every minute.",
+         "id": 7
+        }
+       },
+       "id": 6
+      }
+     },
+     "id": 4
+    }
+   },
+   "id": 3
+  }
+ },
+ "links": []
+}

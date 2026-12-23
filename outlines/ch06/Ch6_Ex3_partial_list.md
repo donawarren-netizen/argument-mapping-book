@@ -1,0 +1,5 @@
+- 3\) Ali had the opportunity to secretly access Leslie’s recipe box during the holiday party.
+    - Outference B - Not So
+        - Role 2: 4) Ali came to the party with Jordan.
+            - Outference C - So What
+                - 5\) Jordan wasn't with Ali every minute. (Stopping Point)

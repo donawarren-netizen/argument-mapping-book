@@ -79,6 +79,7 @@ book:
         - chapters/ch06/06-00-introduction.qmd
         - chapters/ch06/06-01-example-1.qmd
         - chapters/ch06/06-02-example-2.qmd
+        - chapters/ch06/06-03-example-3.qmd
 
 lang: en
 license: "CC BY-NC-SA"

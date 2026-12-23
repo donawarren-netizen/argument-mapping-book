@@ -1,0 +1,4 @@
+- 1\) Ali stole Leslie's prize-winning cookie recipe.
+    - Inference A
+        - 2\) Ali has always wanted Leslie's recipe. (Stopping Point)
+        - 3\) Ali had the opportunity to secretly access Leslie’s recipe box during the holiday party. (Stopping Point)
