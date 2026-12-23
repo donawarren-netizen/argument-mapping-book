@@ -110,11 +110,11 @@ Furthermore, Claim 5 looks good too. I think we can grant it.
 {{< include /outlines/ch06/Ch6_Ex3_Eval_pt1_list.md >}}
 :::
 
-What does this tell us about the argument as a whole? It tells us that the Home Team has successfully defeated the Visiting Team's attempt to undermine Claim 3. In other words, it tells us that the Visiting Team has failed to show that the argument is bad. And that, of course, is *not* the same as telling us that the argument is *good*. To make that decision, we need to evaluate the Home Team's argument ourselves.
+What does this tell us about the argument as a whole? It tells us that the home team has successfully defeated the visiting team's attempt to undermine Claim 3. In other words, it tells us that the visiting team has failed to show that the argument is bad. And that, of course, is *not* the same as telling us that the argument is *good*. To make that decision, we need to evaluate the home team's argument ourselves.
 
 Let's start at the top, with Inference A. If Gully, our perfectly gullible, perfectly rational friend, believes that Ali has always wanted Leslie's recipe (Claim 2) and believes that Ali had the opportunity to secretly access Leslie's recipe box during the holiday party (Claim 3), how likely will Gully be to conclude that Ali stole Leslie's prize-winning cookie recipe (Claim 1)? Not very likely. The most Claims 2 and 3 establish is that Ali had the motive and opportunity to steal the recipe. Presumably others had the motive and opportunity, too. Motive and opportunity isn't enough to establish that Ali committed the recipe theft.
 
-This is enough to establish that the argument fails as a whole. Unlike in most sports, the Home Team and the Visiting Team can both lose.
+This is enough to establish that the argument fails as a whole. Unlike in most sports, the home team and the visiting team can both lose.
 
 > "If Pat didn't steal Leslie's prize-winning cookie recipe, who did? Ali, that's who. \[(1) Ali stole Leslie's prize-winning cookie recipe.\] (2) Ali has always wanted Leslie's recipe and (3) Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Someone could deny that Ali was able to secretly access the recipe box by noting that (4 r2) Ali came to the party with Jordan, and that's true, but (5) Jordan wasn't with Ali every minute."
 
@@ -160,7 +160,7 @@ The author anticipates the objection that Ali came to the party with Jordan and 
 
 We began our evaluation of this argument by looking at Outference C and we decided that this outference was strong. If a rational person believed that Jordan wasn't with Ali every minute (Claim 5), that person would be very likely to think that Ali's coming to the party with Jordan (Claim 4 r2) *fails to disprove* that Ali had the opportunity to secretly access Leslie's recipe box during the party (Claim 3).
 
-We then decided that Claim 5 was a reasonable assertion to grant, and this showed us that the Home Team successfully defeated the Visiting Team's attempt to undermine Claim 3.
+We then decided that Claim 5 was a reasonable assertion to grant, and this showed us that the home team successfully defeated the visiting team's attempt to undermine Claim 3.
 
 > "If Pat didn't steal Leslie's prize-winning cookie recipe, who did? Ali, that's who. \[(1) Ali stole Leslie's prize-winning cookie recipe.\] (2) Ali has always wanted Leslie's recipe and (3) Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Someone could deny that Ali was able to secretly access the recipe box by noting that (4 r2) Ali came to the party with Jordan, and that's true, but (5) Jordan wasn't with Ali every minute."
 
@@ -170,7 +170,7 @@ We then decided that Claim 5 was a reasonable assertion to grant, and this showe
 {{< include /outlines/ch06/Ch6_Ex3_Eval_pt1_list.md >}}
 :::
 
-All this, of course, only told us that the Visiting Team failed to show that the argument was bad. That's not the same as showing that the argument is good, so we evaluated the argument ourselves, starting at the top with Inference A. We saw a problem with that inference right away. Claims 2 and 3 fail to establish that Claim 1 is true and so the argument fails as a whole.
+All this, of course, only told us that the visiting team failed to show that the argument was bad. That's not the same as showing that the argument is good, so we evaluated the argument ourselves, starting at the top with Inference A. We saw a problem with that inference right away. Claims 2 and 3 fail to establish that Claim 1 is true and so the argument fails as a whole.
 
 > "If Pat didn't steal Leslie's prize-winning cookie recipe, who did? Ali, that's who. \[(1) Ali stole Leslie's prize-winning cookie recipe.\] (2) Ali has always wanted Leslie's recipe and (3) Ali had the opportunity to secretly access Leslie's recipe box during the holiday party. Someone could deny that Ali was able to secretly access the recipe box by noting that (4 r2) Ali came to the party with Jordan, and that's true, but (5) Jordan wasn't with Ali every minute."
 

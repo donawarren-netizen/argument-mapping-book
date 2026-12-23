@@ -65,3 +65,5 @@
 - Saved Dona's 6 new .mup and 6 PDFs in sources/ch06/.
 - Mentions "the previous example" (6.2).
 - Checks: render with no warnings; fix-duplicate-ids 0 warnings; axe 0 violations light/dark, desktop/phone; no sideways scrolling; maps read fine in dark mode; Word file has 6.3 after 6.2, Figures 1–12, and the Chapter 6 appendix has Section 6.3, Figures 1–12.
+- Dona (Dec 23): "home team"/"visiting team" lowercase here too, as in 6.0–6.2 (changed); "false" and "Fairly likely"/"very likely" left as in Word. All flagged points answered; section approved.
+- Checks after Dona's change: render with no warnings; fix-duplicate-ids 0 warnings; axe 0 violations light/dark, desktop/phone; no sideways scrolling.
