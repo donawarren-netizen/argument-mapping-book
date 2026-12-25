@@ -1,0 +1,58 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "1) Blake stole Leslie's prize-winning cookie recipe.",
+   "attr": {
+    "style": {
+     "width": 323.352
+    },
+    "position": [
+     -177.0001220703125,
+     -210.99243927001953,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2) Leslie’s\ncookies have a distinct flavor. ",
+       "attr": {
+        "style": {
+         "width": 153.996
+        }
+       },
+       "id": 5
+      },
+      "2": {
+       "title": "3) The cookies Blake brought to the office party taste exactly like Leslie's.",
+       "attr": {
+        "style": {
+         "width": 153.996
+        }
+       },
+       "id": 6
+      }
+     },
+     "id": 4
+    }
+   },
+   "id": 3
+  }
+ },
+ "links": []
+}

@@ -1,0 +1,179 @@
+# 6.4 Example 4
+
+## Step 1 – Recognizing an Argument
+
+Here's another passage for us to consider:
+
+> "I've figured it out! Blake stole Leslie's prize-winning cookie recipe. My evidence? Leslie's cookies have a distinct flavor and the cookies Blake brought to the office party taste *exactly* like Leslie's. Of course, one might respond that experienced bakers can reverse-engineer recipes, and that's certainly true, but Blake isn't able to do that because Blake has no baking experience."
+
+This passage is trying to convince us of something, so let's analyze it.
+
+## Step 2 – Analyzing the Argument
+
+The ultimate conclusion here is "Blake stole Leslie's prize-winning cookie recipe." It's supported by the next two claims working as dependent reasons.
+
+> "I've figured it out! (1) Blake stole Leslie's prize-winning cookie recipe. My evidence? (2) Leslie's cookies have a distinct flavor and (3) the cookies Blake brought to the office party taste *exactly* like Leslie's. Of course, one might respond that experienced bakers can reverse-engineer recipes, and that's certainly true, but Blake isn't able to do that because Blake has no baking experience."
+
+![Map with Claims 2 and 3 as dependent reasons supporting Claim 1.](/images/ch06/Ch6_Ex4_pt1.png){#fig-6-4-pt1-1 width=407px fig-alt="Argument map concluding: 1) Blake stole Leslie's prize-winning cookie recipe, supported through Inference A by Claims 2 and 3 together: Leslie's cookies have a distinct flavor; and the cookies Blake brought to the office party taste exactly like Leslie's. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-4-pt1-1"}
+{{< include /outlines/ch06/Ch6_Ex4_pt1_list.md >}}
+:::
+
+### So What Objections to Sets of Claims
+
+At this point, the author introduces an objection, the claim that "experienced bakers can reverse-engineer recipes."
+
+> "I've figured it out! (1) Blake stole Leslie's prize-winning cookie recipe. My evidence? (2) Leslie's cookies have a distinct flavor and (3) the cookies Blake brought to the office party taste *exactly* like Leslie's. Of course, one might respond that (4 r2) experienced bakers can reverse-engineer recipes, and that's certainly true, but Blake isn't able to do that because Blake has no baking experience."
+
+This claim isn't denying that Leslie's cookies have a distinct flavor (Claim 2), nor is it denying that the cookies Blake brought to the office party taste exactly like Leslie's (Claim 3). Instead, it's attempting to show why those two claims, even if true, fail to establish that Blake stole Leslie's prize-winning cookie recipe (Claim 1). It's a So What Objection to Claims 2 and 3 taken together.
+
+So What Objections can say that a set of claims is unable to do what it sets out to do, just like they can say that a single claim is unable to do what it sets out to do.
+
+> "I've figured it out! (1) Blake stole Leslie's prize-winning cookie recipe. My evidence? (2) Leslie's cookies have a distinct flavor and (3) the cookies Blake brought to the office party taste *exactly* like Leslie's. Of course, one might respond that (4 r2) experienced bakers can reverse-engineer recipes, and that's certainly true, but Blake isn't able to do that because Blake has no baking experience."
+
+![Map with Claim 4 r2 as a So What Objection to Claims 2 and 3 taken together.](/images/ch06/Ch6_Ex4_pt2.png){#fig-6-4-pt2 width=605px fig-alt="Argument map concluding: 1) Blake stole Leslie's prize-winning cookie recipe, supported through Inference A by Claims 2 and 3 together: Leslie's cookies have a distinct flavor; and the cookies Blake brought to the office party taste exactly like Leslie's. To the right of Claims 2 and 3, under the same Inference A bracket, a red line, Outference B - So What, leads to Claim 4 r2, in a gray box: Experienced bakers can reverse-engineer recipes. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-4-pt2"}
+{{< include /outlines/ch06/Ch6_Ex4_pt2_list.md >}}
+:::
+
+### So What Objections to So What Objections
+
+Finally, the author responds to this objection by noting that whatever might be true about experienced bakers, *Blake* can't reverse-engineer recipes (Claim 5) because Blake has no baking experience (Claim 6).
+
+> "I've figured it out! (1) Blake stole Leslie's prize-winning cookie recipe. My evidence? (2) Leslie's cookies have a distinct flavor and (3) the cookies Blake brought to the office party taste *exactly* like Leslie's. Of course, one might respond that (4 r2) experienced bakers can reverse-engineer recipes, and that's certainly true, but (5) Blake isn't able to do that because (6) Blake has no baking experience."
+
+In giving this response, the author doesn't assert that Claim 4 r2 is *untrue*. Rather, the author asserts that Claim 4 r2 is *unable* to perform its function in the argument. The response looks at Claim 4 r2 and says, in effect, "You might be true, but it doesn't matter." We have a So What Objection to a So What Objection!
+
+> "I've figured it out! (1) Blake stole Leslie's prize-winning cookie recipe. My evidence? (2) Leslie's cookies have a distinct flavor and (3) the cookies Blake brought to the office party taste *exactly* like Leslie's. Of course, one might respond that (4 r2) experienced bakers can reverse-engineer recipes, and that's certainly true, but (5) Blake isn't able to do that because (6) Blake has no baking experience."
+
+![Map with Claim 4 r2 as a So What Objection to Claims 2 and 3, and Claim 5, supported by Claim 6, as a So What Objection to Claim 4 r2.](/images/ch06/Ch6_Ex4.png){#fig-6-4-full-1 width=803px fig-alt="Argument map concluding: 1) Blake stole Leslie's prize-winning cookie recipe, supported through Inference A by Claims 2 and 3 together: Leslie's cookies have a distinct flavor; and the cookies Blake brought to the office party taste exactly like Leslie's. To the right of Claims 2 and 3, under the same Inference A bracket, a red line, Outference B - So What, leads to Claim 4 r2, in a gray box: Experienced bakers can reverse-engineer recipes. To the right of Claim 4 r2, under the same Outference B line, a red line, Outference C - So What, leads to Claim 5: Blake isn't able to reverse engineer recipes. Claim 5 is supported through Inference B by Claim 6: Blake has no baking experience. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-4-full-1"}
+{{< include /outlines/ch06/Ch6_Ex4_list.md >}}
+:::
+
+## Step 3 – Evaluating the Argument
+
+What should we make of this argument?
+
+> "I've figured it out! (1) Blake stole Leslie's prize-winning cookie recipe. My evidence? (2) Leslie's cookies have a distinct flavor and (3) the cookies Blake brought to the office party taste *exactly* like Leslie's. Of course, one might respond that (4 r2) experienced bakers can reverse-engineer recipes, and that's certainly true, but (5) Blake isn't able to do that because (6) Blake has no baking experience."
+
+![Map with Claim 4 r2 as a So What Objection to Claims 2 and 3, and Claim 5, supported by Claim 6, as a So What Objection to Claim 4 r2.](/images/ch06/Ch6_Ex4.png){#fig-6-4-full-2 width=803px fig-alt="Argument map concluding: 1) Blake stole Leslie's prize-winning cookie recipe, supported through Inference A by Claims 2 and 3 together: Leslie's cookies have a distinct flavor; and the cookies Blake brought to the office party taste exactly like Leslie's. To the right of Claims 2 and 3, under the same Inference A bracket, a red line, Outference B - So What, leads to Claim 4 r2, in a gray box: Experienced bakers can reverse-engineer recipes. To the right of Claim 4 r2, under the same Outference B line, a red line, Outference C - So What, leads to Claim 5: Blake isn't able to reverse engineer recipes. Claim 5 is supported through Inference B by Claim 6: Blake has no baking experience. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-4-full-2"}
+{{< include /outlines/ch06/Ch6_Ex4_list.md >}}
+:::
+
+Let's start by evaluating Outference C.
+
+### Evaluating So What Outferences to So What Objections
+
+How should we go about evaluating So What Outferences to So What Objections, like Outference C?
+
+Well, the central point of a So What Objection is that the claim to its left is unable to do whatever it's trying to do. If the claim to the left is, itself, a So What Objection, that claim is trying to undermine the force of the reasoning to *its* left, so we can ask, "If a perfectly gullible, perfectly rational person believed the claim to the right, how likely would that person be to think that the claim to the left fails to undermine the force of the original Supporting Reason or Not So Objection?" We can think of this as a "Modified Reverse Gully."
+
+Applying that to this argument, we ask, "If a perfectly gullible, perfectly rational person believed that Blake is unable to reverse-engineer recipes (Claim 5), how likely would that person be to think the fact that experienced bakers can reverse-engineer recipes (Claim 4 r2) fails to undermine Inference A?"
+
+I think that a perfectly gullible, perfectly rational person would be pretty convinced by that. It's one thing to know what an experienced baker can do. It's quite *another* thing to know what *Blake* can do. And it's what *Blake* can do that matters.
+
+> "I've figured it out! (1) Blake stole Leslie's prize-winning cookie recipe. My evidence? (2) Leslie's cookies have a distinct flavor and (3) the cookies Blake brought to the office party taste *exactly* like Leslie's. Of course, one might respond that (4 r2) experienced bakers can reverse-engineer recipes, and that's certainly true, but (5) Blake isn't able to do that because (6) Blake has no baking experience."
+
+![Evaluated map: Outference C is strong.](/images/ch06/Ch6_Ex4_Eval1.png){#fig-6-4-eval1 width=803px fig-alt="Argument map concluding: 1) Blake stole Leslie's prize-winning cookie recipe, supported through Inference A by Claims 2 and 3 together: Leslie's cookies have a distinct flavor; and the cookies Blake brought to the office party taste exactly like Leslie's. To the right of Claims 2 and 3, under the same Inference A bracket, a red line, Outference B - So What, leads to Claim 4 r2, in a gray box: Experienced bakers can reverse-engineer recipes. To the right of Claim 4 r2, under the same Outference B line, a red line, Outference C - So What, marked Strong, leads to Claim 5: Blake isn't able to reverse engineer recipes. Claim 5 is supported through Inference B by Claim 6: Blake has no baking experience. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-4-eval1"}
+{{< include /outlines/ch06/Ch6_Ex4_Eval1_list.md >}}
+:::
+
+Because Outference C is strong, if we accept Claim 5 then we should think that the objection posed by Claim 4 r2 fails to undercut Inference A. So, *should* we accept Claim 5? Well, because Claim 5 is a subconclusion, let's examine the reasoning that supports it.
+
+Is Inference B strong? I think so. The fact that Blake lacks baking experience is good reason to think that Blake can't reverse-engineer recipes.
+
+Now, what about Claim 6? I think we can grant that it's true and it doesn't presuppose the conclusion of the argument. It's a good premise.
+
+Because Inference B and Claim 6 are both fine, Claim 5 is well supported and worthy of acceptance.
+
+> "I've figured it out! (1) Blake stole Leslie's prize-winning cookie recipe. My evidence? (2) Leslie's cookies have a distinct flavor and (3) the cookies Blake brought to the office party taste *exactly* like Leslie's. Of course, one might respond that (4 r2) experienced bakers can reverse-engineer recipes, and that's certainly true, but (5) Blake isn't able to do that because (6) Blake has no baking experience."
+
+![Evaluated map: Outference C and Inference B are strong, and Claim 6 is good.](/images/ch06/Ch6_Ex4_Eval2.png){#fig-6-4-eval2-1 width=803px fig-alt="Argument map concluding: 1) Blake stole Leslie's prize-winning cookie recipe, supported through Inference A by Claims 2 and 3 together: Leslie's cookies have a distinct flavor; and the cookies Blake brought to the office party taste exactly like Leslie's. To the right of Claims 2 and 3, under the same Inference A bracket, a red line, Outference B - So What, leads to Claim 4 r2, in a gray box: Experienced bakers can reverse-engineer recipes. To the right of Claim 4 r2, under the same Outference B line, a red line, Outference C - So What, marked Strong, leads to Claim 5: Blake isn't able to reverse engineer recipes. Claim 5 is supported through Inference B, marked Strong, by Claim 6: Blake has no baking experience, marked Good. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-4-eval2-1"}
+{{< include /outlines/ch06/Ch6_Ex4_Eval2_list.md >}}
+:::
+
+What does this tell us about the argument as a whole? It tells us that the home team has successfully defeated the visiting team's attempt to defeat Inference A. In other words, it tells us that the visiting team has failed to show that the argument is bad. But, as we saw in the previous example, that is *not* the same as telling us that the argument is *good*. To make that decision, we need to evaluate the home team's argument ourselves.
+
+Let's start at the top, with Inference A. If Gully, our perfectly gullible, perfectly rational friend, believes that Leslie's cookies have a distinct flavor (Claim 2) and that the cookies Blake brought to the office party taste *exactly* like Leslie's (Claim 3), how likely will Gully be to conclude that Blake stole Leslie's prize-winning cookie recipe (Claim 1)? Pretty likely, I think! It's not definitive *proof*, but it's hard to think of other, obviously better explanations for the surprising similarity of cookies.
+
+Now what about Claims 2 and 3? I think we can grant them, and neither, on its own, presupposes the conclusion of the argument. The premises are good.
+
+> "I've figured it out! (1) Blake stole Leslie's prize-winning cookie recipe. My evidence? (2) Leslie's cookies have a distinct flavor and (3) the cookies Blake brought to the office party taste *exactly* like Leslie's. Of course, one might respond that (4 r2) experienced bakers can reverse-engineer recipes, and that's certainly true, but (5) Blake isn't able to do that because (6) Blake has no baking experience."
+
+![Evaluated map: Inference A, Outference C, and Inference B are strong, and Claims 2, 3, and 6 are good.](/images/ch06/Ch6_Ex4_Eval3.png){#fig-6-4-eval3-1 width=803px fig-alt="Argument map concluding: 1) Blake stole Leslie's prize-winning cookie recipe, supported through Inference A, marked Strong, by Claims 2 and 3 together: Leslie's cookies have a distinct flavor, marked Good; and the cookies Blake brought to the office party taste exactly like Leslie's, marked Good. To the right of Claims 2 and 3, under the same Inference A bracket, a red line, Outference B - So What, leads to Claim 4 r2, in a gray box: Experienced bakers can reverse-engineer recipes. To the right of Claim 4 r2, under the same Outference B line, a red line, Outference C - So What, marked Strong, leads to Claim 5: Blake isn't able to reverse engineer recipes. Claim 5 is supported through Inference B, marked Strong, by Claim 6: Blake has no baking experience, marked Good. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-4-eval3-1"}
+{{< include /outlines/ch06/Ch6_Ex4_Eval3_list.md >}}
+:::
+
+This tells us that the argument is good. We are justified in suspecting Blake of the recipe theft—at least until new evidence comes to light.
+
+## Summary of Example 4
+
+This example presented us with the following passage:
+
+> "I've figured it out! Blake stole Leslie's prize-winning cookie recipe. My evidence? Leslie's cookies have a distinct flavor and the cookies Blake brought to the office party taste *exactly* like Leslie's. Of course, one might respond that experienced bakers can reverse-engineer recipes, and that's certainly true, but Blake isn't able to do that because Blake has no baking experience."
+
+### Step 1 – Recognizing an Argument
+
+We decided that this passage contains an argument.
+
+### Step 2 – Analyzing the Argument
+
+We identified "Blake stole Leslie's prize-winning cookie recipe" as the ultimate conclusion and we saw that the following sentence gave us dependent reasons in its support.
+
+> "I've figured it out! (1) Blake stole Leslie's prize-winning cookie recipe. My evidence? (2) Leslie's cookies have a distinct flavor and (3) the cookies Blake brought to the office party taste *exactly* like Leslie's. Of course, one might respond that experienced bakers can reverse-engineer recipes, and that's certainly true, but Blake isn't able to do that because Blake has no baking experience."
+
+![Map with Claims 2 and 3 as dependent reasons supporting Claim 1.](/images/ch06/Ch6_Ex4_pt1.png){#fig-6-4-pt1-2 width=407px fig-alt="Argument map concluding: 1) Blake stole Leslie's prize-winning cookie recipe, supported through Inference A by Claims 2 and 3 together: Leslie's cookies have a distinct flavor; and the cookies Blake brought to the office party taste exactly like Leslie's. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-4-pt1-2"}
+{{< include /outlines/ch06/Ch6_Ex4_pt1_list.md >}}
+:::
+
+We then noted that the author introduced the So What Objection that experienced bakers can reverse-engineer recipes, but then leveled a So What Objection to *that* objection by noting that *Blake* can't reverse-engineer recipes.
+
+> "I've figured it out! (1) Blake stole Leslie's prize-winning cookie recipe. My evidence? (2) Leslie's cookies have a distinct flavor and (3) the cookies Blake brought to the office party taste *exactly* like Leslie's. Of course, one might respond that (4 r2) experienced bakers can reverse-engineer recipes, and that's certainly true, but (5) Blake isn't able to do that because (6) Blake has no baking experience."
+
+![Map with Claim 4 r2 as a So What Objection to Claims 2 and 3, and Claim 5, supported by Claim 6, as a So What Objection to Claim 4 r2.](/images/ch06/Ch6_Ex4.png){#fig-6-4-full-3 width=803px fig-alt="Argument map concluding: 1) Blake stole Leslie's prize-winning cookie recipe, supported through Inference A by Claims 2 and 3 together: Leslie's cookies have a distinct flavor; and the cookies Blake brought to the office party taste exactly like Leslie's. To the right of Claims 2 and 3, under the same Inference A bracket, a red line, Outference B - So What, leads to Claim 4 r2, in a gray box: Experienced bakers can reverse-engineer recipes. To the right of Claim 4 r2, under the same Outference B line, a red line, Outference C - So What, leads to Claim 5: Blake isn't able to reverse engineer recipes. Claim 5 is supported through Inference B by Claim 6: Blake has no baking experience. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-4-full-3"}
+{{< include /outlines/ch06/Ch6_Ex4_list.md >}}
+:::
+
+### Step 3 – Evaluating the Argument
+
+We began our evaluation of this argument by looking at Outference C and we decided that this outference was strong. If a rational person believed that Blake isn't able to reverse-engineer recipes (Claim 5), that person would think the fact that experienced bakers can reverse-engineer recipes (Claim 4 r2) fails to undermine Inference A.
+
+Furthermore, we decided that Claim 5 was well supported and worthy of our acceptance.
+
+The home team successfully rebutted the objection posed by Claim 4 r2.
+
+> "I've figured it out! (1) Blake stole Leslie's prize-winning cookie recipe. My evidence? (2) Leslie's cookies have a distinct flavor and (3) the cookies Blake brought to the office party taste *exactly* like Leslie's. Of course, one might respond that (4 r2) experienced bakers can reverse-engineer recipes, and that's certainly true, but (5) Blake isn't able to do that because (6) Blake has no baking experience."
+
+![Evaluated map: Outference C and Inference B are strong, and Claim 6 is good.](/images/ch06/Ch6_Ex4_Eval2.png){#fig-6-4-eval2-2 width=803px fig-alt="Argument map concluding: 1) Blake stole Leslie's prize-winning cookie recipe, supported through Inference A by Claims 2 and 3 together: Leslie's cookies have a distinct flavor; and the cookies Blake brought to the office party taste exactly like Leslie's. To the right of Claims 2 and 3, under the same Inference A bracket, a red line, Outference B - So What, leads to Claim 4 r2, in a gray box: Experienced bakers can reverse-engineer recipes. To the right of Claim 4 r2, under the same Outference B line, a red line, Outference C - So What, marked Strong, leads to Claim 5: Blake isn't able to reverse engineer recipes. Claim 5 is supported through Inference B, marked Strong, by Claim 6: Blake has no baking experience, marked Good. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-4-eval2-2"}
+{{< include /outlines/ch06/Ch6_Ex4_Eval2_list.md >}}
+:::
+
+Showing that the visiting team fails to demonstrate that the argument is bad is not, of course, the same as showing that the argument is *good*, so we evaluated the argument ourselves.
+
+We decided that Inference A was strong, and that Claims 2 and 3 were both good. This led us to decide that the argument, as a whole, is good as well. We might not have established that Blake *definitely* stole the recipe—Inference A isn't *perfect*, after all—but this argument points in that direction.
+
+> "I've figured it out! (1) Blake stole Leslie's prize-winning cookie recipe. My evidence? (2) Leslie's cookies have a distinct flavor and (3) the cookies Blake brought to the office party taste *exactly* like Leslie's. Of course, one might respond that (4 r2) experienced bakers can reverse-engineer recipes, and that's certainly true, but (5) Blake isn't able to do that because (6) Blake has no baking experience."
+
+![Evaluated map: Inference A, Outference C, and Inference B are strong, and Claims 2, 3, and 6 are good.](/images/ch06/Ch6_Ex4_Eval3.png){#fig-6-4-eval3-2 width=803px fig-alt="Argument map concluding: 1) Blake stole Leslie's prize-winning cookie recipe, supported through Inference A, marked Strong, by Claims 2 and 3 together: Leslie's cookies have a distinct flavor, marked Good; and the cookies Blake brought to the office party taste exactly like Leslie's, marked Good. To the right of Claims 2 and 3, under the same Inference A bracket, a red line, Outference B - So What, leads to Claim 4 r2, in a gray box: Experienced bakers can reverse-engineer recipes. To the right of Claim 4 r2, under the same Outference B line, a red line, Outference C - So What, marked Strong, leads to Claim 5: Blake isn't able to reverse engineer recipes. Claim 5 is supported through Inference B, marked Strong, by Claim 6: Blake has no baking experience, marked Good. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-4-eval3-2"}
+{{< include /outlines/ch06/Ch6_Ex4_Eval3_list.md >}}
+:::

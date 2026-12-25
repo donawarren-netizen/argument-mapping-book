@@ -1,0 +1,4 @@
+- 1\) Blake stole Leslie's prize-winning cookie recipe.
+    - Inference A
+        - 2\) Leslie’s cookies have a distinct flavor. (Stopping Point)
+        - 3\) The cookies Blake brought to the office party taste exactly like Leslie's. (Stopping Point)
