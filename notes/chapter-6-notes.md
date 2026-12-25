@@ -79,3 +79,4 @@
 - Saved Dona's 6 .mup and 6 PDFs in sources/ch06/.
 - Mentions "the previous example" (6.3).
 - Checks: render with no warnings; fix-duplicate-ids 0 warnings; axe 0 violations light/dark, desktop/phone; no sideways scrolling; maps read fine in dark mode; Word file has 6.4 after 6.3, and the Chapter 6 appendix has Section 6.4, Figures 1–11.
+- Dona (Dec 25): "Inference B" → "Inference D" and "reverse-engineer" with a hyphen in Claim 5 (changed in the text, captions, alt text and outlines; Dona is re-exporting Ch6_Ex4, Eval1, Eval2 and Eval3 to match); "Outference B - So What (to Claims 2 and 3 together)" approved; "supporting reason" lowercase (changed). Waiting for the four new maps; full checks to be rerun then.
