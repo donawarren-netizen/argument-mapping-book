@@ -5,6 +5,6 @@
         - Outference B - So What (to Claims 2 and 3 together)
             - Role 2: 4) Experienced bakers can reverse-engineer recipes.
                 - Outference C - So What
-                    - 5\) Blake isn't able to reverse-engineer recipes.
+                    - 5\) Blake isn't able to reverse engineer recipes.
                         - Inference D
                             - 6\) Blake has no baking experience. (Stopping Point)
