@@ -95,3 +95,5 @@
 - Saved Dona's 9 .mup and 9 PDFs in sources/ch06/.
 - Mentions Section 8 of Chapter 5 (5.8).
 - Checks: web and Word renders with no warnings; fix-duplicate-ids 0 warnings; axe 0 violations light/dark, desktop/phone; no sideways scrolling; maps read fine in dark mode; Word file has 6.5 after 6.4, Figures 1–13, and the Chapter 6 appendix has Section 6.5, Figures 1–13.
+- Dona (Dec 26) approved all six suggested changes, now made: (1) "recipes should *not* be freely shared (the denial of Claim 1)"; (2) "Very likely. Outference C is strong." (matches the maps); (3) summary "successfully defeated"; (4) added "(Don't confuse these with *rebuttals*, which are objections to objections.)"; (5) added "We don't even need to assess Claim 3."; (6) "objections to the reasoning (its premises or its inferences)". Section approved.
+- Checks after the changes: web and Word renders with no warnings; fix-duplicate-ids 0 warnings; axe 0 violations light/dark, desktop/phone; no sideways scrolling; Word file shows the new wording.

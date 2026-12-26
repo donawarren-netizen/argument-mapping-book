@@ -52,11 +52,11 @@ This Not So / So What Combination move is quite effective, and it's almost alway
 
 ### Undercutting vs. Rebutting Defeaters
 
-The previous arguments in this chapter have had objections that targeted the *reasoning* for a conclusion. We call objections to the reasoning "**undercutting defeaters**" because they defeat an argument for a position by undercutting the reasoning that supports it.
+The previous arguments in this chapter have had objections that targeted the *reasoning* for a conclusion. We call objections to the reasoning (its premises or its inferences) "**undercutting defeaters**" because they defeat an argument for a position by undercutting the reasoning that supports it.
 
 The most an undercutting defeater can do is show that an argument is bad, and because bad arguments can have true conclusions, **an undercutting defeater doesn't show that the conclusion is false**. That's not its job. Its only job is to show that the conclusion is *unsupported*.
 
-The argument in this example introduced an objection to the *ultimate conclusion*. Objections like that are "**rebutting defeaters**" because they attempt to rebut the conclusion by showing it to be untrue, and not merely unsupported.
+The argument in this example introduced an objection to the *ultimate conclusion*. Objections like that are "**rebutting defeaters**" because they attempt to rebut the conclusion by showing it to be untrue, and not merely unsupported. (Don't confuse these with *rebuttals*, which are objections to objections.)
 
 **A rebutting defeater, if successful, does show that the ultimate conclusion is false**.
 
@@ -64,7 +64,7 @@ Because Claim 4 r2 in this argument is a rebutting defeater, it's no wonder that
 
 I'd say, "Partially."
 
-If Gully (a perfectly gullible, perfectly rational person) believed that people value others on the basis of what they share, not on the basis of what they withhold (Claim 5), how likely would Gully be to reject the idea that secret recipes give the recipe holder special status in their social group (Claim 4 r2)? Reasonably likely. Outference C is okay.
+If Gully (a perfectly gullible, perfectly rational person) believed that people value others on the basis of what they share, not on the basis of what they withhold (Claim 5), how likely would Gully be to reject the idea that secret recipes give the recipe holder special status in their social group (Claim 4 r2)? Very likely. Outference C is strong.
 
 But what about Claim 5? Is it true? I'm not so sure. It is, at the very least, questionable. People can be valued because they know secrets (that they don't share), or because they have amassed great wealth (through not sharing it), or because they have great knowledge and skill (that they can't directly share all at once).
 
@@ -80,7 +80,7 @@ The Not So Objection to Claim 4 r2 isn't terribly solid.
 
 What about the So What Objection posed by Outference D and Claim 6? That, I think, is much stronger.
 
-If Gully (a perfectly gullible, perfectly rational person) believed that not everything that gives someone special status should be encouraged (Claim 6), how likely would Gully be to think that the fact that secret recipes give people special status (Claim 4 r2) fails to show that recipes should be kept secret (the denial of Claim 1)? Very likely. In light of Claim 6, Gully could easily say, "Sure, secret recipes might give special status, but so what?" Outference D is strong.
+If Gully (a perfectly gullible, perfectly rational person) believed that not everything that gives someone special status should be encouraged (Claim 6), how likely would Gully be to think that the fact that secret recipes give people special status (Claim 4 r2) fails to show that recipes should *not* be freely shared (the denial of Claim 1)? Very likely. In light of Claim 6, Gully could easily say, "Sure, secret recipes might give special status, but so what?" Outference D is strong.
 
 Now, what about Claim 6? Is it true? Absolutely. Being a notorious criminal gives someone special status but should *not be encouraged*. Even if the reason that someone has special status isn't morally problematic, it's not clear that we should encourage it. Being extremely attractive might fit this category. Being attractive gives people special status, but we don't normally go around thinking that we should encourage people to be as attractive as they can possibly be.
 
@@ -140,7 +140,7 @@ Now, is that missing premise true? I suppose we could quibble by saying somethin
 
 Claims 2 and 3 are all that remain to assess. Is Claim 2 true? Is the whole purpose of recipes to provide people with good food? I don't think so. Providing people with good food is *one* purpose of recipes, but it isn't always the *only* purpose. Think about a famous restaurant chain, maybe one that's known for its chicken, or for its hamburgers, or for its pizza. That restaurant chain relies upon a recipe, and one very important purpose of that recipe is maintaining the restaurant's customer base and so ensuring that the restaurant chain stays in business. Furthermore, this purpose relies upon maintaining exclusive access to the recipe and so stands at odds with making sure that as many people as possible have access to the signature dish by allowing them to make it at home or order it at any restaurant they please.
 
-Claim 2 is false, and that makes the argument bad as a whole.
+Claim 2 is false, and that makes the argument bad as a whole. We don't even need to assess Claim 3.
 
 > "(2) The whole purpose of recipes is to provide people with good food, and (3) sharing recipes would provide people with good food most effectively so (1) recipes should be freely shared. I understand that some people deny that recipes should be shared, arguing that (4 r2) secret recipes give the recipe holder special status in their social group, but that's just wrong. (5) People value others on the basis of what they share, not on the basis of what they withhold. And besides, even if it were true, it wouldn't matter. (6) Not everything that gives someone special status should be encouraged."
 
@@ -202,7 +202,7 @@ When we evaluated the argument's responses to this rebutting defeater, we decide
 {{< include /outlines/ch06/Ch6_Ex5_Eval2_list.md >}}
 :::
 
-Because the rebutting defeater was successfully rebutted, we noted that the visiting team failed to show that the ultimate conclusion is false.
+Because the rebutting defeater was successfully defeated, we noted that the visiting team failed to show that the ultimate conclusion is false.
 
 We then turned our attention to the reasons offered in support of the conclusion.
 
