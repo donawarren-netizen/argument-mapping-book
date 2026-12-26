@@ -1,0 +1,219 @@
+# 6.5 Example 5
+
+## Step 1 – Recognizing an Argument
+
+Here's one more passage for us to examine:
+
+> "The whole purpose of recipes is to provide people with good food, and sharing recipes would provide people with good food most effectively so recipes should be freely shared. I understand that some people deny that recipes should be shared, arguing that secret recipes give the recipe holder special status in their social group, but that's just wrong. People value others on the basis of what they share, not on the basis of what they withhold. And besides, even if it were true, it wouldn't matter. Not everything that gives someone special status should be encouraged."
+
+This passage is trying to convince us of something, so let's analyze it.
+
+## Step 2 – Analyzing the Argument
+
+The ultimate conclusion is "recipes should be freely shared," and it's supported by the preceding two claims working together.
+
+> "(2) The whole purpose of recipes is to provide people with good food, and (3) sharing recipes would provide people with good food most effectively so (1) recipes should be freely shared. I understand that some people deny that recipes should be shared, arguing that secret recipes give the recipe holder special status in their social group, but that's just wrong. People value others on the basis of what they share, not on the basis of what they withhold. And besides, even if it were true, it wouldn't matter. Not everything that gives someone special status should be encouraged."
+
+![Map with Claims 2 and 3 as dependent reasons supporting Claim 1.](/images/ch06/Ch6_Ex5_pt1.png){#fig-6-5-pt1-1 width=419px fig-alt="Argument map concluding: 1) Recipes should be freely shared, supported through Inference A by Claims 2 and 3 together. Claim 2: The whole purpose of recipes is to provide people with good food. Claim 3: Sharing recipes would provide people with good food most effectively. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-5-pt1-1"}
+{{< include /outlines/ch06/Ch6_Ex5_pt1_list.md >}}
+:::
+
+### Objections to Conclusions
+
+Having set out their argument, the author considers an objection—the claim that secret recipes give the recipe holder special status in their social group. And this objection is different than any we've seen before because it's not objecting to a premise or inference. It's objecting to a *conclusion*. In fact, it's objecting to the *ultimate conclusion*.
+
+> "(2) The whole purpose of recipes is to provide people with good food, and (3) sharing recipes would provide people with good food most effectively so (1) recipes should be freely shared. I understand that some people deny that recipes should be shared, arguing that (4 r2) secret recipes give the recipe holder special status in their social group, but that's just wrong. People value others on the basis of what they share, not on the basis of what they withhold. And besides, even if it were true, it wouldn't matter. Not everything that gives someone special status should be encouraged."
+
+![Map with Claim 4 r2 as a Not So Objection to the ultimate conclusion, Claim 1.](/images/ch06/Ch6_Ex5_pt2.png){#fig-6-5-pt2 width=646px fig-alt="Argument map concluding: 1) Recipes should be freely shared, supported through Inference A by Claims 2 and 3 together. Claim 2: The whole purpose of recipes is to provide people with good food. Claim 3: Sharing recipes would provide people with good food most effectively. To the right, a red line from Claim 1, Outference B - Not So, leads to Claim 4 r2, in a gray box: Secret recipes give the recipe holder special status in their social group. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-5-pt2"}
+{{< include /outlines/ch06/Ch6_Ex5_pt2_list.md >}}
+:::
+
+There's nothing unusual about this. **Although when we evaluate an argument, we should try to trace *our* objections to problematic premises or inferences, when an author addresses and responds to objections, it's *very* common for them to consider objections to conclusions.** That's what's happening here.
+
+### Not So / So What Combination
+
+Having expressed a possible objection to their conclusion with Claim 4 r2, the author offers a response of their own. And in offering that response the author demonstrates a *very powerful* move: the author first gives us reason to think that Claim 4 r2 is untrue, and then gives us reason to think that Claim 4 r2 would be unable to undermine the conclusion even if it *were* true.
+
+This Not So / So What Combination move is quite effective, and it's almost always made in that order. First people show that a claim is untrue with a Not So Objection, and then they offer a So What Objection to show that the claim would be unable to fulfill its role in the argument in any event.
+
+> "(2) The whole purpose of recipes is to provide people with good food, and (3) sharing recipes would provide people with good food most effectively so (1) recipes should be freely shared. I understand that some people deny that recipes should be shared, arguing that (4 r2) secret recipes give the recipe holder special status in their social group, but **that's just wrong**. (5) People value others on the basis of what they share, not on the basis of what they withhold. And besides, **even if it were true, it wouldn't matter**. (6) Not everything that gives someone special status should be encouraged."
+
+![Map with Claim 5 as a Not So Objection, and Claim 6 as a So What Objection, to Claim 4 r2.](/images/ch06/Ch6_Ex5.png){#fig-6-5-full-1 width=855px fig-alt="Argument map concluding: 1) Recipes should be freely shared, supported through Inference A by Claims 2 and 3 together. Claim 2: The whole purpose of recipes is to provide people with good food. Claim 3: Sharing recipes would provide people with good food most effectively. To the right, a red line from Claim 1, Outference B - Not So, leads to Claim 4 r2, in a gray box: Secret recipes give the recipe holder special status in their social group. Claim 4 r2 is opposed in two ways. Beneath it, through Outference C - Not So, is Claim 5: People value others on the basis of what they share, not on the basis of what they withhold. To its right, through Outference D - So What, is Claim 6: Not everything that gives someone special status should be encouraged. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-5-full-1"}
+{{< include /outlines/ch06/Ch6_Ex5_list.md >}}
+:::
+
+## Step 3 – Evaluating the Argument
+
+### Undercutting vs. Rebutting Defeaters
+
+The previous arguments in this chapter have had objections that targeted the *reasoning* for a conclusion. We call objections to the reasoning "**undercutting defeaters**" because they defeat an argument for a position by undercutting the reasoning that supports it.
+
+The most an undercutting defeater can do is show that an argument is bad, and because bad arguments can have true conclusions, **an undercutting defeater doesn't show that the conclusion is false**. That's not its job. Its only job is to show that the conclusion is *unsupported*.
+
+The argument in this example introduced an objection to the *ultimate conclusion*. Objections like that are "**rebutting defeaters**" because they attempt to rebut the conclusion by showing it to be untrue, and not merely unsupported.
+
+**A rebutting defeater, if successful, does show that the ultimate conclusion is false**.
+
+Because Claim 4 r2 in this argument is a rebutting defeater, it's no wonder that the author responded to it with the powerful Not So / So What Combination. Was that response successful?
+
+I'd say, "Partially."
+
+If Gully (a perfectly gullible, perfectly rational person) believed that people value others on the basis of what they share, not on the basis of what they withhold (Claim 5), how likely would Gully be to reject the idea that secret recipes give the recipe holder special status in their social group (Claim 4 r2)? Reasonably likely. Outference C is okay.
+
+But what about Claim 5? Is it true? I'm not so sure. It is, at the very least, questionable. People can be valued because they know secrets (that they don't share), or because they have amassed great wealth (through not sharing it), or because they have great knowledge and skill (that they can't directly share all at once).
+
+The Not So Objection to Claim 4 r2 isn't terribly solid.
+
+> "(2) The whole purpose of recipes is to provide people with good food, and (3) sharing recipes would provide people with good food most effectively so (1) recipes should be freely shared. I understand that some people deny that recipes should be shared, arguing that (4 r2) secret recipes give the recipe holder special status in their social group, but that's just wrong. (5) People value others on the basis of what they share, not on the basis of what they withhold. And besides, even if it were true, it wouldn't matter. (6) Not everything that gives someone special status should be encouraged."
+
+![Outference C evaluated as strong and Claim 5 as questionable.](/images/ch06/Ch6_Ex5_Eval1.png){#fig-6-5-eval1 width=855px fig-alt="Argument map concluding: 1) Recipes should be freely shared, supported through Inference A by Claims 2 and 3 together. Claim 2: The whole purpose of recipes is to provide people with good food. Claim 3: Sharing recipes would provide people with good food most effectively. To the right, a red line from Claim 1, Outference B - Not So, leads to Claim 4 r2, in a gray box: Secret recipes give the recipe holder special status in their social group. Claim 4 r2 is opposed in two ways. Beneath it, through Outference C - Not So, labelled Strong, is Claim 5, labelled Questionable: People value others on the basis of what they share, not on the basis of what they withhold. To its right, through Outference D - So What, is Claim 6: Not everything that gives someone special status should be encouraged. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-5-eval1"}
+{{< include /outlines/ch06/Ch6_Ex5_Eval1_list.md >}}
+:::
+
+What about the So What Objection posed by Outference D and Claim 6? That, I think, is much stronger.
+
+If Gully (a perfectly gullible, perfectly rational person) believed that not everything that gives someone special status should be encouraged (Claim 6), how likely would Gully be to think that the fact that secret recipes give people special status (Claim 4 r2) fails to show that recipes should be kept secret (the denial of Claim 1)? Very likely. In light of Claim 6, Gully could easily say, "Sure, secret recipes might give special status, but so what?" Outference D is strong.
+
+Now, what about Claim 6? Is it true? Absolutely. Being a notorious criminal gives someone special status but should *not be encouraged*. Even if the reason that someone has special status isn't morally problematic, it's not clear that we should encourage it. Being extremely attractive might fit this category. Being attractive gives people special status, but we don't normally go around thinking that we should encourage people to be as attractive as they can possibly be.
+
+Because Outference D is strong and Claim 6 is good, the So What Objection succeeds and the rebutting defeater is itself defeated.
+
+> "(2) The whole purpose of recipes is to provide people with good food, and (3) sharing recipes would provide people with good food most effectively so (1) recipes should be freely shared. I understand that some people deny that recipes should be shared, arguing that (4 r2) secret recipes give the recipe holder special status in their social group, but that's just wrong. (5) People value others on the basis of what they share, not on the basis of what they withhold. And besides, even if it were true, it wouldn't matter. (6) Not everything that gives someone special status should be encouraged."
+
+![Outference D evaluated as strong and Claim 6 as good.](/images/ch06/Ch6_Ex5_Eval2.png){#fig-6-5-eval2-1 width=851px fig-alt="Argument map concluding: 1) Recipes should be freely shared, supported through Inference A by Claims 2 and 3 together. Claim 2: The whole purpose of recipes is to provide people with good food. Claim 3: Sharing recipes would provide people with good food most effectively. To the right, a red line from Claim 1, Outference B - Not So, leads to Claim 4 r2, in a gray box: Secret recipes give the recipe holder special status in their social group. Claim 4 r2 is opposed in two ways. Beneath it, through Outference C - Not So, labelled Strong, is Claim 5, labelled Questionable: People value others on the basis of what they share, not on the basis of what they withhold. To its right, through Outference D - So What, labelled Strong, is Claim 6, labelled Good: Not everything that gives someone special status should be encouraged. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-5-eval2-1"}
+{{< include /outlines/ch06/Ch6_Ex5_Eval2_list.md >}}
+:::
+
+Of course, at this point we've only seen that the visiting team has failed to disprove the conclusion. The conclusion could still be false.
+
+Let's take a look at the supporting reasons for the assertion that recipes should be freely shared, starting with Inference A.
+
+If a perfectly gullible, perfectly rational person believes Claim 2 ("The whole purpose of recipes is to provide people with good food") and Claim 3 ("Sharing recipes would provide people with good food most effectively"), how likely would that person be to accept Claim 1 ("Recipes should be freely shared")?
+
+To answer this, let's use the Deconstruction Method introduced in Section 8 of Chapter 5. If you haven't read Chapter 5, don't worry. You'll still be able to follow this.
+
+First, we'll identify the claim that certainly *does* follow from Claims 2 and 3. Because Claims 2 and 3 share the concept of providing people with good food, the conclusion from Claims 2 and 3 will be composed of "The whole purpose of recipes" (the concept unique to Claim 2) and "Sharing recipes\... most effectively" (the concepts unique to Claim 3). It will be something like "Sharing recipes allows those recipes to serve their purpose most effectively."
+
+Supplying that subconclusion allows us to decompose Inference A into two parts, and we can be confident that the bottom segment is strong because we intentionally added the subconclusion that safely follows from Claims 2 and 3.
+
+![The unstated subconclusion, 'a', added between Claims 2 and 3 and Claim 1, dividing Inference A into Inferences A1 and A2.](/images/ch06/Ch6_Ex5_Eval3.png){#fig-6-5-eval3 width=962px fig-alt="Argument map concluding: 1) Recipes should be freely shared, supported through Inference A2 by Claim 'a', the unstated subconclusion: Sharing recipes allows those recipes to serve their purpose most effectively. Claim 'a' is supported through Inference A1, labelled Strong, by Claims 2 and 3 together. Claim 2: The whole purpose of recipes is to provide people with good food. Claim 3: Sharing recipes would provide people with good food most effectively. To the right, a red line from Claim 1, Outference B - Not So, leads to Claim 4 r2, in a gray box: Secret recipes give the recipe holder special status in their social group. Claim 4 r2 is opposed in two ways. Beneath it, through Outference C - Not So, labelled Strong, is Claim 5, labelled Questionable: People value others on the basis of what they share, not on the basis of what they withhold. To its right, through Outference D - So What, labelled Strong, is Claim 6, labelled Good: Not everything that gives someone special status should be encouraged. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-5-eval3"}
+{{< include /outlines/ch06/Ch6_Ex5_Eval3_list.md >}}
+:::
+
+To evaluate the upper part of the inference, A2, we'll supply the missing premise that is being taken for granted when someone moves from the assertion that sharing recipes allows those recipes to serve their purpose most effectively (Claim 'a') to the assertion that recipes should be freely shared (Claim 1).
+
+We'll identify that missing premise by starting with the "If\... then\..." sentence that we get when we take Claim 'a' as the front part of the "If\... then\..." and take Claim 1 as the back part.
+
+-   If sharing recipes allows those recipes to serve their purpose most effectively then recipes should be freely shared.
+
+With that sentence in hand, we can rephrase it or replace it with the most likely reason that the author has for accepting it. I think that gives us something like this:
+
+-   Recipes should be handled in a way that allows them to serve their purpose most effectively.
+
+Let's take that as the missing premise assumed by Inference A2.
+
+![The missing premise, b, added to Inference A2.](/images/ch06/Ch6_Ex5_Eval4.png){#fig-6-5-eval4 width=962px fig-alt="Argument map concluding: 1) Recipes should be freely shared, supported through Inference A2 by Claims 'a' and b together. Claim 'a', the unstated subconclusion: Sharing recipes allows those recipes to serve their purpose most effectively. Claim 'a' is supported through Inference A1, labelled Strong, by Claims 2 and 3 together. Claim 2: The whole purpose of recipes is to provide people with good food. Claim 3: Sharing recipes would provide people with good food most effectively. Claim b, the missing premise: Recipes should be handled in a way that allows them to serve their purpose most effectively. To the right, a red line from Claim 1, Outference B - Not So, leads to Claim 4 r2, in a gray box: Secret recipes give the recipe holder special status in their social group. Claim 4 r2 is opposed in two ways. Beneath it, through Outference C - Not So, labelled Strong, is Claim 5, labelled Questionable: People value others on the basis of what they share, not on the basis of what they withhold. To its right, through Outference D - So What, labelled Strong, is Claim 6, labelled Good: Not everything that gives someone special status should be encouraged. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-5-eval4"}
+{{< include /outlines/ch06/Ch6_Ex5_Eval4_list.md >}}
+:::
+
+Now, is that missing premise true? I suppose we could quibble by saying something like "What if it's a recipe for a *bomb*? Or for something that's *poisonous*?" but that would be cheap because it's clear from the context that the argument means "recipes for good food" and we could easily spell that out if we wanted to. I'd say that the missing premise is fine, and so Inference A2 is fine as well.
+
+![Claim b evaluated as good and Inference A2 as strong.](/images/ch06/Ch6_Ex5_Eval5.png){#fig-6-5-eval5 width=962px fig-alt="Argument map concluding: 1) Recipes should be freely shared, supported through Inference A2, labelled Strong, by Claims 'a' and b together. Claim 'a', the unstated subconclusion: Sharing recipes allows those recipes to serve their purpose most effectively. Claim 'a' is supported through Inference A1, labelled Strong, by Claims 2 and 3 together. Claim 2: The whole purpose of recipes is to provide people with good food. Claim 3: Sharing recipes would provide people with good food most effectively. Claim b, the missing premise, labelled Good: Recipes should be handled in a way that allows them to serve their purpose most effectively. To the right, a red line from Claim 1, Outference B - Not So, leads to Claim 4 r2, in a gray box: Secret recipes give the recipe holder special status in their social group. Claim 4 r2 is opposed in two ways. Beneath it, through Outference C - Not So, labelled Strong, is Claim 5, labelled Questionable: People value others on the basis of what they share, not on the basis of what they withhold. To its right, through Outference D - So What, labelled Strong, is Claim 6, labelled Good: Not everything that gives someone special status should be encouraged. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-5-eval5"}
+{{< include /outlines/ch06/Ch6_Ex5_Eval5_list.md >}}
+:::
+
+Claims 2 and 3 are all that remain to assess. Is Claim 2 true? Is the whole purpose of recipes to provide people with good food? I don't think so. Providing people with good food is *one* purpose of recipes, but it isn't always the *only* purpose. Think about a famous restaurant chain, maybe one that's known for its chicken, or for its hamburgers, or for its pizza. That restaurant chain relies upon a recipe, and one very important purpose of that recipe is maintaining the restaurant's customer base and so ensuring that the restaurant chain stays in business. Furthermore, this purpose relies upon maintaining exclusive access to the recipe and so stands at odds with making sure that as many people as possible have access to the signature dish by allowing them to make it at home or order it at any restaurant they please.
+
+Claim 2 is false, and that makes the argument bad as a whole.
+
+> "(2) The whole purpose of recipes is to provide people with good food, and (3) sharing recipes would provide people with good food most effectively so (1) recipes should be freely shared. I understand that some people deny that recipes should be shared, arguing that (4 r2) secret recipes give the recipe holder special status in their social group, but that's just wrong. (5) People value others on the basis of what they share, not on the basis of what they withhold. And besides, even if it were true, it wouldn't matter. (6) Not everything that gives someone special status should be encouraged."
+
+![The evaluated map: Claim 2 is false.](/images/ch06/Ch6_Ex5_Eval6.png){#fig-6-5-eval6-1 width=962px fig-alt="Argument map concluding: 1) Recipes should be freely shared, supported through Inference A2, labelled Strong, by Claims 'a' and b together. Claim 'a', the unstated subconclusion: Sharing recipes allows those recipes to serve their purpose most effectively. Claim 'a' is supported through Inference A1, labelled Strong, by Claims 2 and 3 together. Claim 2, labelled False: The whole purpose of recipes is to provide people with good food. Claim 3: Sharing recipes would provide people with good food most effectively. Claim b, the missing premise, labelled Good: Recipes should be handled in a way that allows them to serve their purpose most effectively. To the right, a red line from Claim 1, Outference B - Not So, leads to Claim 4 r2, in a gray box: Secret recipes give the recipe holder special status in their social group. Claim 4 r2 is opposed in two ways. Beneath it, through Outference C - Not So, labelled Strong, is Claim 5, labelled Questionable: People value others on the basis of what they share, not on the basis of what they withhold. To its right, through Outference D - So What, labelled Strong, is Claim 6, labelled Good: Not everything that gives someone special status should be encouraged. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-5-eval6-1"}
+{{< include /outlines/ch06/Ch6_Ex5_Eval6_list.md >}}
+:::
+
+The visiting team has failed to show that the ultimate conclusion is false, but it might *be* false for all that.
+
+The home team has failed to show that the ultimate conclusion is true, but it might *be* true for all that.
+
+This argument fails to establish anything about the ultimate conclusion.
+
+## Summary of Example 5
+
+This example presented us with the following passage:
+
+> "The whole purpose of recipes is to provide people with good food, and sharing recipes would provide people with good food most effectively so recipes should be freely shared. I understand that some people deny that recipes should be shared, arguing that secret recipes give the recipe holder special status in their social group, but that's just wrong. People value others on the basis of what they share, not on the basis of what they withhold. And besides, even if it were true, it wouldn't matter. Not everything that gives someone special status should be encouraged."
+
+### Step 1 – Recognizing an Argument
+
+We decided that this passage contains an argument.
+
+### Step 2 – Analyzing the Argument
+
+We identified "recipes should be freely shared" as the ultimate conclusion and we saw that it was supported by the two claims that preceded it, taken as dependent reasons.
+
+> "(2) The whole purpose of recipes is to provide people with good food, and (3) sharing recipes would provide people with good food most effectively so (1) recipes should be freely shared. I understand that some people deny that recipes should be shared, arguing that secret recipes give the recipe holder special status in their social group, but that's just wrong. People value others on the basis of what they share, not on the basis of what they withhold. And besides, even if it were true, it wouldn't matter. Not everything that gives someone special status should be encouraged."
+
+![Map with Claims 2 and 3 as dependent reasons supporting Claim 1.](/images/ch06/Ch6_Ex5_pt1.png){#fig-6-5-pt1-2 width=419px fig-alt="Argument map concluding: 1) Recipes should be freely shared, supported through Inference A by Claims 2 and 3 together. Claim 2: The whole purpose of recipes is to provide people with good food. Claim 3: Sharing recipes would provide people with good food most effectively. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-5-pt1-2"}
+{{< include /outlines/ch06/Ch6_Ex5_pt1_list.md >}}
+:::
+
+We then saw that the author introduced an objection to the ultimate conclusion. The author responded to that objection with a Not So / So What Combination, first arguing that the objection is untrue and then arguing that the objection is unable to disprove the conclusion.
+
+> "(2) The whole purpose of recipes is to provide people with good food, and (3) sharing recipes would provide people with good food most effectively so (1) recipes should be freely shared. I understand that some people deny that recipes should be shared, arguing that (4 r2) secret recipes give the recipe holder special status in their social group, but **that's just wrong**. (5) People value others on the basis of what they share, not on the basis of what they withhold. And besides, **even if it were true, it wouldn't matter**. (6) Not everything that gives someone special status should be encouraged."
+
+![Map with Claim 5 as a Not So Objection, and Claim 6 as a So What Objection, to Claim 4 r2.](/images/ch06/Ch6_Ex5.png){#fig-6-5-full-2 width=855px fig-alt="Argument map concluding: 1) Recipes should be freely shared, supported through Inference A by Claims 2 and 3 together. Claim 2: The whole purpose of recipes is to provide people with good food. Claim 3: Sharing recipes would provide people with good food most effectively. To the right, a red line from Claim 1, Outference B - Not So, leads to Claim 4 r2, in a gray box: Secret recipes give the recipe holder special status in their social group. Claim 4 r2 is opposed in two ways. Beneath it, through Outference C - Not So, is Claim 5: People value others on the basis of what they share, not on the basis of what they withhold. To its right, through Outference D - So What, is Claim 6: Not everything that gives someone special status should be encouraged. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-5-full-2"}
+{{< include /outlines/ch06/Ch6_Ex5_list.md >}}
+:::
+
+### Step 3 – Evaluating the Argument
+
+This argument presented us with a rebutting defeater (an objection that attempts to show that the conclusion is false) rather than an undercutting defeater (an objection that attempts to show that the conclusion is unsupported).
+
+When we evaluated the argument's responses to this rebutting defeater, we decided that the Not So Objection failed but the So What Objection succeeded.
+
+> "(2) The whole purpose of recipes is to provide people with good food, and (3) sharing recipes would provide people with good food most effectively so (1) recipes should be freely shared. I understand that some people deny that recipes should be shared, arguing that (4 r2) secret recipes give the recipe holder special status in their social group, but that's just wrong. (5) People value others on the basis of what they share, not on the basis of what they withhold. And besides, even if it were true, it wouldn't matter. (6) Not everything that gives someone special status should be encouraged."
+
+![Outference D evaluated as strong and Claim 6 as good.](/images/ch06/Ch6_Ex5_Eval2.png){#fig-6-5-eval2-2 width=851px fig-alt="Argument map concluding: 1) Recipes should be freely shared, supported through Inference A by Claims 2 and 3 together. Claim 2: The whole purpose of recipes is to provide people with good food. Claim 3: Sharing recipes would provide people with good food most effectively. To the right, a red line from Claim 1, Outference B - Not So, leads to Claim 4 r2, in a gray box: Secret recipes give the recipe holder special status in their social group. Claim 4 r2 is opposed in two ways. Beneath it, through Outference C - Not So, labelled Strong, is Claim 5, labelled Questionable: People value others on the basis of what they share, not on the basis of what they withhold. To its right, through Outference D - So What, labelled Strong, is Claim 6, labelled Good: Not everything that gives someone special status should be encouraged. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-5-eval2-2"}
+{{< include /outlines/ch06/Ch6_Ex5_Eval2_list.md >}}
+:::
+
+Because the rebutting defeater was successfully rebutted, we noted that the visiting team failed to show that the ultimate conclusion is false.
+
+We then turned our attention to the reasons offered in support of the conclusion.
+
+Evaluating Inference A with the Deconstruction Method, we decided that it was good. Claim 2, however, didn't fare as well. Recipes can, and often do, have other purposes.
+
+> "(2) The whole purpose of recipes is to provide people with good food, and (3) sharing recipes would provide people with good food most effectively so (1) recipes should be freely shared. I understand that some people deny that recipes should be shared, arguing that (4 r2) secret recipes give the recipe holder special status in their social group, but that's just wrong. (5) People value others on the basis of what they share, not on the basis of what they withhold. And besides, even if it were true, it wouldn't matter. (6) Not everything that gives someone special status should be encouraged."
+
+![The evaluated map: Claim 2 is false.](/images/ch06/Ch6_Ex5_Eval6.png){#fig-6-5-eval6-2 width=962px fig-alt="Argument map concluding: 1) Recipes should be freely shared, supported through Inference A2, labelled Strong, by Claims 'a' and b together. Claim 'a', the unstated subconclusion: Sharing recipes allows those recipes to serve their purpose most effectively. Claim 'a' is supported through Inference A1, labelled Strong, by Claims 2 and 3 together. Claim 2, labelled False: The whole purpose of recipes is to provide people with good food. Claim 3: Sharing recipes would provide people with good food most effectively. Claim b, the missing premise, labelled Good: Recipes should be handled in a way that allows them to serve their purpose most effectively. To the right, a red line from Claim 1, Outference B - Not So, leads to Claim 4 r2, in a gray box: Secret recipes give the recipe holder special status in their social group. Claim 4 r2 is opposed in two ways. Beneath it, through Outference C - Not So, labelled Strong, is Claim 5, labelled Questionable: People value others on the basis of what they share, not on the basis of what they withhold. To its right, through Outference D - So What, labelled Strong, is Claim 6, labelled Good: Not everything that gives someone special status should be encouraged. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-5-eval6-2"}
+{{< include /outlines/ch06/Ch6_Ex5_Eval6_list.md >}}
+:::
+
+Just as the visiting team failed to show that the conclusion is false, the home team failed to show that it's true.

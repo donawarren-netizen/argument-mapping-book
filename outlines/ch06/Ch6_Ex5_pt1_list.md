@@ -1,0 +1,4 @@
+- 1\) Recipes should be freely shared.
+    - Inference A
+        - 2\) The whole purpose of recipes is to provide people with good food. (Stopping Point)
+        - 3\) Sharing recipes would provide people with good food most effectively. (Stopping Point)

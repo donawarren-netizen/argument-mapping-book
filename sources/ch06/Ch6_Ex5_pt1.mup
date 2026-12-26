@@ -1,0 +1,58 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "1) Recipes should be freely shared.",
+   "attr": {
+    "style": {
+     "width": 223.409
+    },
+    "position": [
+     -354,
+     -574,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2) The whole purpose of recipes is to provide people with good food.",
+       "attr": {
+        "style": {
+         "width": 153.996
+        }
+       },
+       "id": 5
+      },
+      "2": {
+       "title": "3) Sharing  recipes would provide people with good food most effectively.",
+       "id": 6,
+       "attr": {
+        "style": {
+         "width": 165.994
+        }
+       }
+      }
+     },
+     "id": 4
+    }
+   },
+   "id": 3
+  }
+ },
+ "links": []
+}

@@ -1,0 +1,10 @@
+- 1\) Recipes should be freely shared.
+    - Inference A
+        - 2\) The whole purpose of recipes is to provide people with good food. (Stopping Point)
+        - 3\) Sharing recipes would provide people with good food most effectively. (Stopping Point)
+    - Outference B - Not So
+        - Role 2: 4) Secret recipes give the recipe holder special status in their social group.
+            - Outference C - Not So \[Strong\]
+                - 5\) People value others on the basis of what they share, not on the basis of what they withhold. \[Questionable\] (Stopping Point)
+            - Outference D - So What
+                - 6\) Not everything that gives someone special status should be encouraged. (Stopping Point)
