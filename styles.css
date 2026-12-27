@@ -174,6 +174,8 @@ body.quarto-dark .nav-page-text {
    (see @media print above). */
 .new-label, .new-label strong { color: #A4161A; }
 body.quarto-dark .new-label, body.quarto-dark .new-label strong { color: #FF8A80; }
+/* Outline links are inline-flex, which drops the space beside the label. */
+nav[role="doc-toc"] a.nav-link:has(.new-label) { display: inline-block !important; }
 
 /* ---------- WCAG 2.2 AA (Silktide, Dec 15) ----------
    2.4.7 Visible focus: Quarto leaves most links and buttons to the browser's

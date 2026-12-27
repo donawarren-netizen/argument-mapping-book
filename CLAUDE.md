@@ -135,6 +135,11 @@ base name), and any other images (e.g. flattened illustrations).
   `**NEW:**` and heading "NEW:" automatically; keep writing them as plain
   Markdown.
   (Replaces the Nov 6 "whole item bold, New:" convention.)
+- Partly new sections (Dona, Dec 27), so the outline shows where new material
+  is: a heading that isn't itself "NEW:" but has a `**NEW:**` item directly
+  under it ends with "(includes NEW)" (new-label.lua colors the NEW). Only the
+  closest heading, not its parents; not used for "Chapter N:" items. The note
+  under the title explains it.
 - Wording Dona wants in all handbooks (Nov 10): Constructing step 2 is
   "Research answers."; claim order is "Lead with the conclusion unless it would
   alienate your reader, in which case start with a claim that your reader would

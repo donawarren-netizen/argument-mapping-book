@@ -10,7 +10,7 @@ handbook: true
 :::
 :::
 
-*Note: Items that are new in Chapter 2 begin with "NEW:".*
+*Note: Items that are new in Chapter 2 begin with "NEW:". Headings of sections that are only partly new end with "(includes NEW)".*
 
 ## Important Concepts and Terms
 
@@ -106,7 +106,7 @@ inference line):
 -   \[conclusion\]. After all \[reason\].
 -   \[conclusion\]. This follows from \[reason\].
 
-## I) Recognizing an Argument
+## I) Recognizing an Argument (includes NEW)
 
 To recognize an argument, we ask "What is this passage doing? Is it
 trying to convince us that something is true?" If a passage is trying to
@@ -122,13 +122,13 @@ Analyzing an argument consists of correctly identifying the *claims*
 that compose the argument and accurately tracking the *connections*
 between those claims.
 
-### 1) Identify the Ultimate Conclusion
+### 1) Identify the Ultimate Conclusion (includes NEW)
 
 Identify the ultimate conclusion right away, if possible, **NEW:** but
 *don't map it right away* because the author might take their time
 getting there.
 
-### 2) Map the Argument as you Read
+### 2) Map the Argument as you Read (includes NEW)
 
 **NEW:** Starting at the beginning of the passage, identify claims that
 are part of the argument and map the connections between those claims,
@@ -234,7 +234,7 @@ connections that compose the argument.
 2.  Research answers.
 3.  Formulate the answer you accept.
 
-### Arguing in Favor of the Thesis
+### Arguing in Favor of the Thesis (includes NEW)
 
 4.  Identify one reason to accept that answer. If that reason isn't
     true, revise it.

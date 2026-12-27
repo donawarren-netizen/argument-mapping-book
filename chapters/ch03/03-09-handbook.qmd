@@ -10,7 +10,7 @@ handbook: true
 :::
 :::
 
-*Note: Items that are new in Chapter 3 begin with "NEW:".*
+*Note: Items that are new in Chapter 3 begin with "NEW:". Headings of sections that are only partly new end with "(includes NEW)".*
 
 ## Important Concepts and Terms
 
@@ -142,7 +142,7 @@ between those claims.
 Identify the ultimate conclusion right away, if possible, but *don't map
 it right away* because the author might take their time getting there.
 
-### 2) Map the Argument as you Read
+### 2) Map the Argument as you Read (includes NEW)
 
 Starting at the beginning of the passage, identify claims that are part
 of the argument and map the connections between those claims, following
@@ -204,7 +204,7 @@ connections that compose the argument.
     supporting it, trying to trace the problem to a premise or an
     inference.
 
-#### Premise
+#### Premise (includes NEW)
 
 -   An argument expects us *to accept* a premise, either because we
     think it's true or because we are willing to trust the author of the
@@ -228,7 +228,7 @@ connections that compose the argument.
 
 ### Evaluating Connections
 
-#### Inference
+#### Inference (includes NEW)
 
 -   *The Gully Test:* Ask: "If a perfectly gullible, perfectly rational
     person believed the claim(s) at the bottom of this inference line,
@@ -273,7 +273,7 @@ connections that compose the argument.
 2.  Research answers.
 3.  Formulate the answer you accept.
 
-### Arguing in Favor of the Thesis
+### Arguing in Favor of the Thesis (includes NEW)
 
 4.  Identify one reason to accept that answer. If that reason isn't
     true, revise it.
@@ -298,7 +298,7 @@ Our ultimate goal is to construct a good argument for our conclusion.
 
 -   You might want to leave a premise unstated.
 
-#### 2) Decide in what order you want to state the claims.
+#### 2) Decide in what order you want to state the claims. (includes NEW)
 
 -   Lead with the conclusion unless it would alienate your reader, in
     which case start with a claim that your reader would accept.

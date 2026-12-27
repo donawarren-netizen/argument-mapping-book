@@ -96,6 +96,9 @@ Entries written before Dec 4 use the old section numbers (introduction N.1, Exam
 ## 4.8 Handbook: Changing Our Minds (Dec 27)
 - New H3 "Changing Our Minds" before "Communicating an Argument", repeated from 3.9 at Dona's request; no label. See the Dec 27 entry in `notes/chapter-3-notes.md`.
 
+## 4.8 Handbook: "(includes NEW)" headings (Dec 27)
+- Six headings of partly new sections now end with "(includes NEW)" (Dona); sentence added to the note under the title (Claude's wording). See `notes/chapter-3-notes.md`.
+
 ## Sources saved (Dec 11)
 - Dona sent all Chapter 4 .mup and PDF files in one zip: 50 pairs, matching the 50 map images and outlines by name, one to one (the other 6 images in `images/ch04/` are illustrations). Ch4_Ch5_5and6 saved as Ch4_Ex5_5and6, as in 4.5. Saved in `sources/ch04/`. The converter's image from each is identical to the book's; its outline is identical except the known hand-fixes: "(blank claim)" → "? (conclusion not yet identified)" roots (Ch4_Ex2_2_and_3, Ch4_Ex4_2and3, Ch4_Ex4_5and6, Ch4_Ex5_3and4, Ch4_Ex5_5and6) and Independent_Reasons' Inference A before B. Book unchanged.
 
