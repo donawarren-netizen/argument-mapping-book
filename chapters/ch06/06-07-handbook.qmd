@@ -247,7 +247,8 @@ between those claims.
 
 Identify the ultimate conclusion right away, if possible, but *don't map
 it right away* because the author might take their time getting there.
-**Chapter 5:** The ultimate conclusion might be unstated.
+**Chapter 5:** If the ultimate conclusion isn't stated in the passage, fill it
+in yourself.
 
 ### 2) Map the Argument as you Read
 
@@ -255,9 +256,9 @@ Starting at the beginning of the passage, identify claims that are part
 of the argument and map the connections between those claims, following
 these general principles:
 
--   *Rephrase sentences*, *divide sentences into component claims*, **Chapter 4:**
-    *recognize repeated claims*, and *summarize passages* when identifying
-    claims, if necessary.
+-   *Rephrase sentences*, *divide sentences into component claims*, and **Chapter 4:**
+    *recognize repeated claims* when identifying claims, if
+    necessary.
 -   *Think about only two things at a time.*
 
     As soon as you have identified two things (which can be claims or
@@ -409,7 +410,7 @@ connections that compose the argument.
 
 -   A line of reasoning is good if and only if all of its premises and
     inferences are good (**NEW:** and all the objections have been
-    rebutted).
+    defeated).
 
 #### Chapter 4: Argument as a Whole
 
