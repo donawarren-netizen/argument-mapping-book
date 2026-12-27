@@ -111,3 +111,4 @@
 - Mentions Chapters 4 and 5.
 - Checks: web and Word renders with no warnings; fix-duplicate-ids 0 warnings; axe 0 violations light/dark, desktop/phone; no sideways scrolling; maps read fine in dark mode; Word file has 6.6 and its Figures 1–4 in the Chapter 6 appendix.
 - Dona (Dec 27): fixes approved; "Changing Our Minds" stays out of the recap to keep it short; closing paragraph added to the summary (her text: "Congratulations! … I've sincerely enjoyed working through these examples with you."). Section approved. Checks repeated, same results.
+- Later (Dona, Dec 27): closing paragraph now "learned how to" (was "learned about how to") and "quite an accomplishment!" (was a period).
