@@ -97,3 +97,17 @@
 - Checks: web and Word renders with no warnings; fix-duplicate-ids 0 warnings; axe 0 violations light/dark, desktop/phone; no sideways scrolling; maps read fine in dark mode; Word file has 6.5 after 6.4, Figures 1–13, and the Chapter 6 appendix has Section 6.5, Figures 1–13.
 - Dona (Dec 26) approved all six suggested changes, now made: (1) "recipes should *not* be freely shared (the denial of Claim 1)"; (2) "Very likely. Outference C is strong." (matches the maps); (3) summary "successfully defeated"; (4) added "(Don't confuse these with *rebuttals*, which are objections to objections.)"; (5) added "We don't even need to assess Claim 3."; (6) "objections to the reasoning (its premises or its inferences)". Section approved.
 - Checks after the changes: web and Word renders with no warnings; fix-duplicate-ids 0 warnings; axe 0 violations light/dark, desktop/phone; no sideways scrolling; Word file shows the new wording.
+
+## 6.6 Constructing Arguments (Dec 27)
+- Continues 5.9's argument. Topics: the construction procedure so far (steps 1–8) plus "Defending Against Objections" (9. Anticipate plausible objections; 10. Respond to those objections); an objection to Claim 1 (Claims 13 r2, 14 r2) and a So What response (Claims 15, 16); Communicating: stating the ultimate conclusion after all, placed right before the objection that targets it.
+- Dona sent the Word file, then 4 .mup, then 4 PDFs; all matched each other and the 4 Word images (Word's copy of the first lacks the period in two "(Leave Unstated)" notes). Ultimate_Unstated is 5.9's map (.mup identical, same PNG), copied to ch06.
+- Maps (4 figures): Ultimate_Unstated, Objection, Response, Map. Width 961px from the converter; shown at column width. Captions and alt text written by Claude.
+- Outlines fixed by hand: the line break before "(Leave Unstated.)" in Claim 1 made a space (Ultimate_Unstated, Objection, Response).
+- Changed for sense, flagged: "Does it follow from Claim 13 r2" (Word: "Claim 12 r2", which doesn't exist).
+- Typo fixes flagged: "by using the following procedure" (Word: "by following the following procedure"); "add this objection" (no "this"); "carries its own" ("it's"); "prevent us from forming" (no "from"; matches Claim 16); "only if avoiding dependence removes, or dramatically reduces" ("removed", "reduced"); "independent and autonomous" ("independent as autonomous", three times); "(9) social animals" ("Social", twice); "social animals because" (period before "because"); closing quotation mark added to the last passage. The Chapter 5 passage now matches 5.9 word for word.
+- Flagged to Dona, left as in Word: the procedure doesn't mention "Changing Our Minds" (added to 3.8 and the handbooks Dec 27); the summary is one sentence, with no closing line.
+- Other fixes: section number in the title; figures' Word sizes removed; Word line breaks made a paragraph break.
+- Saved Dona's 4 .mup and 4 PDFs in sources/ch06/.
+- Mentions Chapters 4 and 5.
+- Checks: web and Word renders with no warnings; fix-duplicate-ids 0 warnings; axe 0 violations light/dark, desktop/phone; no sideways scrolling; maps read fine in dark mode; Word file has 6.6 and its Figures 1–4 in the Chapter 6 appendix.
+- Waiting for Dona's answers.

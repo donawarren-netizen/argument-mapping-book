@@ -1,0 +1,74 @@
+# 6.6 Constructing Arguments
+
+So far, we've seen how to formulate and defend a thesis by using the following procedure.
+
+## Formulating the Thesis (our Conclusion)
+
+1.  Pose a question.
+2.  Research answers.
+3.  Formulate the answer you accept.
+
+## Arguing in Favor of the Thesis
+
+4.  Identify one reason to accept that answer. If that reason isn't true, revise it.
+5.  Supply a dependent reason to improve the inference. If that dependent reason isn't true, revise it.
+6.  If any of the claims require support, provide it.
+7.  Repeat the process until you arrive at claims that don't require support.
+8.  Supply a new line of reasoning by identifying another kind of reason to support a claim.
+
+Now, we can add the last two steps!
+
+## Defending Against Objections
+
+9.  Anticipate plausible objections.
+10. Respond to those objections.
+
+To practice defending against objections, let's consider the map of the argument that we constructed in Chapter 5. (The two separate branches are independent lines of reasoning introduced in Chapter 4. In Chapter 5, we decided that we could leave Claim 1 and Claim 10 unstated.)
+
+![The argument from Chapter 5, with Claims 1, 7, and 10 highlighted and marked "Leave Unstated."](/images/ch06/Ultimate_Unstated.png){#fig-6-6-chapter5 width=961px fig-alt="Argument map concluding: 1) We shouldn't aspire to be as independent and autonomous as possible, highlighted and marked Leave Unstated. Claim 1 is supported by Claims 2 and 4 together through Inference A, and separately by Claims 8 and 9 together through Inference E. Claim 2 is supported by Claim 3 through Inference B, Claim 4 is supported by Claim 5 through Inference C, and Claim 5 is supported by Claims 6 and 7 together through Inference D; Claim 7 is highlighted and marked Leave Unstated. Claim 8 is supported by Claim 10 through Inference F; Claim 10 is highlighted and marked Leave Unstated, and is supported by Claims 11 and 12 together through Inference G. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-6-chapter5"}
+{{< include /outlines/ch06/Ultimate_Unstated_list.md >}}
+:::
+
+Looking at this map, where do you think someone might level an objection? I could imagine someone objecting directly to our ultimate conclusion by saying "Depending on others makes us vulnerable to getting hurt because others can let us down." Let's add this objection to the map.
+
+![The argument with an objection to Claim 1: Claim 13 r2, supported by Claim 14 r2.](/images/ch06/Objection.png){#fig-6-6-objection width=961px fig-alt="Argument map concluding: 1) We shouldn't aspire to be as independent and autonomous as possible, highlighted and marked Leave Unstated. Claim 1 is supported by Claims 2 and 4 together through Inference A, and separately by Claims 8 and 9 together through Inference E. Claim 2 is supported by Claim 3 through Inference B, Claim 4 is supported by Claim 5 through Inference C, and Claim 5 is supported by Claims 6 and 7 together through Inference D; Claim 7 is highlighted and marked Leave Unstated. Claim 8 is supported by Claim 10 through Inference F; Claim 10 is highlighted and marked Leave Unstated, and is supported by Claims 11 and 12 together through Inference G. To the right, a red line from Claim 1, Outference H - Not So, leads to Claim 13 r2, in a gray box: Depending on others makes us vulnerable to getting hurt. Claim 13 r2 is supported through Inference I by Claim 14 r2, also in a gray box: Others can let us down. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-6-objection"}
+{{< include /outlines/ch06/Objection_list.md >}}
+:::
+
+Now, how might we respond to this objection? Well, it seems to me that Claim 14 r2 is true and that Inference I is strong, so I accept that Claim 13 r2 is true. But does Claim 13 r2 give us good reason to reject the ultimate conclusion? Does it follow from Claim 13 r2 that we should aspire to be as independent as possible? I suspect not.
+
+I wouldn't say "Ah! But the risk of getting hurt is *worth it*" because I think that's far too cavalier about the agony caused by ruptured relationships. I *would*, however, note that independence carries its *own* potential for hurt because it can prevent us from forming mutually enriching relationships. It's true that depending on others makes us vulnerable to hurt, but that's a reason to avoid dependence only if avoiding dependence removes, or dramatically reduces, this vulnerability. I doubt it does.
+
+Let's add that response to the map.
+
+![The argument with our response to the objection: Claim 15, supported by Claim 16, as a So What Objection to Claim 13 r2.](/images/ch06/Response.png){#fig-6-6-response width=961px fig-alt="Argument map concluding: 1) We shouldn't aspire to be as independent and autonomous as possible, highlighted and marked Leave Unstated. Claim 1 is supported by Claims 2 and 4 together through Inference A, and separately by Claims 8 and 9 together through Inference E. Claim 2 is supported by Claim 3 through Inference B, Claim 4 is supported by Claim 5 through Inference C, and Claim 5 is supported by Claims 6 and 7 together through Inference D; Claim 7 is highlighted and marked Leave Unstated. Claim 8 is supported by Claim 10 through Inference F; Claim 10 is highlighted and marked Leave Unstated, and is supported by Claims 11 and 12 together through Inference G. To the right, a red line from Claim 1, Outference H - Not So, leads to Claim 13 r2, in a gray box: Depending on others makes us vulnerable to getting hurt. Claim 13 r2 is supported through Inference I by Claim 14 r2, also in a gray box: Others can let us down. To the right of Claim 13 r2, under a red line, Outference J - So What, is Claim 15: Independence carries its own potential for hurt. Claim 15 is supported through Inference K by Claim 16: Independence can prevent us from forming mutually enriching relationships. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-6-response"}
+{{< include /outlines/ch06/Response_list.md >}}
+:::
+
+## Communicating the Argument
+
+Now that we have our argument mapped, we can write it down. Here's how we wrote this argument in Chapter 5, before we added the objection and response.
+
+> "Should we aspire to be as independent and autonomous as we can? Well, (3) gratitude and forgiveness require interdependence so (2) some virtues require a level of interdependence. And (4) we shouldn't aspire to anything that interferes with our attainment of virtue because (5) attaining virtues will bring us happiness since (6) virtues will attract friends to us. Additionally, (9) social animals shouldn't aspire to be as independent and autonomous as possible, and (8) human beings are social animals because (11) chimpanzees are our closest nonhuman relatives and (12) they are social animals."
+
+At that time, of course, we didn't state the ultimate conclusion, but because our objection directly *targets* that conclusion, it might be easier for our reader to follow us if we stated it now.
+
+![The same argument, with Claim 1 no longer marked "Leave Unstated."](/images/ch06/Map.png){#fig-6-6-full width=961px fig-alt="Argument map concluding: 1) We shouldn't aspire to be as independent and autonomous as possible. Claim 1 is supported by Claims 2 and 4 together through Inference A, and separately by Claims 8 and 9 together through Inference E. Claim 2 is supported by Claim 3 through Inference B, Claim 4 is supported by Claim 5 through Inference C, and Claim 5 is supported by Claims 6 and 7 together through Inference D; Claim 7 is highlighted and marked Leave Unstated. Claim 8 is supported by Claim 10 through Inference F; Claim 10 is highlighted and marked Leave Unstated, and is supported by Claims 11 and 12 together through Inference G. To the right, a red line from Claim 1, Outference H - Not So, leads to Claim 13 r2, in a gray box: Depending on others makes us vulnerable to getting hurt. Claim 13 r2 is supported through Inference I by Claim 14 r2, also in a gray box: Others can let us down. To the right of Claim 13 r2, under a red line, Outference J - So What, is Claim 15: Independence carries its own potential for hurt. Claim 15 is supported through Inference K by Claim 16: Independence can prevent us from forming mutually enriching relationships. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-6-full"}
+{{< include /outlines/ch06/Map_list.md >}}
+:::
+
+And let's end our affirmative argument with the ultimate conclusion because that will place it right before the objection that targets it.
+
+> "Should we aspire to be as independent and autonomous as we can? Well, (3) gratitude and forgiveness require interdependence so (2) some virtues require a level of interdependence. And (4) we shouldn't aspire to anything that interferes with our attainment of virtue because (5) attaining virtues will bring us happiness since (6) virtues will attract friends to us. Additionally, (9) social animals shouldn't aspire to be as independent and autonomous as possible, and (8) human beings are social animals because (11) chimpanzees are our closest nonhuman relatives and (12) they are social animals. This all goes to show that (1) we shouldn't aspire to be as independent and autonomous as possible. Of course, someone might disagree with this, noting that (13 r2) depending on others makes us vulnerable to getting hurt since (14 r2) others can let us down. And that's right. Depending on others *does* make us vulnerable to getting hurt, but that doesn't mean we should try to maximize our independence. After all, (16) independence can prevent us from forming mutually enriching relationships, so (15) it carries its own potential for hurt."
+
+## Summary of Constructing Arguments
+
+In this chapter, we learned that we should anticipate and respond to plausible objections when we construct an argument.
