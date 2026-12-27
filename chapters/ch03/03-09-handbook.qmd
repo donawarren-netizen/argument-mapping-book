@@ -283,7 +283,7 @@ connections that compose the argument.
 7.  Repeat the process until you arrive at claims that don't require
     support.
 
-### NEW: Changing our Minds
+### NEW: Changing Our Minds
 
 Our ultimate goal is to construct a good argument for our conclusion.
 

@@ -315,7 +315,7 @@ connections that compose the argument.
 8.  **NEW:** Supply a new line of reasoning by identifying another kind
     of reason to support a claim.
 
-### Changing our Minds
+### Changing Our Minds
 
 Our ultimate goal is to construct a good argument for our conclusion.
 
