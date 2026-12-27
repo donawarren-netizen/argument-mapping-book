@@ -110,6 +110,18 @@ You might be getting the feel for this now. It's largely a matter of:
 
 As with analyzing and evaluating arguments, constructing an argument involves doing a finite number of things repeatedly until you're finished. There's some art involved too, of course. Inspiration doesn't hurt. But you can go a *long* way with just a few skills and a procedure for applying them.
 
+## Changing Our Minds
+
+Throughout the process, it's important to remember what we're trying to do: **We're trying to construct a good argument for our conclusion**, not merely a convincing or impressive one. That's exactly why we should revise our supporting reasons if we think they aren't true, and critically evaluate the assumptions made by our inferences.
+
+But, of course, we might not be *successful* in the attempt to construct a good argument for our conclusion. No matter how hard we try, we might not be able to avoid including a supporting reason or assumption that strikes us as questionable.
+
+In that case, we need to consider why we haven't been able to construct a good argument. Maybe we haven't found the right evidence yet. That could be. But *maybe* we can't support our conclusion with a good argument because that conclusion is *false.* If our attempts to defend a conclusion consistently fail, we should seriously consider the possibility that our conclusion is wrong and see if some *other* answer to our initial question can be defended. **We should be open to changing our mind about the answer to our initial question.**
+
+Sometimes, though, changing our mind about the answer won't be enough because we won't be able to construct a good argument for *any* answer to that question. If we find ourselves in *that* predicament, we should reconsider the question itself, because some questions, in virtue of assuming something false about the world, just don't *have* a satisfactory answer, and it can be very hard to see that in advance.
+
+Suppose, for example, that this argument gets us interested in virtues, and we pose the question, "Which are better, the virtues that require interdependence or the virtues that don't?" It's at least possible that neither "The virtues that require interdependence are better than the virtues that don't" nor "The virtues that don't require interdependence are better than the virtues that do" can be supported by a strong argument, and if that turns out to be the case, we'd need to turn a critical eye to the question itself and see if it assumes something potentially untrue. Maybe, for instance, it doesn't make *sense* to say that some virtues are better or worse than others. Maybe ranking virtues depends too much on context, or maybe the virtues are simply too intertwined with each other to allow us to make that sort of comparison. In that case, **we should be open to changing our mind about the question we're asking**.
+
 ## Communicating the Argument
 
 Now that we have a map of our argument, we can communicate it in prose.

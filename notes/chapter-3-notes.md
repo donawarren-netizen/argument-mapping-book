@@ -90,6 +90,14 @@ Companion to `textbook-platform-plan.md` (workflow, decisions, conventions). Ent
 - Later change (Dona, Nov 27): heading "Sneak Peek: Inference Forms" renamed "Inference Form: Disjunctive Syllogism" (matches 4.5's "Inference Form: …" headings). 4.5 still says "In Chapter 3, we got a sneak peek at inference forms" (left as is). Checks: render with no warnings; axe 0 violations light/dark.
 - Later change (Dona, Dec 1): 3.7 heading back to "Sneak Peek: Inference Forms" — Dona formally introduces the Disjunctive Syllogism in Chapter 5 and wants Chapter 3 only to foreshadow inference forms, naming DS just in the "impress your friends" aside. Caption now "The general form of this inference: from \"P or Q\" and \"Not Q,\" conclude P." and Step 3 "It fits the inference form we took a sneak peek at above." (was "It's the Disjunctive Syllogism."); both wordings Claude's. The DS map image, its alt text and outline still label the inference "Disjunctive Syllogism" (in the .mup).
 
+## 3.8 and 3.9: Changing Our Minds (Dec 27)
+- Section numbers here are the current ones (3.8 Constructing Arguments, 3.9 Handbook). Dona edited Word copies of both and sent them back; no other wording differed from the book.
+- 3.8: new H2 "Changing Our Minds" before "Communicating the Argument": aim for a good argument; if we can't construct one, reconsider the answer; if we can't for any answer, reconsider the question (example: ranking virtues). Not added to 3.8's summary.
+- 3.9: new "NEW: Changing our Minds" (H3) after "Arguing in Favor of the Thesis". Repeated in 4.8 and 5.10 at Dona's request, unlabelled there (Chapter 3 is required).
+- Fixes flagged to Dona: 3.8 "assuming something false about the world" (Word: "something the false"); 3.9 "any answer to our question" (Word: "any answer to question"). Handbook's indented first sentence made a plain paragraph; a double line break in 3.8 made a paragraph break.
+- Dona decided against adding that failing to find a good argument doesn't show the answer is false: Chapter 1 already stresses that a bad argument tells us nothing about the conclusion's truth or falsity.
+- Checks: render with no warnings; all handbooks build; axe 0 violations light/dark, desktop/phone on 3.8, 3.9, 4.8, 5.10; no sideways scrolling; handbooks print from dark mode with their appendices.
+
 ## Sources saved (Dec 11)
 - Dona sent all Chapter 3 .mup and PDF files in one zip: 63 pairs, matching the 63 map images and outlines by name, one to one (the other 8 images in `images/ch03/` are illustrations). Saved in `sources/ch03/`. The converter's image from each is identical to the book's; its outline is identical except the four known hand-fixed roots ("(blank claim)" → "? (conclusion not yet identified)": Ch3_Ex3_3and4, Ch3_Ex4_2and4, Ch3_Ex5_2and3, Ch3_Ex6_3and4). Book unchanged.
 

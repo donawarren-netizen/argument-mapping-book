@@ -283,6 +283,15 @@ connections that compose the argument.
 7.  Repeat the process until you arrive at claims that don't require
     support.
 
+### NEW: Changing our Minds
+
+Our ultimate goal is to construct a good argument for our conclusion.
+
+-   If we can't construct a good argument for our conclusion, we should
+    reconsider the answer to our question.
+-   If we can't construct a good argument for any answer to our question,
+    we should reconsider the question itself.
+
 ### Communicating an Argument
 
 #### NEW: 1) Decide what claims you want to state.

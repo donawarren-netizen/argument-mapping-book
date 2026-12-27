@@ -315,6 +315,15 @@ connections that compose the argument.
 8.  **NEW:** Supply a new line of reasoning by identifying another kind
     of reason to support a claim.
 
+### Changing our Minds
+
+Our ultimate goal is to construct a good argument for our conclusion.
+
+-   If we can't construct a good argument for our conclusion, we should
+    reconsider the answer to our question.
+-   If we can't construct a good argument for any answer to our question,
+    we should reconsider the question itself.
+
 ### Communicating an Argument
 
 #### 1) Decide what claims you want to state.
