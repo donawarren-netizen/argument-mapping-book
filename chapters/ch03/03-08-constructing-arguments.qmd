@@ -176,7 +176,7 @@ In this chapter we learned more about how to construct arguments of our own. In 
 2) Improving the resulting inference by supplying a dependent reason, if necessary.
 3) Repeating the process if it looks like any of the currently unsupported claims require support.
 
-Our ultimate goal is to construct a good argument for our conclusion.
+We noted that our ultimate goal is to construct a good argument for our conclusion.
 
 - If we can't construct a good argument for our conclusion, we should reconsider the answer to our question.
 - If we can't construct a good argument for any answer to our question, we should reconsider the question itself.

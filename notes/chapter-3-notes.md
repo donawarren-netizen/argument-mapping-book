@@ -98,6 +98,7 @@ Companion to `textbook-platform-plan.md` (workflow, decisions, conventions). Ent
 - Dona decided against adding that failing to find a good argument doesn't show the answer is false: Chapter 1 already stresses that a bad argument tells us nothing about the conclusion's truth or falsity.
 - Checks: render with no warnings; all handbooks build; axe 0 violations light/dark, desktop/phone on 3.8, 3.9, 4.8, 5.10; no sideways scrolling; handbooks print from dark mode with their appendices.
 - Dona approved the typo fixes (Dec 27) and asked for two changes: "Our" capitalized in the handbooks' heading (3.9, 4.8, 5.10), matching 3.8; and the handbook's wording (goal sentence and two bullets) added to 3.8's summary, after the numbered construction steps. Checks repeated, same results.
+- Later (Dona, Dec 27): in 3.8's summary the goal sentence now begins "We noted that our ultimate goal is…"; the handbooks keep "Our ultimate goal is…".
 
 ## Sources saved (Dec 11)
 - Dona sent all Chapter 3 .mup and PDF files in one zip: 63 pairs, matching the 63 map images and outlines by name, one to one (the other 8 images in `images/ch03/` are illustrations). Saved in `sources/ch03/`. The converter's image from each is identical to the book's; its outline is identical except the four known hand-fixed roots ("(blank claim)" → "? (conclusion not yet identified)": Ch3_Ex3_3and4, Ch3_Ex4_2and4, Ch3_Ex5_2and3, Ch3_Ex6_3and4). Book unchanged.
