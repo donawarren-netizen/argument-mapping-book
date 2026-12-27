@@ -1,0 +1,3 @@
+- 1\) Claim
+    - Outference A - Not So
+        - Role 2: 2) Objection (Stopping Point)

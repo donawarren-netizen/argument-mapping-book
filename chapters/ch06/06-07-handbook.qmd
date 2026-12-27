@@ -1,0 +1,481 @@
+---
+handbook: true
+---
+
+# 6.7 Chapter 6 Handbook
+
+::: {.content-visible when-format="html"}
+::: {.handbook-download}
+[Download this handbook (Word)](/downloads/Chapter-6-Handbook.docx){download="Chapter-6-Handbook.docx"} · or print this page; the text descriptions of the maps are printed in an appendix at the end.
+:::
+:::
+
+*Note: Items that are new in Chapter 6 begin with "NEW:". Headings of sections that are only partly new end with "(includes NEW)". Items from Chapters 4 and 5 begin with "Chapter 4:" or "Chapter 5:".*
+
+## Important Concepts and Terms
+
+-   An *argument* is a unit of reasoning that attempts to establish that
+    one claim is true by citing other claims as evidence.
+-   Arguments are composed of *claims* and *connections* between the
+    claims.
+-   An *argument map* displays the claims and connections that compose
+    the argument.
+
+![An argument map with an ultimate conclusion, a subconclusion, three premises, two lines of reasoning, and two objections.](/images/ch06/Ch6_Handbook.png){#fig-6-7-map width=293px fig-alt="Argument map with 1) Claim at the top, supported by 2) Claim and 4) Claim together through Inference A, and separately by 5) Claim through Inference C; 2) Claim is supported by 3) Claim through Inference B. 5) Claim is opposed in two ways. Beneath it, a red line, Outference D - Not So, leads to 6 r2) Claim, in a gray box. To its right, under a red line, Outference E - So What, is 7 r2) Claim, also in a gray box. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-7-map"}
+{{< include /outlines/ch06/Ch6_Handbook_list.md >}}
+:::
+
+### Claims
+
+-   In an argument map, claims are written in boxes.
+
+#### Ultimate Conclusion (or Conclusion)
+
+-   The ultimate conclusion is the main claim that the argument tries to
+    establish as true.
+-   In an argument map, the ultimate conclusion will be at the top, with
+    no claims above it.
+
+#### Subconclusion
+
+-   A subconclusion is a claim that is used to support the ultimate
+    conclusion and that is supported by other claims in the argument.
+-   In an argument map, subconclusions will be in the middle, with
+    claims above them and claims below them.
+
+#### Premise
+
+-   A premise is a claim that is used to support the ultimate conclusion
+    and that the argument assumes to be true without providing support
+    for it.
+-   In an argument map, premises will be at the bottom, with no claims
+    below them.
+
+#### NEW: Objections
+
+-   An objection is a claim that challenges the truth or ability of
+    another claim.
+-   Objections to the main argument are often introduced with language
+    that distances them from the author of the argument, e.g., "Others
+    might say that..." "One could wonder whether..."
+-   In an argument map, objections to the main argument will often be
+    distinguished in some way from claims that compose the main
+    argument.
+
+### Connections
+
+-   In an argument map, connections are represented as lines connecting
+    the boxes.
+
+#### Inference
+
+-   An inference is the connection between a claim or set of claims
+    (which we can call "R" for "reason") and another claim (which we can
+    call "C" for "conclusion"), when the truth of R is supposed to
+    establish that C is true.
+
+![An inference from a reason to a conclusion.](/images/ch06/Inference.png){#fig-6-7-inference width=139px fig-alt="Argument map with 1) Conclusion at the top, connected by Inference A to 2) Reason below. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-7-inference"}
+{{< include /outlines/ch06/Inference_list.md >}}
+:::
+
+##### Inference Indicator Expressions
+
+A Conclusion Indicator introduces a conclusion (a claim at the top of an
+inference line):
+
+-   \[reason\]. Therefore \[conclusion\].
+-   \[reason\]. Thus \[conclusion\].
+-   \[reason\]. Consequently \[conclusion\].
+-   \[reason\]. Hence \[conclusion\].
+-   \[reason\], so \[conclusion\] / \[reason\], and so \[conclusion\].
+-   \[reason\] implies \[conclusion\].
+-   \[reason\] which means that \[conclusion\].
+-   \[reason\] which goes to show that \[conclusion\].
+-   \[reason\]. As a result, \[conclusion\].
+-   \[reason\]. That's why \[conclusion\].
+-   \[reason\]. It follows that \[conclusion\].
+
+A Reason Indicator introduces a reason (a claim at the bottom of an
+inference line):
+
+-   \[conclusion\] because \[reason\]. / Because \[reason\],
+    \[conclusion\].
+-   \[conclusion\] since \[reason\]. / Since \[reason\], \[conclusion\].
+-   \[conclusion\] assuming that \[reason\]. / Assuming that \[reason\],
+    \[conclusion\].
+-   \[conclusion\] given that \[reason\]. / Given that \[reason\],
+    \[conclusion\].
+-   \[conclusion\] inasmuch as \[reason\]. / Inasmuch as \[reason\],
+    \[conclusion\].
+-   \[conclusion\] in view of the fact that \[reason\]. / In view of the
+    fact that \[reason\], \[conclusion\].
+-   \[conclusion\]. The reason is that \[reason\].
+-   \[conclusion\]. After all \[reason\].
+-   \[conclusion\]. This follows from \[reason\].
+
+#### Dependent Reasons
+
+-   Dependent reasons can't support a conclusion individually but
+    together they can.
+
+![Two dependent reasons working together to support a conclusion.](/images/ch06/Dependent_Reasons.png){#fig-6-7-dependent width=369px fig-alt="Argument map with 1) Conclusion at the top, supported by 2) Dependent Reason and 3) Dependent Reason together through Inference A. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-7-dependent"}
+{{< include /outlines/ch06/Dependent_Reasons_list.md >}}
+:::
+
+##### Dependent Reason Indicator Expressions
+
+-   \[dependent reason\] and \[dependent reason\]
+-   \[dependent reason\] but \[dependent reason\]
+
+#### Chapter 4: Independent Reasons
+
+-   Independent reasons can support a conclusion individually.
+
+![Two independent reasons, each supporting the conclusion through its own inference.](/images/ch06/Independent_Reasons.png){#fig-6-7-independent width=391px fig-alt="Argument map with 1) Conclusion at the top, supported separately by 2) Independent Reason through Inference A and by 3) Independent Reason through Inference B. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-7-independent"}
+{{< include /outlines/ch06/Independent_Reasons_list.md >}}
+:::
+
+##### Independent Reason Indicator Expressions
+
+-   \[independent reason\]. Additionally, \[independent reason\].
+-   \[independent reason\]. Furthermore, \[independent reason\].
+-   \[independent reason\]. Besides, \[independent reason\].
+-   For one thing, \[independent reason\]. For another thing,
+    \[independent reason\].
+
+#### NEW: Outference (Not So)
+
+-   If an argument considers objections, there are multiple "teams" in
+    play: the home team that supports the conclusion, and the visiting
+    team that opposes the home team. We can indicate which team a claim
+    is on by noting that it occupies a different role.
+-   A Not So Outference is the connection between a claim or set of
+    claims (which we can call "O" for "objection") and another claim
+    (which we can call "C" for "claim"), when the truth of O is supposed
+    to establish that C is false.
+-   A Not So Objection asserts that the claim above it is ***untrue***.
+
+![A Not So Objection to a claim.](/images/ch06/Outference_Not_So.png){#fig-6-7-not-so width=148px fig-alt="Argument map with 1) Claim at the top, connected by a red line, Outference A - Not So, to 2 r2) Objection below, in a gray box. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-7-not-so"}
+{{< include /outlines/ch06/Outference_Not_So_list.md >}}
+:::
+
+##### Outference (Not So) Indicator Expressions
+
+-   \[claim\]. But that's *not so* because \[objection\].
+-   \[claim\] isn't true because \[objection\].
+-   \[claim\] is false because \[objection\].
+
+#### NEW: Outference (So What)
+
+-   If an argument considers objections, there are multiple "teams" in
+    play: the home team that supports the conclusion, and the visiting
+    team that opposes the home team. We can indicate which team a claim
+    is on by noting that it occupies a different role.
+-   A So What Outference is the connection between a claim or set of
+    claims (which we can call "O" for "objection") and the claim or set
+    of claims to the left of it (which we can call "C" for "claim(s)")
+    when the truth of O is taken to establish that C fails to do the
+    work in the argument that it's supposed to do.
+-   A So What Objection asserts that the claim or set of claims to its
+    left is ***unable*** to fulfill the role that it attempts to play.
+-   There are four roles that a claim or set of claims might attempt to
+    play: (i) Support, (ii) Not So Objection, (iii) So What Objection to
+    Support, and (iv) So What Objection to Not So Objection. A So What
+    Objection can challenge each role.
+
+![Role (i): A So What Objection to support.](/images/ch06/Outference_So_What_1.png){#fig-6-7-so-what-1 width=255px fig-alt="Argument map with 1) Claim at the top, supported by 2) Claim(s) through Inference A. To the right of 2) Claim(s), under a red line, Outference B - So What, is 3 r2) Objection, in a gray box. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-7-so-what-1"}
+{{< include /outlines/ch06/Outference_So_What_1_list.md >}}
+:::
+
+![Role (ii): A So What Objection to a Not So Objection.](/images/ch06/Outference_So_What_2.png){#fig-6-7-so-what-2 width=256px fig-alt="Argument map with 1) Claim at the top, opposed by 2 r2) Claim(s), in a gray box, through Outference A - Not So. To the right of 2 r2) Claim(s), under a red line, Outference B - So What, is 3) Objection. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-7-so-what-2"}
+{{< include /outlines/ch06/Outference_So_What_2_list.md >}}
+:::
+
+![Role (iii): A So What Objection to a So What Objection to support.](/images/ch06/Outference_So_What_3.png){#fig-6-7-so-what-3 width=375px fig-alt="Argument map with 1) Claim at the top, supported by 2) Claim(s) through Inference A. To the right of 2) Claim(s), under a red line, Outference B - So What, is 3 r2) Objection, in a gray box. To the right of 3 r2) Objection, under a second red line, Outference C - So What, is 4) Objection. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-7-so-what-3"}
+{{< include /outlines/ch06/Outference_So_What_3_list.md >}}
+:::
+
+![Role (iv): A So What Objection to a So What Objection to a Not So Objection.](/images/ch06/Outference_So_What_4.png){#fig-6-7-so-what-4 width=391px fig-alt="Argument map with 1) Claim at the top, opposed by 2 r2) Claim(s), in a gray box, through Outference A - Not So. To the right of 2 r2) Claim(s), under a red line, Outference B - So What, is 3) Objection. To the right of 3) Objection, under a second red line, Outference C - So What, is 4 r2) Objection, in a gray box. A full text description is provided."}
+
+::: {.map-outline fig="fig-6-7-so-what-4"}
+{{< include /outlines/ch06/Outference_So_What_4_list.md >}}
+:::
+
+##### Outference (So What) Indicator Expressions
+
+-   Maybe \[claim(s)\], but *so what* (that doesn't matter) because
+    \[objection\].
+-   Just because \[claim(s)\], it doesn't follow that \[claim\] is true
+    / false because \[objection\].
+-   Even if \[claim(s)\], it wouldn't follow that \[claim\] is true /
+    false because \[objection\].
+
+## I) Recognizing an Argument
+
+To recognize an argument, we ask "What is this passage doing? Is it
+trying to convince us that something is true?" If a passage is trying to
+convince us that something is true, it contains an argument.
+
+-   Not all passages that contain inference indicator expressions are
+    arguments (because explanations can contain them too).
+-   **Chapter 4:** Not all arguments contain inference indicator expressions
+    (because inferences aren't always indicated).
+
+## II) Analyzing an Argument
+
+Analyzing an argument consists of correctly identifying the *claims*
+that compose the argument and accurately tracking the *connections*
+between those claims.
+
+### 1) Identify the Ultimate Conclusion
+
+Identify the ultimate conclusion right away, if possible, but *don't map
+it right away* because the author might take their time getting there.
+**Chapter 5:** The ultimate conclusion might be unstated.
+
+### 2) Map the Argument as you Read
+
+Starting at the beginning of the passage, identify claims that are part
+of the argument and map the connections between those claims, following
+these general principles:
+
+-   *Rephrase sentences*, *divide sentences into component claims*, **Chapter 4:**
+    *recognize repeated claims*, and *summarize passages* when identifying
+    claims, if necessary.
+-   *Think about only two things at a time.*
+
+    As soon as you have identified two things (which can be claims or
+    combinations of claims), identify and represent the connection
+    between those two things, thereby transforming them into one thing.
+
+-   *Inference indicators trump everything else.*
+
+    As soon as you see an inference indicator, represent it (unless it's
+    connected to the ultimate conclusion; see point 1 above).
+
+-   *Use the Principle of Proximity.*
+
+    If two claims are near each other in the passage, there's a good
+    chance that they will be near each other in the map.
+
+-   *Supply conclusions.*
+
+    When faced with dependent reasons, determine the claim that follows
+    from them. **Chapter 5:** If that claim isn't stated in the passage, fill
+    it in yourself.
+
+### 3) Continue to the End
+
+Continue mapping as you read until the argument is mapped.
+
+## III) Evaluating an Argument
+
+We've seen that an argument is a unit of reasoning that attempts to
+establish that one claim is true by citing other claims as evidence, so
+an argument is good if and only if it succeeds in establishing that this
+claim is probably true.
+
+Evaluating an argument consists of correctly assessing the claims and
+connections that compose the argument.
+
+### Where to Start
+
+-   If a claim or connection strikes us as confusing or incorrect, it's
+    a good idea to start our evaluation there.
+-   If nothing strikes us as confusing or incorrect, it's a good idea to
+    start evaluating the argument at the top of the map and work our way
+    down, beginning with the inference(s) closest to the ultimate
+    conclusion.
+
+### Evaluating Claims
+
+#### Ultimate Conclusion & Subconclusions
+
+-   An argument expects us *to be convinced of* a conclusion by the
+    reasoning presented in the argument.
+-   If we disagree with a conclusion, we should inspect the reasoning
+    supporting it, trying to trace the problem to a premise or an
+    inference.
+
+#### Premise
+
+-   An argument expects us *to accept* a premise, either because we
+    think it's true or because we are willing to trust the author of the
+    argument.
+-   Ask:
+    1)  "Is this true?"
+
+        ("If F then B" is *false* if F can be true and B can be false at
+        the same time.)
+
+        If not, we can say, "This argument assumes P, and P is false
+        because \[reasons for P's falsity\]."
+
+    2)  "Could someone who doesn't already believe the ultimate
+        conclusion think this is true?"
+
+        If not, we can say, "This argument assumes P, and that assumes
+        the conclusion U because \[explain how belief in P presupposes
+        belief in U / explain why people who don't believe U won't
+        believe P\]."
+
+### Evaluating Connections
+
+#### Inference
+
+-   *The Gully Test:* Ask: "If a perfectly gullible, perfectly rational
+    person believed the claim(s) at the bottom of this inference line,
+    how likely would that person be to accept the claim at the top of
+    this inference line on that basis?"
+
+    (If the conclusion of the inference is an "If... then..." sentence,
+    we can ask "If a perfectly gullible person believed the claim(s) at
+    the bottom of the inference line, and believed the front part of the
+    'If... then...' conclusion, how likely would that person be to
+    believe the back part of the 'If... then...' conclusion?")
+
+-   If an inference between reason R and conclusion C is bad, we can
+    say, "Just because R, it doesn't follow that C because \[explain how
+    R can be true and C false at the same time\]," or "Even if R, it
+    wouldn't follow that C because \[explain how R can be true and C
+    false at the same time\]."
+-   *Missing Premises:* We can also supply and evaluate the missing
+    premise assumed by the inference.
+-   If an inference is bad, we can say, "This inference assumes P and P
+    is false because \[reasons for P's falsity\]."
+-   **Chapter 4:** *Inference Forms:* When appropriate, we can evaluate an
+    inference by identifying the form of the inference.
+-   If an inference is bad, we can say, "This inference commits the
+    \[identify the fallacy\]."
+-   **Chapter 5:** *Deconstruction:* If an inference is puzzling, we can
+    identify the missing subconclusion that follows from the reasons and
+    evaluate the inference segment from that missing subconclusion to
+    the original conclusion using the Missing Premise Method.
+
+#### NEW: Outference (Not So)
+
+-   *Reverse Gully:* Ask, "If a perfectly gullible, perfectly rational
+    person believed the claim(s) at the bottom of this outference line,
+    how likely would that person be to reject the claim at the top of
+    this outference line on that basis?"
+-   *Inference to the Negation:* Consider the *inference* that would take
+    you from the claim(s) at the bottom of the outference line to the
+    *negation* of the claim at the top of the outference line and
+    evaluate that inference.
+
+#### NEW: Outference (So What)
+
+-   For a So What Outference to a supporting reason or Not So Objection:
+    -   *Reverse Gully:* Ask, "If a perfectly gullible, perfectly
+        rational person believed the claim to the right, how likely would
+        that person be to think that the claim to the left fails to
+        support or object to the claim above it?"
+    -   *Inference to "It's possible that \[claim to the left\] is true
+        but \[claim above\] is false (if the claim to the left attempts
+        to support the claim above) or true (if the claim to the left
+        attempts to undermine the claim above)":* Consider the
+        *inference* that would take you from the claim to the right to
+        the sentence "It's possible that \[claim to the left\] is true
+        but \[claim above\] is false (if the claim to the left attempts
+        to support the claim above) or true (if the claim to the left
+        attempts to undermine the claim above)" and evaluate that
+        inference.
+-   For a So What Outference to a So What Objection:
+    -   *Modified Reverse Gully:* Ask, "If a perfectly gullible,
+        perfectly rational person believed the claim to the right, how
+        likely would that person be to think that the claim to the left
+        fails to undermine the force of the original supporting reason or
+        Not So Objection?"
+
+### Evaluating Combinations
+
+#### Chapter 4: Line of Reasoning (or path to the ultimate conclusion) (includes NEW)
+
+-   A line of reasoning is good if and only if all of its premises and
+    inferences are good (**NEW:** and all the objections have been
+    rebutted).
+
+#### Chapter 4: Argument as a Whole
+
+-   An argument is good if and only if it has at least one good line of
+    reasoning.
+
+### Implications for the Ultimate Conclusion
+
+-   If we think that an argument is good, we should be inclined to think
+    that the ultimate conclusion is true.
+-   If we think that an argument is bad, that tells us nothing about the
+    truth or falsity of the ultimate conclusion.
+
+## IV) Constructing an Argument
+
+### Formulating the Thesis (our Conclusion)
+
+1.  Pose a question.
+2.  Research answers.
+3.  Formulate the answer you accept.
+
+### Arguing in Favor of the Thesis
+
+4.  Identify one reason to accept that answer. If that reason isn't
+    true, revise it.
+5.  Supply a dependent reason to improve the inference. If that
+    dependent reason isn't true, revise it.
+6.  If any of the claims require support, provide it.
+7.  Repeat the process until you arrive at claims that don't require
+    support.
+8.  **Chapter 4:** Supply a new line of reasoning by identifying another kind
+    of reason to support a claim.
+
+### NEW: Defending Against Objections
+
+9.  Anticipate plausible objections.
+10. Respond to those objections.
+
+### Changing Our Minds
+
+Our ultimate goal is to construct a good argument for our conclusion.
+
+-   If we can't construct a good argument for our conclusion, we should
+    reconsider the answer to our question.
+-   If we can't construct a good argument for any answer to our question,
+    we should reconsider the question itself.
+
+### Communicating an Argument
+
+#### 1) Decide what claims you want to state.
+
+-   You might want to leave a premise (**Chapter 5:** or a conclusion)
+    unstated.
+
+#### 2) Decide in what order you want to state the claims.
+
+-   Lead with the conclusion unless it would alienate your reader, in
+    which case start with a claim that your reader would accept.
+    **Chapter 4:** You may put the conclusion between lines of reasoning.
+-   Try to write in a way that allows you to lift your finger as seldom
+    as possible when you trace the reasoning on your map. When you do
+    need to lift your finger, consider repeating a claim to make the
+    proximity of the claims in your passage reflect the proximity of the
+    claims in your map.
+
+#### 3) Make the connections clear.
+
+-   Make the connections between the claims clear to your audience by
+    using indicator expressions (**Chapter 4:** when appropriate).

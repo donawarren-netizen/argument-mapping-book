@@ -1,0 +1,5 @@
+- 1\) Claim
+    - Inference A
+        - 2\) Claim(s)
+            - Outference B - So What
+                - Role 2: 3) Objection (Stopping Point)

@@ -1,0 +1,81 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "1) Claim",
+   "attr": {
+    "position": [
+     -29,
+     -22,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting",
+      "parentConnector": {
+       "label": "Inference A"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2) Claim(s)",
+       "id": 3,
+       "ideas": {}
+      },
+      "2": {
+       "title": "group",
+       "id": 8,
+       "attr": {
+        "contentLocked": true,
+        "group": "opposing",
+        "parentConnector": {
+         "label": "Outference B - So What"
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "3 r2) Objection",
+         "id": 9,
+         "attr": {
+          "style": {
+           "background": "#eceaea"
+          }
+         }
+        },
+        "2": {
+         "title": "group",
+         "id": 10,
+         "attr": {
+          "contentLocked": true,
+          "group": "opposing",
+          "parentConnector": {
+           "label": "Outference C - So What"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "4) Objection",
+           "id": 11
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "links": []
+}

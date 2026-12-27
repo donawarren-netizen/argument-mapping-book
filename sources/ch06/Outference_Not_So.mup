@@ -1,0 +1,46 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "1) Claim",
+   "id": 3,
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 4,
+     "attr": {
+      "contentLocked": true,
+      "group": "opposing",
+      "parentConnector": {
+       "label": "Outference A - Not So"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2 r2) Objection",
+       "id": 5,
+       "attr": {
+        "style": {
+         "background": "#eceaea"
+        }
+       }
+      }
+     }
+    }
+   },
+   "attr": {
+    "position": [
+     -102,
+     -21.99999237060547,
+     1
+    ]
+   }
+  }
+ },
+ "links": []
+}

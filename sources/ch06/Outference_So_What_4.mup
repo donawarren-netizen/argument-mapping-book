@@ -1,0 +1,86 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "2": {
+   "title": "1) Claim",
+   "ideas": {
+    "1": {
+     "title": "group",
+     "attr": {
+      "contentLocked": true,
+      "group": "opposing",
+      "parentConnector": {
+       "label": "Outference A - Not So"
+      }
+     },
+     "ideas": {
+      "1": {
+       "title": "2 r2) Claim(s)",
+       "attr": {
+        "style": {
+         "background": "#eceaea"
+        }
+       },
+       "ideas": {},
+       "id": 5
+      },
+      "2": {
+       "title": "group",
+       "attr": {
+        "contentLocked": true,
+        "group": "opposing",
+        "parentConnector": {
+         "label": "Outference B - So What"
+        }
+       },
+       "ideas": {
+        "1": {
+         "title": "3) Objection",
+         "id": 7
+        },
+        "2": {
+         "title": "group",
+         "attr": {
+          "contentLocked": true,
+          "group": "opposing",
+          "parentConnector": {
+           "label": "Outference C - So What"
+          }
+         },
+         "ideas": {
+          "1": {
+           "title": "4 r2) Objection",
+           "attr": {
+            "style": {
+             "background": "#eceaea"
+            }
+           },
+           "id": 9
+          }
+         },
+         "id": 8
+        }
+       },
+       "id": 6
+      }
+     },
+     "id": 4
+    }
+   },
+   "id": 3,
+   "attr": {
+    "position": [
+     -274.9962463378906,
+     -174.99813079833984,
+     1
+    ]
+   }
+  }
+ },
+ "links": []
+}

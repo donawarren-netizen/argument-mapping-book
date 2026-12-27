@@ -1,0 +1,12 @@
+- 1\) Claim
+    - Inference A
+        - 2\) Claim
+            - Inference B
+                - 3\) Claim (Stopping Point)
+        - 4\) Claim (Stopping Point)
+    - Inference C
+        - 5\) Claim
+            - Outference D - Not So
+                - Role 2: 6) Claim (Stopping Point)
+            - Outference E - So What
+                - Role 2: 7) Claim (Stopping Point)
