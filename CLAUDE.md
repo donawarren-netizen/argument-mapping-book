@@ -174,3 +174,8 @@ base name), and any other images (e.g. flattened illustrations).
   too; read one paragraph at a time (Chrome cuts off long passages); try it
   on a few pages on the working branch first; ask the accessibility office.
   Must pass axe and Silktide in light and dark mode.
+  Trial built at Dona's request (Dec 28), Preface only, NOT published: code in
+  `tools/listen-trial/` (nothing in the book refers to it);
+  `python3 tools/listen-trial/build.py <out.html>` makes a one-file page to
+  send her. Tested with a simulated voice; axe clean. Not yet tried with a real
+  voice or screen reader. Awaiting her verdict; next would be a section with maps.

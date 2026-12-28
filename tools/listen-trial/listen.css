@@ -1,0 +1,37 @@
+/* "Listen" button (trial) */
+.listen-player { margin: 0 0 1.5rem; min-height: 44px; }
+.listen-controls { display: inline-flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+/* While reading, the controls stay in the corner of the window. The empty
+   space they leave keeps its height, so the text doesn't jump. */
+.listen-player.active .listen-controls {
+  position: fixed; right: 1rem; bottom: 1rem; z-index: 1030;
+  padding: 0.5rem; border-radius: 8px;
+  background: #ffffff; border: 1px solid #6c757d;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+body.quarto-dark .listen-player.active .listen-controls { background: #222222; border-color: #adb5bd; }
+.listen-player button {
+  min-height: 44px; min-width: 44px; padding: 0.4rem 1rem;
+  border: 1px solid #1a56c4; border-radius: 6px;
+  background: #1a56c4; color: #ffffff; font-weight: 600;
+}
+.listen-player button.listen-stop { background: #ffffff; color: #1a56c4; }
+.listen-player button[hidden] { display: none; }
+.listen-status:not(:empty) { margin: 0.5rem 0 0; }
+/* The paragraph being read: a tint plus a bar at the side (not color alone) */
+.listen-now {
+  background-color: #fff3bf !important; color: #212529 !important;
+  box-shadow: -4px 0 0 4px #fff3bf, -8px 0 0 4px #1a56c4;
+}
+body.quarto-dark .listen-now {
+  background-color: #33415c !important; color: #ffffff !important;
+  box-shadow: -4px 0 0 4px #33415c, -8px 0 0 4px #8ab4f8;
+}
+.listen-now a { color: #17479e !important; }
+body.quarto-dark .listen-now a { color: #b9d2ff !important; }
+/* Keep keyboard focus from landing behind the floating controls */
+html.listen-active { scroll-padding-bottom: 6rem; }
+@media print {
+  .listen-player { display: none !important; }
+  .listen-now { box-shadow: none !important; }
+}
