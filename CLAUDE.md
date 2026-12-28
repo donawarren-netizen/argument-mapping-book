@@ -182,3 +182,17 @@ base name), and any other images (e.g. flattened illustrations).
   speed and starting partway through a page. Shelved in favor of a "Listening to
   This Book" section in the Preface (steps checked by web search Dec 28, from the
   makers' help pages where possible; menus change, so recheck now and then).
+- "Drawn by the student" exercises (Dec 28): Dona has old exercises to turn into
+  map-drawing pages using Simon Cullen's drawing board (draft:
+  live-maps-draft-7k3q.pages.dev/draw/4-4/). First trial, NOT published:
+  `tools/exercise-trial/` (animal-welfare.json = Dona's passage and map; the
+  numbering, questions and replies are Claude's drafts), maps in
+  `sources/exercises/`. `build.py` makes a one-file page to send her; it fetches
+  Simon's code, which stays out of this repository until he gives permission
+  (Dona is asking him, also for the original files). Limits: one right map per
+  exercise, claims supplied, no So What Objections, nothing saved or graded; the
+  "Try" step's messages only fit two independent lines of reasoning. Use only
+  terms the chapter has covered ("independent reasons" is Chapter 4). Test
+  keyboard-only, wrong maps, and axe while a claim is selected. Still to decide:
+  where exercises go (Claude suggests an "Exercises" page at the end of each
+  chapter). Before publishing: Silktide and a screen reader user's trial.

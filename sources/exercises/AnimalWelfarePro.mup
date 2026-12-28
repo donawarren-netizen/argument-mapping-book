@@ -1,0 +1,93 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "We shouldn't use animals for our own purposes.",
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "We shouldn't use animals for our own purposes.",
+   "attr": {
+    "style": {
+     "width": 193.987
+    }
+   },
+   "ideas": {
+    "1": {
+     "id": 2,
+     "title": "group",
+     "attr": {
+      "group": "supporting",
+      "contentLocked": true
+     },
+     "ideas": {
+      "1": {
+       "id": 3,
+       "title": "Animals have intrinsic value.",
+       "attr": {
+        "style": {
+         "width": 184.991
+        }
+       },
+       "ideas": {
+        "1": {
+         "id": 4,
+         "title": "group",
+         "attr": {
+          "group": "supporting",
+          "contentLocked": true
+         },
+         "ideas": {
+          "1": {
+           "id": 5,
+           "title": "Animals are experiencing subjects of a life.",
+           "attr": {
+            "style": {
+             "width": 168.987
+            }
+           },
+           "ideas": {
+            "1": {
+             "id": 6,
+             "title": "group",
+             "attr": {
+              "group": "supporting",
+              "contentLocked": true
+             },
+             "ideas": {
+              "1": {
+               "id": 7,
+               "title": "Animals have mental states like anxiety and pleasure.",
+               "attr": {
+                "style": {
+                 "width": 191.989
+                }
+               }
+              }
+             }
+            }
+           }
+          },
+          "2": {
+           "id": 8,
+           "title": "Experiencing subjects of a life have intrinsic value.",
+           "attr": {
+            "style": {
+             "width": 176.989
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "2": {
+       "id": 9,
+       "title": "Things that have intrinsic value shouldn't be used for our own purposes.",
+       "attr": {}
+      }
+     }
+    }
+   }
+  }
+ }
+}
