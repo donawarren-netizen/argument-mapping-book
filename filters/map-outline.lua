@@ -42,6 +42,8 @@ local pending = {}          -- appendix blocks waiting for end of chapter
 local pending_chapter = nil -- chapter number the pending blocks belong to
 local current_chapter = nil
 local current_section = nil
+local after_chapters = false -- on an unnumbered page after the last chapter
+                             -- (the Final Handbook)
 local counter = 0
 local handbook = false      -- page has `handbook: true` in its front matter
 local print_appendix = {}   -- HTML handbook pages: print-only appendix blocks
@@ -101,6 +103,10 @@ local function handle_div(div)
       label:insert(pandoc.Str("Section " .. current_section .. ","))
       label:insert(pandoc.Space())
     end
+    if after_chapters then
+      label:extend({ pandoc.Str("Final"), pandoc.Space(),
+        pandoc.Str("Handbook,"), pandoc.Space() })
+    end
     if fig then
       label:insert(pandoc.Cite({ pandoc.Str("@" .. fig) },
         { pandoc.Citation(fig, "NormalCitation") }))
@@ -119,6 +125,7 @@ local function handle_div(div)
     -- In the section text: a pointer to the description.
     local where = (current_chapter and not handbook_file)
       and ("appendix to Chapter " .. current_chapter)
+      or (after_chapters and "appendix to the Final Handbook")
       or "appendix"
     return pandoc.Para({
       pandoc.Str("A text description of this map is in the "),
@@ -159,6 +166,7 @@ end
 local function appendix()
   local title = (pending_chapter and not handbook_file)
     and ("Appendix to Chapter " .. pending_chapter .. ": Text descriptions of argument maps")
+    or (after_chapters and "Appendix to the Final Handbook: Text descriptions of argument maps")
     or "Appendix: Text descriptions of argument maps"
   local out = pandoc.Blocks({
     pandoc.Header(1, title, pandoc.Attr("", {"unnumbered", "unlisted"}))
@@ -224,6 +232,12 @@ function Pandoc(doc)
       end
       if is_docx() and ch and ch ~= current_chapter and not handbook_file then
         result:insert(chapter_title(part_titles[ch] or ("Chapter " .. ch)))
+      end
+      -- Unnumbered page after the chapters (Final Handbook): new page.
+      if is_docx() and not ch and current_chapter and not handbook_file then
+        after_chapters = true
+        result:insert(pandoc.RawBlock("openxml",
+          '<w:p><w:r><w:br w:type="page"/></w:r></w:p>'))
       end
       current_chapter = ch
       current_section = ch and (ch .. "." .. sec) or nil

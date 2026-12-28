@@ -153,6 +153,9 @@ base name), and any other images (e.g. flattened illustrations).
   the block in `::: {.blank-line-before}` (styles.css pads it on web/print) and
   put an empty raw-openxml paragraph before it for Word:
   ```` ```{=openxml} ```` / `<w:p><w:pPr><w:spacing w:before="0" w:after="0"/></w:pPr></w:p>`.
+- Final Handbook (Dona, Dec 28): `chapters/final-handbook.qmd`, the book's last
+  page, unnumbered; 6.7 without the labels. Make wording changes in both. Notes:
+  `notes/final-handbook-notes.md`.
 - `tools/build-handbooks.py` (run after `quarto render`; the workflow does it)
   renders each handbook on its own to Word, title without the section number,
   map descriptions in a plain "Appendix" at the end, saved in `_book/downloads/`.
