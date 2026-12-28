@@ -200,3 +200,7 @@ base name), and any other images (e.g. flattened illustrations).
   passage, title or link there. A page listed in `_quarto.yml` puts at least its
   title in Word, so keep exercises (and any "Exercises" page) out of that list or
   filter them out, and check the Word file.
+  Where things stand (end of Dec 28): Dona likes the trial ("This is great!").
+  Waiting on: Simon's go-ahead; her OK on Claude's wording (title, numbering,
+  questions and replies, ending); her OK on an "Exercises" page at the end of
+  Chapter 3, after the handbook. Next: build that page on the working branch.
