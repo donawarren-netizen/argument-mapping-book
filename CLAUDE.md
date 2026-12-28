@@ -196,3 +196,7 @@ base name), and any other images (e.g. flattened illustrations).
   keyboard-only, wrong maps, and axe while a claim is selected. Still to decide:
   where exercises go (Claude suggests an "Exercises" page at the end of each
   chapter). Before publishing: Silktide and a screen reader user's trial.
+  Website only: Dona doesn't want exercises in the Word file (Dec 28), so no
+  passage, title or link there. A page listed in `_quarto.yml` puts at least its
+  title in Word, so keep exercises (and any "Exercises" page) out of that list or
+  filter them out, and check the Word file.
