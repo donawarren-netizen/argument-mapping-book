@@ -178,4 +178,7 @@ base name), and any other images (e.g. flattened illustrations).
   `tools/listen-trial/` (nothing in the book refers to it);
   `python3 tools/listen-trial/build.py <out.html>` makes a one-file page to
   send her. Tested with a simulated voice; axe clean. Not yet tried with a real
-  voice or screen reader. Awaiting her verdict; next would be a section with maps.
+  voice or screen reader. Dona's verdict (Dec 28): torn; she'd want adjustable
+  speed and starting partway through a page. Shelved in favor of a "Listening to
+  This Book" section in the Preface (steps checked by web search Dec 28, from the
+  makers' help pages where possible; menus change, so recheck now and then).

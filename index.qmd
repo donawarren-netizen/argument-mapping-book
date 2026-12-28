@@ -66,6 +66,36 @@ Every argument map in this book comes with a full text description.
 
 A claim marked "(Stopping Point)" has nothing further supporting or objecting to it.
 
+## Listening to This Book
+
+If you'd like to listen to this book, your browser or Word can probably
+read it to you. Most of these tools let you change the speed, too.
+
+- **Edge on a computer:** Select the Reading mode icon in the address bar,
+  then select Read aloud. To hear just part of a page, select the text,
+  right-click it, and choose "Open selection in Reading mode" first.
+  ([Edge help](https://support.microsoft.com/en-us/edge/use-immersive-reader-in-microsoft-edge))
+- **Chrome on a computer:** Right-click the page, choose "Open in reading
+  mode," and select Play.
+  ([Chrome help](https://support.google.com/chrome/answer/14218344?hl=en&co=GENIE.Platform%3DDesktop))
+- **Safari on a Mac:** From the Edit menu, choose Speech, then Start
+  Speaking. To hear just part of a page, select the text first.
+  ([Mac help](https://support.apple.com/guide/mac-help/have-your-mac-speak-text-thats-on-the-screen-mh27448/mac))
+- **Safari on an iPhone:** Tap the Page Menu button beside the web
+  address, then tap Listen to Page.
+  ([iPhone help](https://support.apple.com/guide/iphone/listen-to-a-webpage-iph449fc616c/ios))
+- **Chrome on an Android phone:** Tap the three dots at the top right, then
+  tap "Listen to this page." Choose Standard playback to hear the book
+  itself; AI playback turns the page into a podcast-style conversation.
+  ([Android help](https://support.google.com/chrome/answer/14768725?hl=en))
+- **The Word version:** On the Review tab, select Read Aloud. To hear just
+  part of the book, select the text first.
+  ([Word help](https://support.microsoft.com/en-us/word/listen-to-your-word-documents))
+
+These menus change from time to time, so if yours looks different, follow
+the help link. And because argument maps can be hard to follow by ear, it's
+a good idea to have the page in front of you when you come to one.
+
 ## Contact Me
 
 If you spot an error in the text, have a question, or want to share an
