@@ -59,6 +59,14 @@ body.quarto-dark .exercise {
 }
 .exercise-part label:hover { background: var(--panel); }
 .exercise-part label:has(:checked) { outline: 2px solid var(--ink); }
+/* Objections: the play named beside the red line, and the visiting team's gray boxes */
+.exercise .bd-play {
+  fill: var(--am-red); font-family: var(--font-map); font-weight: 700;
+  paint-order: stroke; stroke: var(--panel); stroke-width: 4px; stroke-linejoin: round;
+}
+.exercise .bd-wrap:has(.bd-place--under) .bd-play { visibility: hidden; } /* they'd peek out from behind the buttons */
+.exercise .bd-claim.is-role2 { background: #d9dddf; }
+body.quarto-dark .exercise .bd-claim.is-role2 { background: #555c63; }
 @media (prefers-reduced-motion: reduce) { .exercise * { transition: none !important; } }
 @container (min-width: 50rem) {
   .exercise-work { grid-template-columns: minmax(17rem, 23rem) minmax(0, 1fr); gap: 1.75rem; }

@@ -184,6 +184,11 @@ base name), and any other images (e.g. flattened illustrations).
   filters/exercise/board.js and board.css; make changes there, not in the output.
 - Not in the Word file at all (Dona, Dec 28): the page title carries `{.web-only}`,
   which map-outline.lua drops up to the next `#` title. Check the Word file.
+- Not So Objections (Dona, Dec 30; for Chapter 6): put `"objections": true` in the
+  JSON, `["objection", ...]` in its map, and `"role2": true` on the visiting team's
+  claims: these get "r2" and a gray box once the student finds them (a `"pick"`
+  step) or, without that step, once the map is right. Tested with 6.1's argument;
+  no exercise in the book uses it yet. The "Try" (topple) step ignores objections.
 - Limits: one right map per exercise, claims supplied, no So What Objections,
   nothing saved or graded; the "Try" (topple) step's messages only fit two
   independent lines of reasoning. Use only terms the chapter has covered
@@ -223,3 +228,6 @@ base name), and any other images (e.g. flattened illustrations).
   https://ai.philmaps.com/guide/KCkFSXPgcW35UZCx8SlAug, AI-written from this book,
   for Dona to correct. Not part of the book. Follow it when mapping for her only
   if she says so.
+  To do with Dona later (she said yes, Dec 30): go through the places where the
+  draft says it guessed. Some gaps in the book are deliberate ("the weeds get
+  thick fast"), so don't treat them as things to fix.

@@ -60,6 +60,37 @@ swap("for(let H of ae){if(l=qt(H,c)",
      "let most=Math.max(18,parseFloat(getComputedStyle(document.documentElement).fontSize)*18/17);"
      "for(let H of ae){if(H[0]>most)continue;if(l=qt(H,c)")
 
+# Not So Objections (Dona, Dec 30), for exercises whose JSON says "objections":
+# true. (So What Objections would need a place beside a claim: not built.)
+# 1. The book's name for them, on the button, on the red line, and spoken.
+swap('objection:"Objection"};', 'objection:"Not So"};')
+swap('"An objection to"', '"A Not So Objection to"')
+swap('"an objection to"', '"a Not So Objection to"')
+swap("as an objection to Claim ${I(o.under)}", "as a Not So Objection to Claim ${I(o.under)}")
+swap('d="${Nt(C)}"/>`;A?M+=O:l+=O',
+     'd="${Nt(C)}"/>`;'
+     'if(C.kind==="objection"&&!C.broken){let z=Math.max(11,$.type*.75);'
+     'O+=`<text class="bd-play" style="opacity:${j};font-size:${z}px" x="${C.x+C.w/2+7}" y="${C.y-5}">Not So</text>`}'
+     'A?M+=O:l+=O')
+# 2. The two hints about sharing a bracket also make sense under a red line.
+swap("Would ${pt(a.claims)} still support Claim ${I(a.under)}?",
+     'Would ${pt(a.claims)} still ${a.kind==="reason"?"support":"be a reason to reject"} Claim ${I(a.under)}?')
+swap("so each is supposed to support Claim ${I(o.under)} without the other.",
+     'so each is supposed to ${a.kind==="reason"?"support":"be a reason to reject"} Claim ${I(o.under)} without the other.')
+swap("be enough, on its own, to support Claim ${I(o.under)}?",
+     'be enough, on its own, to ${a.kind==="reason"?"support":"make us reject"} Claim ${I(o.under)}?')
+# 3. The visiting team: a claim marked "role2": true in the JSON gets "r2" after
+#    its number and a gray box, but only after the student has found it (at the
+#    "pick" step, or once the map is right if there is no such step).
+swap('dt=(t,e,n,o)=>{let a=document.createElement("button")',
+     'role2=on=>me.forEach(k=>{let c=et.claims[k];if(!c.role2)return;c.plain??=c.text;'
+     'c.text=on?c.plain.replace(/^(\\w+)\\)/,"$1 r2)"):c.plain;'
+     'P.element(k).classList.toggle("is-role2",on);P.reword(k)}),'
+     'dt=(t,e,n,o)=>{let a=document.createElement("button")')
+swap("g=p=>{r(),", 'g=p=>{r(),et.parts.some(u=>u.kind==="pick")||role2(!0),')
+swap("y=()=>{r?.(),", "y=()=>{role2(!1),r?.(),")
+swap("p===a&&(P.ask(null),", "p===a&&(role2(!0),P.ask(null),")
+
 # One page can hold several exercises: everything that looked for "the"
 # exercise on the page now looks inside its own .exercise block.
 swap("var et=JSON.parse(", "function startExercise(root){var et=JSON.parse(")
