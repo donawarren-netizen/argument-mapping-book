@@ -2,7 +2,10 @@ project:
   type: book
   output-dir: _book
   # Removes Quarto's duplicate <link> ids (WCAG 4.1.1 checker findings)
-  post-render: tools/fix-duplicate-ids.py
+  post-render:
+    - tools/fix-duplicate-ids.py
+    # Lets maps grow with the text on large screens (styles.css, fluid type)
+    - tools/fluid-images.py
 
 book:
   title: "Argument Mapping"

@@ -213,3 +213,27 @@ body.quarto-dark [tabindex]:focus, body.quarto-dark .nav-link:focus {
 .anchorjs-link { min-width: 24px; justify-content: center; }
 /* Map images open in a lightbox: make the link as big as the image it holds */
 a.lightbox { display: inline-block; }
+
+/* ---------- Fluid type (trial; Simon Cullen's suggestion, Dec 30) ----------
+   Below 1400px wide nothing changes: text is 17px (106.25% of the reader's own
+   browser setting). Above that it grows smoothly with the window (about 21px at
+   1920, 25px at 2560, never more than 32px), limited by the window's height too.
+   The columns and the maps are set in rem, so they grow with the text; each
+   image's --w is its usual width (tools/fluid-images.py). Browser zoom still
+   works because the size is part percentage, not pure vw (WCAG 1.4.4). */
+@media screen {
+  :root { font-size: 106.25%; }
+}
+@media screen and (min-width: 1400px) {
+  :root { font-size: clamp(106.25%, 106.25% + 0.7 * (min(1vw, 2.1vh) - 14px), 200%); }
+  body.floating .page-columns {
+    grid-template-columns: [screen-start] 1.5em [screen-start-inset] 5fr
+      [page-start] 2.94rem [page-start-inset] minmax(0, 8.82rem)
+      [body-start-outset] 2.94rem [body-start] 1.5em
+      [body-content-start] minmax(29.4rem, 44.06rem) [body-content-end] 1.5em
+      [body-end] 2.94rem [body-end-outset] minmax(0, 8.82rem)
+      [page-end-inset] 2.94rem [page-end] 5fr [screen-end-inset] 1.5em [screen-end];
+  }
+  main img[style*="--w"] { width: calc(var(--w) * 1rem / 17); }
+}
+/* ---------- end fluid type ---------- */

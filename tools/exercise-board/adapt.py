@@ -53,6 +53,13 @@ swap("M&&(l=qt(M.fit,c));",
      "if(l.h>b){o.style.overflowY='scroll';c=Math.min(c,o.clientWidth);l=qt(l.fit,c);"
      "if(!wide&&l.w>c){o.style.overflowX='scroll';b=Math.min(b,o.clientHeight)}}}")
 
+# On large screens the book's text grows (styles.css, fluid type), so claims may
+# too: sizes above Simon's largest (18px) are tried only when the text is bigger.
+swap("ae=[[18,15],", "ae=[[32,15],[30,15],[28,15],[26,15],[24,15],[22,15],[21,15],[20,15],[19,15],[18,15],")
+swap("for(let H of ae){if(l=qt(H,c)",
+     "let most=Math.max(18,parseFloat(getComputedStyle(document.documentElement).fontSize)*18/17);"
+     "for(let H of ae){if(H[0]>most)continue;if(l=qt(H,c)")
+
 # One page can hold several exercises: everything that looked for "the"
 # exercise on the page now looks inside its own .exercise block.
 swap("var et=JSON.parse(", "function startExercise(root){var et=JSON.parse(")

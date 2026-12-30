@@ -193,6 +193,15 @@ base name), and any other images (e.g. flattened illustrations).
   a claim is selected. Still to do on the
   live page: Silktide and a screen reader user's trial (Dona chose to publish first).
 
+## Fluid type (trial, Dec 30; Simon's suggestion, not approved yet)
+- Above 1400px wide, text, columns, maps and the drawing board grow together with
+  the window: the "Fluid type" block at the end of styles.css, plus
+  tools/fluid-images.py (post-render: gives images `--w`) and one change in
+  tools/exercise-board/adapt.py. Below 1400px, in print and in Word nothing changes.
+  To undo: remove the block (the other two then do nothing). Checked at 1920 and
+  2560: axe 0 violations, light/dark, six pages. The grid columns copy Quarto's
+  "floating" layout in rem; recheck them if Quarto is upgraded.
+
 ## Ideas Dona is considering (not decided; don't build unasked)
 - "Listen" button (Dec 11): read-aloud on section pages using the browser's own
   speech voices (Web Speech API), with Pause/Stop and paragraph highlighting;
