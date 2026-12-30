@@ -26,7 +26,7 @@
   "parts": [
     {
       "kind": "draw",
-      "how": "<p>Identify the ultimate conclusion, if you can. Then map the argument as you read, starting at the beginning of the passage.</p>"
+      "how": "<p>Starting at the beginning of the passage, map the argument as you read.</p>"
     },
     {
       "kind": "choose",

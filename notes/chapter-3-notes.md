@@ -148,4 +148,6 @@ Companion to `textbook-platform-plan.md` (workflow, decisions, conventions). Ent
 - Checks: keyboard and mouse dragging (desktop, phone width), wrong maps, 350 random
   moves in five setups (with and without Not So Objections), axe 0 violations
   light/dark/phone/2560px, full render clean, nothing in the Word file.
-- Waiting for Dona's approval.
+- Approved by Dona the same day ("This is great!"), with one change: the sentence
+  about identifying the ultimate conclusion removed, since she almost always gives
+  it the number 1. Claude removed Chapter 1's matching sentence too.
