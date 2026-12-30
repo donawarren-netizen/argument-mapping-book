@@ -15,4 +15,10 @@ To draw a map, select a claim and then select a place for it, or drag the claim 
 > "Most people use some kind of animal product, whether they wear fur, have a leather bag, eat meat and eggs, or simply put milk and honey on their cereal. The popularity of these practices notwithstanding, however, I think that (1) we shouldn't use animals for our own purposes. After all, (2) animals have mental states like anxiety and pleasure, which goes to show that (3) they are experiencing subjects of a life. But (4) experiencing subjects of a life have intrinsic value so (5) animals have intrinsic value. Obviously, (6) things that have intrinsic value shouldn't be used for our own purposes."
 :::
 
+## Con
+
+::: {.exercise #ex-3-animal-welfare-con name="Animal Welfare: Con" src="/exercises/ch03/animal-welfare-con.json"}
+> "Is it correct to believe that nonhuman animals have rights? Let's reflect on it a bit. (2) If nonhuman animals don't have souls then they don't have intrinsic value, and (3) if nonhuman animals don't have intrinsic value then they don't have rights. It follows from this that (4) if nonhuman animals don't have souls then they don't have rights. (5) Nonhuman animals don't have souls, though, since (6) they're nothing but little machines. Therefore, (1) nonhuman animals don't have rights."
+:::
+
 *The drawing board was made by Simon Cullen and is used with his permission.*

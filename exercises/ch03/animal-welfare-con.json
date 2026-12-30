@@ -1,0 +1,132 @@
+{
+  "steps": [
+    "Draw",
+    "Evaluate"
+  ],
+  "claims": {
+    "c1": {
+      "text": "1) Nonhuman animals don’t have rights."
+    },
+    "c2": {
+      "text": "2) If nonhuman animals don’t have souls then they don’t have intrinsic value."
+    },
+    "c3": {
+      "text": "3) If nonhuman animals don’t have intrinsic value then they don’t have rights."
+    },
+    "c4": {
+      "text": "4) If nonhuman animals don’t have souls then they don’t have rights."
+    },
+    "c5": {
+      "text": "5) Nonhuman animals don’t have souls."
+    },
+    "c6": {
+      "text": "6) Nonhuman animals are nothing but little machines."
+    }
+  },
+  "map": [
+    "c1",
+    [
+      "reason",
+      [
+        "c4",
+        [
+          "reason",
+          "c2",
+          "c3"
+        ]
+      ],
+      [
+        "c5",
+        [
+          "reason",
+          "c6"
+        ]
+      ]
+    ]
+  ],
+  "shelf": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6"
+  ],
+  "right": "That’s the argument. Claims 4 and 5 are dependent reasons for Claim 1, the ultimate conclusion. Claim 4 is a subconclusion, supported by Claims 2 and 3 together. And Claim 5 is a subconclusion too, supported by Claim 6.",
+  "parts": [
+    {
+      "kind": "draw",
+      "how": "<p>Put the ultimate conclusion at the top. Then put each of the other claims under the claim it supports. Dependent reasons go together under one bracket.</p>"
+    },
+    {
+      "kind": "choose",
+      "title": "Evaluate the argument",
+      "questions": [
+        {
+          "about": [
+            "c4",
+            "c5"
+          ],
+          "ask": "Start at the top, with the inference from Claims 4 and 5 to Claim 1. If a perfectly gullible, perfectly rational person believed Claims 4 and 5, how likely would that person be to accept Claim 1 on that basis?",
+          "options": [
+            [
+              "Not very likely",
+              "Remember that Gully believes both claims, even if you don’t. Suppose that nonhuman animals don’t have souls, and that if they don’t have souls then they don’t have rights. Could Gully avoid believing Claim 1?"
+            ],
+            [
+              "Very likely",
+              "Yes. If nonhuman animals don’t have rights unless they have souls, and they don’t have souls, then they don’t have rights. This is a good inference.",
+              true
+            ]
+          ]
+        },
+        {
+          "about": [
+            "c2",
+            "c3",
+            "c6"
+          ],
+          "ask": "Suppose someone thinks that nonhuman animals could have intrinsic value even if they don’t have souls. Which premise would that person reject?",
+          "options": [
+            [
+              "Claim 2",
+              "Right. Claim 2 says that without souls, nonhuman animals don’t have intrinsic value. If Claim 2 is false, this argument doesn’t establish Claim 4, and without Claim 4 it doesn’t establish Claim 1.",
+              true
+            ],
+            [
+              "Claim 3",
+              "Claim 3 tells us what would follow if nonhuman animals didn’t have intrinsic value. This person thinks that they could have it, with or without souls. Which premise connects souls to intrinsic value?"
+            ],
+            [
+              "Claim 6",
+              "Claim 6 is about what nonhuman animals are, and it’s used to show that they don’t have souls. This person could agree with that. Which premise connects souls to intrinsic value?"
+            ]
+          ]
+        },
+        {
+          "about": [
+            "c5",
+            "c6"
+          ],
+          "ask": "Now the inference from Claim 6 to Claim 5. What missing premise does it assume?",
+          "options": [
+            [
+              "If nonhuman animals don’t have souls then they don’t have rights.",
+              "That’s Claim 4, so it isn’t missing. Look for a claim that would connect being nothing but little machines (Claim 6) to not having souls (Claim 5)."
+            ],
+            [
+              "Things that are nothing but little machines don’t have souls.",
+              "Yes. That claim connects Claim 6 to Claim 5. If you think it’s false, you’ve found a problem with this inference.",
+              true
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "end",
+      "title": "So is it a good argument?",
+      "how": "<p>That’s for you to decide. An argument is good if and only if all of its premises and inferences are good. The premises here are Claims 2, 3, and 6. Is each of them true? Could someone who doesn’t already believe Claim 1 think so?</p><p>If you decide that the argument is bad, that doesn’t show that Claim 1 is false. It shows only that this argument doesn’t establish it.</p>"
+    }
+  ]
+}

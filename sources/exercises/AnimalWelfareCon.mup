@@ -1,0 +1,82 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "Nonhuman animals don't have rights.",
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "Nonhuman animals don't have rights.",
+   "attr": {},
+   "ideas": {
+    "1": {
+     "id": 2,
+     "title": "group",
+     "attr": {
+      "group": "supporting",
+      "contentLocked": true,
+      "parentConnector": {
+       "label": "Inference C"
+      }
+     },
+     "ideas": {
+      "1": {
+       "id": 3,
+       "title": "If nonhuman animals don't have souls then they don't have rights.",
+       "attr": {},
+       "ideas": {
+        "1": {
+         "id": 4,
+         "title": "group",
+         "attr": {
+          "group": "supporting",
+          "contentLocked": true,
+          "parentConnector": {
+           "label": "Inference A"
+          }
+         },
+         "ideas": {
+          "1": {
+           "id": 5,
+           "title": "If nonhuman animals don't have souls then they don't have intrinsic value.",
+           "attr": {}
+          },
+          "2": {
+           "id": 6,
+           "title": "If nonhuman animals don't have intrinsic value then they don't have rights.",
+           "attr": {}
+          }
+         }
+        }
+       }
+      },
+      "2": {
+       "id": 7,
+       "title": "Nonhuman animals don't have souls.",
+       "attr": {},
+       "ideas": {
+        "1": {
+         "id": 8,
+         "title": "group",
+         "attr": {
+          "group": "supporting",
+          "contentLocked": true,
+          "parentConnector": {
+           "label": "Inference B"
+          }
+         },
+         "ideas": {
+          "1": {
+           "id": 9,
+           "title": "Nonhuman animals are nothing but little machines.",
+           "attr": {}
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

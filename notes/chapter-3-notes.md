@@ -128,3 +128,8 @@ Companion to `textbook-platform-plan.md` (workflow, decisions, conventions). Ent
 ## Silktide on the Animal Welfare page (Dec 30, Dona, live site, WCAG 2.1 AA)
 - No red items on Animal Welfare or on 3.1. With "All issues" chosen, both pages open with the same five prompts, all gray question marks or yellow triangles (page title, 3.3.4, 3.3.3, 1.3.2, 2.2.2), so they aren't about the exercise. Claude checked those five against the page: nothing to fix. 3.1's list goes on with more gray prompts (2.3.1, 1.4.5, 2.4.6, 3.2.4, 3.2.3, 1.3.3...).
 - Not covered: the later steps of the exercise and dark mode (axe was clean on both), and a real screen reader.
+
+## Chapter 3: Exercises - Animal Welfare, Con (Dec 30)
+- Dona's passage and map (`sources/exercises/AnimalWelfareCon`), under `## Con`; content in `exercises/ch03/animal-welfare-con.json`. The .mup, PDF and passage agree. Her map has no numbers: boxes numbered from the passage (Dona agreed), whose numbers got parentheses, "(2)". Claim 6: passage "they're", map "Nonhuman animals are"; the box uses the map's wording.
+- Claude's wording, waiting for Dona's approval: the "That's the argument" message, three evaluation questions with their replies. Instructions and ending are the Pro exercise's.
+- Checks: keyboard runs with right and wrong maps, all answers, light/dark, phone, 2560px; axe 0 violations; Pro unaffected.
