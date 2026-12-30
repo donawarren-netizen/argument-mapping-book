@@ -118,3 +118,9 @@ Companion to `textbook-platform-plan.md` (workflow, decisions, conventions). Ent
 - Shaking frame (Dona, Dec 30; also in a version of Simon's site): at some sizes scroll bars appeared and vanished endlessly, because the frame's height wasn't a whole number of pixels and the board was rounded up past it. Fixed in `tools/exercise-board/adapt.py` (worth passing on to Simon). Reproduced in Firefox with ordinary scroll bars at 2x zoom; not in Chrome. After the fix: no shaking at 468 sizes in Firefox and 1,032 in Chrome. When testing, turn scroll bars on: Playwright hides them by default (`ignoreDefaultArgs: ['--hide-scrollbars']`), and Safari hasn't been tested.
 - Exercise 1 titled "Animal Rights: Pro" (Dona, Dec 30; was Claude's "Should we use animals for our own purposes?"). She'll send a counterargument to follow it as Exercise 2. The shaking is fixed for her ("This is FABULOUS!").
 - Restructured before publishing (Dona, Dec 30): separate part "Chapter 3: Exercises" with the page "Animal Welfare", exercise under the heading "Pro" ("Con" to come). Page and JSON file renamed. Dona's idea was one Exercises "chapter" after each chapter, one section per pro/con pair.
+
+## Drawing board: Not So Objections (Dec 30)
+- Asked for by Dona, approved the same day ("This is PERFECT!!"). For Chapter 6 exercises; none uses it yet.
+- First version had students find the visiting team in a separate step after the map was right. Dona: easier if claims change as soon as they're mapped. The teams now come from the student's own map (rule in CLAUDE.md, checked against all 1,293 claims in the book's outlines: 0 exceptions).
+- Checked with 6.1's argument: right and wrong maps by keyboard, light/dark, phone and 2560px, axe 0 violations; Animal Welfare unchanged. Not tried with a screen reader.
+- So What Objections: not on the board. They'd need a place beside a claim.
