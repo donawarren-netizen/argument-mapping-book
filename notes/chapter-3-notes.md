@@ -131,5 +131,6 @@ Companion to `textbook-platform-plan.md` (workflow, decisions, conventions). Ent
 
 ## Chapter 3: Exercises - Animal Welfare, Con (Dec 30)
 - Dona's passage and map (`sources/exercises/AnimalWelfareCon`), under `## Con`; content in `exercises/ch03/animal-welfare-con.json`. The .mup, PDF and passage agree. Her map has no numbers: boxes numbered from the passage (Dona agreed), whose numbers got parentheses, "(2)". Claim 6: passage "they're", map "Nonhuman animals are"; the box uses the map's wording.
-- Claude's wording, waiting for Dona's approval: the "That's the argument" message, three evaluation questions with their replies. Instructions and ending are the Pro exercise's.
+- Claude's wording, approved by Dona Dec 30: the "That's the argument" message, three evaluation questions with their replies. Instructions and ending are the Pro exercise's.
 - Checks: keyboard runs with right and wrong maps, all answers, light/dark, phone, 2560px; axe 0 violations; Pro unaffected.
+- Full render clean; nothing from the exercise in the Word file. Mentioned to Dona, left as is: the two conclusions (don't use animals / animals don't have rights) aren't exact opposites.
