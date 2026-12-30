@@ -64,5 +64,6 @@ body.quarto-dark .exercise {
   .exercise-work { grid-template-columns: minmax(17rem, 23rem) minmax(0, 1fr); gap: 1.75rem; }
   .exercise .bd-wrap.is-bare::before { top: 24%; }
 }
+.exercise .bd-wrap.is-bare:has(.bd-place)::before { content: none; }
 /* On paper: the passage only */
 @media print { .exercise-work { display: none !important; } }
