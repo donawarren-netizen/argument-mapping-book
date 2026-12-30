@@ -151,3 +151,6 @@ Companion to `textbook-platform-plan.md` (workflow, decisions, conventions). Ent
 - Approved by Dona the same day ("This is great!"), with one change: the sentence
   about identifying the ultimate conclusion removed, since she almost always gives
   it the number 1. Claude removed Chapter 1's matching sentence too.
+- After publishing, Dona saw the new instructions with the old board: her browser
+  had saved board.js, whose address never changed. filters/exercise.lua now puts a
+  code made from the board's files in the address, so updates show at once.

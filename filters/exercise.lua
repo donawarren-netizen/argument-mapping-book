@@ -21,12 +21,20 @@ local function esc(s)
   return (s:gsub("&", "&amp;"):gsub("<", "&lt;"):gsub('"', "&quot;"))
 end
 
+-- The board's web address contains a code made from its files, so it changes
+-- whenever they do. Otherwise browsers go on using their saved copy of the old
+-- board with the new page (this happened to Dona, Dec 30).
+local function version()
+  return pandoc.utils.sha1(read("/filters/exercise/board.js") ..
+    read("/filters/exercise/board.css") .. read("/filters/exercise/exercise.css")):sub(1, 10)
+end
+
 function Div(div)
   if not div.classes:includes("exercise") then return nil end
   if not quarto.doc.is_format("html") then return {} end
   quarto.doc.add_html_dependency({
     name = "map-exercise",
-    version = "1.0.0",
+    version = version(),
     scripts = { { path = "exercise/board.js", attribs = { defer = "defer" } } },
     stylesheets = { "exercise/board.css", "exercise/exercise.css" }
   })
