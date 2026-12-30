@@ -154,3 +154,6 @@ Companion to `textbook-platform-plan.md` (workflow, decisions, conventions). Ent
 - After publishing, Dona saw the new instructions with the old board: her browser
   had saved board.js, whose address never changed. filters/exercise.lua now puts a
   code made from the board's files in the address, so updates show at once.
+- Dona's addition at the end of the instructions: "(It's a good idea to avoid
+  mapping the ultimate conclusion prematurely.)" Not added to Chapter 1's exercise
+  (the idea is new in Chapter 2's handbook); told Dona.

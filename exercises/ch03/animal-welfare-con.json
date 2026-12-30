@@ -56,7 +56,7 @@
   "parts": [
     {
       "kind": "draw",
-      "how": "<p>Starting at the beginning of the passage, map the argument as you read, thinking about only two things at a time. Dependent reasons go together under one bracket.</p>"
+      "how": "<p>Starting at the beginning of the passage, map the argument as you read, thinking about only two things at a time. Dependent reasons go together under one bracket. (It’s a good idea to avoid mapping the ultimate conclusion prematurely.)</p>"
     },
     {
       "kind": "choose",
