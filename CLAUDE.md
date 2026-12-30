@@ -188,8 +188,7 @@ base name), and any other images (e.g. flattened illustrations).
   `tools/exercise-trial/` (animal-welfare.json = Dona's passage and map; the
   numbering, questions and replies are Claude's drafts), maps in
   `sources/exercises/`. `build.py` makes a one-file page to send her; it fetches
-  Simon's code, which stays out of this repository until he gives permission
-  (Dona is asking him, also for the original files). Limits: one right map per
+  Simon's code (permission given Dec 30, see below). Limits: one right map per
   exercise, claims supplied, no So What Objections, nothing saved or graded; the
   "Try" step's messages only fit two independent lines of reasoning. Use only
   terms the chapter has covered ("independent reasons" is Chapter 4). Test
@@ -201,6 +200,13 @@ base name), and any other images (e.g. flattened illustrations).
   title in Word, so keep exercises (and any "Exercises" page) out of that list or
   filter them out, and check the Word file.
   Where things stand (end of Dec 28): Dona likes the trial ("This is great!").
-  Waiting on: Simon's go-ahead; her OK on Claude's wording (title, numbering,
+  Simon's go-ahead: received (Dona, Dec 30: "it's completely OK to use that
+  code - that's why I shared it!"), so his code may now be kept in this
+  repository. Original files: not mentioned.
+  Waiting on: her OK on Claude's wording (title, numbering,
   questions and replies, ending); her OK on an "Exercises" page at the end of
   Chapter 3, after the handbook. Next: build that page on the working branch.
+- Simon's draft "Dona Warren's guide" for AI assistants that use Because (Dec 30):
+  https://ai.philmaps.com/guide/KCkFSXPgcW35UZCx8SlAug, AI-written from this book,
+  for Dona to correct. Not part of the book. Follow it when mapping for her only
+  if she says so.
