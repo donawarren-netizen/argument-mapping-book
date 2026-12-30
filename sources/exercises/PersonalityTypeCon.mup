@@ -1,0 +1,37 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "New argument",
+ "attr": {
+  "theme": "argMappingSimple"
+ },
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "1) The whole notion of a ‘personality type’ should be abandoned.",
+   "attr": {
+    "position": [
+     -89,
+     -52,
+     1
+    ]
+   },
+   "ideas": {
+    "1": {
+     "title": "group",
+     "id": 2,
+     "attr": {
+      "contentLocked": true,
+      "group": "supporting"
+     },
+     "ideas": {
+      "1": {
+       "title": "2 Personality is far too complex to be captured by a label.",
+       "id": 3
+      }
+     }
+    }
+   }
+  }
+ }
+}

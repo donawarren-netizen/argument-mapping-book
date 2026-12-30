@@ -15,4 +15,10 @@ To draw a map, select a claim and then select a place for it, or drag the claim 
 > "What's your personality type? (2) Some personality types get along with each other better than others, so (1) it's important to know a new acquaintance's personality type right away."
 :::
 
+## Con
+
+::: {.exercise #ex-1-personality-type-con name="Personality Type: Con" src="/exercises/ch01/personality-type-con.json"}
+> "Please don't ask me what my personality type is. (1) The whole notion of a 'personality type' should be abandoned because (2) personality is far too complex to be captured by a label."
+:::
+
 *The drawing board was made by Simon Cullen and is used with his permission.*

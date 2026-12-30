@@ -1,0 +1,79 @@
+{
+  "steps": [
+    "Draw",
+    "Evaluate"
+  ],
+  "claims": {
+    "c1": {
+      "text": "1) The whole notion of a ‘personality type’ should be abandoned."
+    },
+    "c2": {
+      "text": "2) Personality is far too complex to be captured by a label."
+    }
+  },
+  "map": [
+    "c1",
+    [
+      "reason",
+      "c2"
+    ]
+  ],
+  "shelf": [
+    "c1",
+    "c2"
+  ],
+  "right": "That’s the argument. Claim 1 is the ultimate conclusion, and Claim 2 is the premise that supports it. The word “because” is a reason indicator, so it introduces Claim 2.",
+  "parts": [
+    {
+      "kind": "draw",
+      "how": "<p>Starting at the beginning of the passage, map the argument as you read.</p>"
+    },
+    {
+      "kind": "choose",
+      "title": "Where does the criticism attack?",
+      "questions": [
+        {
+          "about": [
+            "c1",
+            "c2"
+          ],
+          "ask": "Suppose someone criticizes this argument by saying, “Many complex things can be captured by labels. The labels themselves can be complex.” What does this criticism attack?",
+          "options": [
+            [
+              "The premise, Claim 2",
+              "Right. This criticism gives us a reason to think that Claim 2 is false. We could say, “This argument assumes that personality is far too complex to be captured by a label, and that’s false because many complex things can be captured by labels. The labels themselves can be complex.”",
+              true
+            ],
+            [
+              "The inference from Claim 2 to Claim 1",
+              "A criticism of the inference would try to show that Claim 1 could be false even if Claim 2 is true. Does this criticism allow that Claim 2 is true?"
+            ]
+          ]
+        },
+        {
+          "about": [
+            "c1",
+            "c2"
+          ],
+          "ask": "Now suppose someone says, “Even if a label can’t capture the complexity of a personality, the concept of a personality type can be useful as a rough guide.” What does this criticism attack?",
+          "options": [
+            [
+              "The premise, Claim 2",
+              "Look at how this criticism begins: “Even if a label can’t capture the complexity of a personality ….” Is that saying that Claim 2 is false? Or is it supposing, for the sake of argument, that Claim 2 is true?"
+            ],
+            [
+              "The inference from Claim 2 to Claim 1",
+              "Right. This criticism doesn’t say that Claim 2 is false. It gives us a reason to think that Claim 1 could be false even if Claim 2 is true. We could say, “Even if personality is far too complex to be captured by a label, it wouldn’t follow that the whole notion of a ‘personality type’ should be abandoned, because the concept of a personality type can be useful as a rough guide.”",
+              true
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "end",
+      "title": "So is it a good argument?",
+      "how": "<p>That’s for you to decide. An argument is good if and only if all of its premises and inferences are good. This argument has one premise, Claim 2, and one inference. Do you think that either criticism succeeds?</p><p>If you decide that the argument is bad, that doesn’t show that Claim 1 is false. It shows only that this argument doesn’t establish it.</p>"
+    }
+  ]
+}
