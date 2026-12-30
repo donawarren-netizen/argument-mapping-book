@@ -36,6 +36,23 @@ swap('<h2 tabindex="-1">', '<h3 tabindex="-1">', 5)
 swap("</h2>", "</h3>", 5)
 swap('querySelector("h2")', 'querySelector("h3")')
 
+# The frame no longer shakes (Dona, Dec 30; it happened on Simon's site too).
+# At some sizes the frame's height isn't a whole number of pixels, the board was
+# rounded up past it, scroll bars appeared, the board was redrawn to fit beside
+# them, they vanished, and so on forever. Now sizes are rounded down, the board
+# decides once per drawing whether it needs scroll bars, and only a change in the
+# frame's own size (not a scroll bar) makes it draw again.
+swap("`${o.clientWidth}/${o.clientHeight}`", "`${o.offsetWidth}/${o.offsetHeight}`")
+swap("let c=o.clientWidth,b=o.clientHeight;if(!c)return;",
+     "o.style.overflow='hidden';let c=Math.floor(o.getBoundingClientRect().width),"
+     "b=Math.floor(o.getBoundingClientRect().height);if(!c)return;")
+swap("M&&(l=qt(M.fit,c));",
+     "M&&(l=qt(M.fit,c));"
+     "if(l.w>c||l.h>b){let wide=l.w>c;"
+     "if(wide){o.style.overflowX='scroll';b=Math.min(b,o.clientHeight)}"
+     "if(l.h>b){o.style.overflowY='scroll';c=Math.min(c,o.clientWidth);l=qt(l.fit,c);"
+     "if(!wide&&l.w>c){o.style.overflowX='scroll';b=Math.min(b,o.clientHeight)}}}")
+
 # One page can hold several exercises: everything that looked for "the"
 # exercise on the page now looks inside its own .exercise block.
 swap("var et=JSON.parse(", "function startExercise(root){var et=JSON.parse(")
