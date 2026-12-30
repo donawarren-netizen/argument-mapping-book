@@ -109,7 +109,7 @@ Companion to `textbook-platform-plan.md` (workflow, decisions, conventions). Ent
 ## Chapter title (Dec 15)
 - Dona: part name now "Chapter 3: Dependent Reasons" (was "Chapter 3: Arguments with Dependent Reasons"). See the Dec 15 entry in `notes/textbook-platform-plan.md`.
 
-## 3.10 Chapter 3 Exercises (Dec 30) - wording approved, not published
+## Chapter 3: Exercises - Animal Welfare (Dec 30; first built as 3.10)
 - New website-only page after the handbook, with one map-drawing exercise: Dona's animal welfare passage and map (`sources/exercises/AnimalWelfarePro`). Built from the Dec 28 trial (`tools/exercise-trial/`, now removed; its content is `exercises/ch03/animal-welfare.json`).
 - Claude's wording, approved by Dona Dec 30 (exercise title since changed, see below): page title and two opening paragraphs; exercise title; claim numbering; three evaluation questions with their replies; "So is it a good argument?" ending; credit line to Simon Cullen.
 - No right-hand contents list on this page, to give the board room.
@@ -117,3 +117,4 @@ Companion to `textbook-platform-plan.md` (workflow, decisions, conventions). Ent
 - Checks: full render with no warnings; Word file has no trace of the page; keyboard-only and mouse runs with right and wrong maps; axe 0 violations at seven points in the exercise (light/dark, desktop/phone; tablet in light); no sideways scrolling; light/dark switch mid-exercise; two exercises on one page work separately (tested with a copy). Not yet done: Silktide, a real screen reader.
 - Shaking frame (Dona, Dec 30; also in a version of Simon's site): at some sizes scroll bars appeared and vanished endlessly, because the frame's height wasn't a whole number of pixels and the board was rounded up past it. Fixed in `tools/exercise-board/adapt.py` (worth passing on to Simon). Reproduced in Firefox with ordinary scroll bars at 2x zoom; not in Chrome. After the fix: no shaking at 468 sizes in Firefox and 1,032 in Chrome. When testing, turn scroll bars on: Playwright hides them by default (`ignoreDefaultArgs: ['--hide-scrollbars']`), and Safari hasn't been tested.
 - Exercise 1 titled "Animal Rights: Pro" (Dona, Dec 30; was Claude's "Should we use animals for our own purposes?"). She'll send a counterargument to follow it as Exercise 2. The shaking is fixed for her ("This is FABULOUS!").
+- Restructured before publishing (Dona, Dec 30): separate part "Chapter 3: Exercises" with the page "Animal Welfare", exercise under the heading "Pro" ("Con" to come). Page and JSON file renamed. Dona's idea was one Exercises "chapter" after each chapter, one section per pro/con pair.

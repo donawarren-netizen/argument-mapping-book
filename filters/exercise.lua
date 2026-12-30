@@ -1,6 +1,6 @@
 -- Map-drawing exercises (website only).
 --
---   ::: {.exercise #ex-3-1 name="Exercise 1" src="/exercises/ch03/animal-welfare.json"}
+--   ::: {.exercise #ex-3-animal-welfare-pro name="Animal Welfare: Pro" src="/exercises/ch03/animal-welfare-pro.json"}
 --   > the passage, with (1), (2) ... before its claims
 --   :::
 --

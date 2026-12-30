@@ -50,7 +50,9 @@ book:
         - chapters/ch03/03-07-example-7.qmd
         - chapters/ch03/03-08-constructing-arguments.qmd
         - chapters/ch03/03-09-handbook.qmd
-        - chapters/ch03/03-10-exercises.qmd
+    - part: "Chapter 3: Exercises"
+      chapters:
+        - chapters/ch03/exercises/animal-welfare.qmd
     - part: "Chapter 4: Independent Reasons"
       chapters:
         - chapters/ch04/04-00-introduction.qmd

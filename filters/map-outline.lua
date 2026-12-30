@@ -190,7 +190,8 @@ local function read_part_titles()
       or line:match("^%s*%-%s*part:%s*(.-)%s*$")
     if title then
       local n = title:match("^Chapter%s+(%d+)")
-      if n then titles[n] = title end
+      -- "Chapter N: Exercises" is website only and isn't the chapter's title
+      if n and not title:match("^Chapter%s+%d+:%s*Exercises") then titles[n] = title end
     end
   end
   f:close()

@@ -3,15 +3,15 @@ toc: false
 page-layout: full
 ---
 
-# 3.10 Chapter 3 Exercises {.web-only}
+# Animal Welfare {.web-only}
 
 In these exercises, you'll draw an argument map yourself and then evaluate the argument. You can check your map as often as you like. Nothing you do here is saved or graded.
 
 To draw a map, select a claim and then select a place for it, or drag the claim to where it belongs. If you're using a keyboard, press Tab to move from claim to claim and Enter to select.
 
-## Exercise 1: Animal Rights: Pro
+## Pro
 
-::: {.exercise #ex-3-1 name="Exercise 1" src="/exercises/ch03/animal-welfare.json"}
+::: {.exercise #ex-3-animal-welfare-pro name="Animal Welfare: Pro" src="/exercises/ch03/animal-welfare-pro.json"}
 > "Most people use some kind of animal product, whether they wear fur, have a leather bag, eat meat and eggs, or simply put milk and honey on their cereal. The popularity of these practices notwithstanding, however, I think that (1) we shouldn't use animals for our own purposes. After all, (2) animals have mental states like anxiety and pleasure, which goes to show that (3) they are experiencing subjects of a life. But (4) experiencing subjects of a life have intrinsic value so (5) animals have intrinsic value. Obviously, (6) things that have intrinsic value shouldn't be used for our own purposes."
 :::
 

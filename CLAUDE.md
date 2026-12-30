@@ -168,13 +168,16 @@ base name), and any other images (e.g. flattened illustrations).
 ## Exercises pages (website only)
 - Map-drawing exercises on Simon Cullen's drawing board, used with his permission
   (Dona, Dec 30: "it's completely OK to use that code - that's why I shared it!").
-  First: `chapters/ch03/03-10-exercises.qmd`, after the handbook, built Dec 30 at
-  Dona's request. Wording approved Dec 30; not yet published (Silktide and a
-  screen reader trial still to do; asked her whether to publish first). Notes:
-  `notes/chapter-3-notes.md`.
-- To add one: a `## Exercise N: Title` and an `::: {.exercise #ex-3-N name=... src=...}`
+  Notes: `notes/chapter-3-notes.md`.
+- Structure (Dona, Dec 30): a separate part "Chapter N: Exercises" after chapter N,
+  added only once it has something in it, with one page per topic
+  (`chapters/chNN/exercises/<topic>.qmd`, first: animal-welfare.qmd) holding its
+  pro/con pair under `## Pro` and `## Con`. No section numbers. An exercise goes
+  with the chapter whose ideas it needs. The part name must be exactly
+  "Chapter N: Exercises": map-outline.lua skips it when it finds Word's chapter titles.
+- To add one: a heading and an `::: {.exercise #ex-N-topic-pro name="Topic: Pro" src=...}`
   block holding the passage with (1), (2)...; the claims, right map, questions and
-  replies go in `exercises/chNN/<name>.json` (copy animal-welfare.json).
+  replies go in `exercises/chNN/<topic>-pro.json` (copy animal-welfare-pro.json).
   filters/exercise.lua adds the board; look and layout: filters/exercise/exercise.css.
   Dona's .mup and PDF go in `sources/exercises/`.
 - `tools/exercise-board/adapt.py` turns Simon's untouched files (`original/`) into
@@ -187,7 +190,8 @@ base name), and any other images (e.g. flattened illustrations).
   ("independent reasons" is Chapter 4: adapt.py removes it from a hint for every
   page, so revisit that before Chapter 4 exercises).
 - Test keyboard-only, wrong maps, switching light/dark mid-exercise, and axe while
-  a claim is selected. Before publishing: Silktide and a screen reader user's trial.
+  a claim is selected. Still to do on the
+  live page: Silktide and a screen reader user's trial (Dona chose to publish first).
 
 ## Ideas Dona is considering (not decided; don't build unasked)
 - "Listen" button (Dec 11): read-aloud on section pages using the browser's own
