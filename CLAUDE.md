@@ -180,6 +180,9 @@ base name), and any other images (e.g. flattened illustrations).
   replies go in `exercises/chNN/<topic>-pro.json` (copy animal-welfare-pro.json).
   filters/exercise.lua adds the board; look and layout: filters/exercise/exercise.css.
   Dona's .mup and PDF go in `sources/exercises/`.
+- Evaluation questions for simple (Chapter 1) arguments (Dona, Dec 30): students say
+  where a criticism attacks, the premise or the inference (copy
+  exercises/ch01/personality-type-pro.json). Dona supplies the criticisms.
 - `tools/exercise-board/adapt.py` turns Simon's untouched files (`original/`) into
   filters/exercise/board.js and board.css; make changes there, not in the output.
 - Not in the Word file at all (Dona, Dec 28): the page title carries `{.web-only}`,
