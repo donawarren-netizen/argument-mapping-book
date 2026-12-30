@@ -169,7 +169,8 @@ base name), and any other images (e.g. flattened illustrations).
 - Map-drawing exercises on Simon Cullen's drawing board, used with his permission
   (Dona, Dec 30: "it's completely OK to use that code - that's why I shared it!").
   First: `chapters/ch03/03-10-exercises.qmd`, after the handbook, built Dec 30 at
-  Dona's request. AWAITING HER APPROVAL; don't publish before it. Notes:
+  Dona's request. Wording approved Dec 30; not yet published (Silktide and a
+  screen reader trial still to do; asked her whether to publish first). Notes:
   `notes/chapter-3-notes.md`.
 - To add one: a `## Exercise N: Title` and an `::: {.exercise #ex-3-N name=... src=...}`
   block holding the passage with (1), (2)...; the claims, right map, questions and
