@@ -124,3 +124,7 @@ Companion to `textbook-platform-plan.md` (workflow, decisions, conventions). Ent
 - First version had students find the visiting team in a separate step after the map was right. Dona: easier if claims change as soon as they're mapped. The teams now come from the student's own map (rule in CLAUDE.md, checked against all 1,293 claims in the book's outlines: 0 exceptions).
 - Checked with 6.1's argument: right and wrong maps by keyboard, light/dark, phone and 2560px, axe 0 violations; Animal Welfare unchanged. Not tried with a screen reader.
 - So What Objections: not on the board. They'd need a place beside a claim.
+
+## Silktide on the Animal Welfare page (Dec 30, Dona, live site, WCAG 2.1 AA)
+- No red items on Animal Welfare or on 3.1. With "All issues" chosen, both pages open with the same five prompts, all gray question marks or yellow triangles (page title, 3.3.4, 3.3.3, 1.3.2, 2.2.2), so they aren't about the exercise. Claude checked those five against the page: nothing to fix. 3.1's list goes on with more gray prompts (2.3.1, 1.4.5, 2.4.6, 3.2.4, 3.2.3, 1.3.3...).
+- Not covered: the later steps of the exercise and dark mode (axe was clean on both), and a real screen reader.

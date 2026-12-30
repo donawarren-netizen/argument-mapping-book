@@ -197,8 +197,9 @@ base name), and any other images (e.g. flattened illustrations).
   ("independent reasons" is Chapter 4: adapt.py removes it from a hint for every
   page, so revisit that before Chapter 4 exercises).
 - Test keyboard-only, wrong maps, switching light/dark mid-exercise, and axe while
-  a claim is selected. Still to do on the
-  live page: Silktide and a screen reader user's trial (Dona chose to publish first).
+  a claim is selected. Silktide on the
+  live page: no red items (Dona, Dec 30; its gray "?" and yellow prompts appear on
+  ordinary sections too). Still to do: a screen reader user's trial.
 
 ## Fluid type (Simon's suggestion; approved by Dona, Dec 30)
 - Above 1400px wide, text, columns, maps and the drawing board grow together with
