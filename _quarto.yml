@@ -29,6 +29,9 @@ book:
         - chapters/ch01/01-07-example-7.qmd
         - chapters/ch01/01-08-constructing-arguments.qmd
         - chapters/ch01/01-09-handbook.qmd
+    - part: "Chapter 1: Exercises"
+      chapters:
+        - chapters/ch01/exercises/personality-type.qmd
     - part: "Chapter 2: Subconclusions"
       chapters:
         - chapters/ch02/02-00-introduction.qmd

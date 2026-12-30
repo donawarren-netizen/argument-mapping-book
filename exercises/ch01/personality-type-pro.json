@@ -1,0 +1,79 @@
+{
+  "steps": [
+    "Draw",
+    "Evaluate"
+  ],
+  "claims": {
+    "c1": {
+      "text": "1) It’s important to know a new acquaintance’s personality type right away."
+    },
+    "c2": {
+      "text": "2) Some personality types get along with each other better than others."
+    }
+  },
+  "map": [
+    "c1",
+    [
+      "reason",
+      "c2"
+    ]
+  ],
+  "shelf": [
+    "c1",
+    "c2"
+  ],
+  "right": "That’s the argument. Claim 1 is the ultimate conclusion, and Claim 2 is the premise that supports it. The word “so” is a conclusion indicator, so it introduces Claim 1.",
+  "parts": [
+    {
+      "kind": "draw",
+      "how": "<p>Put the ultimate conclusion at the top. Then put the premise under it.</p>"
+    },
+    {
+      "kind": "choose",
+      "title": "Where does the criticism attack?",
+      "questions": [
+        {
+          "about": [
+            "c1",
+            "c2"
+          ],
+          "ask": "Suppose someone criticizes this argument by saying, “It’s common interests, rather than personality types, that determine whether people get along with each other.” What does this criticism attack?",
+          "options": [
+            [
+              "The premise, Claim 2",
+              "Right. If this criticism is correct, then Claim 2 is false. We could say, “This argument assumes that some personality types get along with each other better than others, and that’s false because it’s common interests, rather than personality types, that determine whether people get along with each other.”",
+              true
+            ],
+            [
+              "The inference from Claim 2 to Claim 1",
+              "A criticism of the inference would try to show that Claim 1 could be false even if Claim 2 is true. Does this criticism allow that Claim 2 is true?"
+            ]
+          ]
+        },
+        {
+          "about": [
+            "c1",
+            "c2"
+          ],
+          "ask": "Now suppose someone says, “Knowing someone’s personality type right away can lead to unhelpful stereotyping.” What does this criticism attack?",
+          "options": [
+            [
+              "The premise, Claim 2",
+              "Suppose that knowing someone’s personality type right away can lead to unhelpful stereotyping. Does that show that Claim 2 is false? Or could some personality types still get along with each other better than others?"
+            ],
+            [
+              "The inference from Claim 2 to Claim 1",
+              "Right. This criticism doesn’t say that Claim 2 is false. It gives us a reason to think that Claim 1 could be false even if Claim 2 is true. We could say, “Even if some personality types get along with each other better than others, it wouldn’t follow that it’s important to know a new acquaintance’s personality type right away, because knowing someone’s personality type right away can lead to unhelpful stereotyping.”",
+              true
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "end",
+      "title": "So is it a good argument?",
+      "how": "<p>That’s for you to decide. An argument is good if and only if all of its premises and inferences are good. This argument has one premise, Claim 2, and one inference. Do you think that either criticism succeeds?</p><p>If you decide that the argument is bad, that doesn’t show that Claim 1 is false. It shows only that this argument doesn’t establish it.</p>"
+    }
+  ]
+}

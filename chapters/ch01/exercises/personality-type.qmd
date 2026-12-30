@@ -1,0 +1,18 @@
+---
+toc: false
+page-layout: full
+---
+
+# Personality Type {.web-only}
+
+In these exercises, you'll draw an argument map yourself and then evaluate the argument. You can check your map as often as you like. Nothing you do here is saved or graded.
+
+To draw a map, select a claim and then select a place for it, or drag the claim to where it belongs. If you're using a keyboard, press Tab to move from claim to claim and Enter to select.
+
+## Pro
+
+::: {.exercise #ex-1-personality-type-pro name="Personality Type: Pro" src="/exercises/ch01/personality-type-pro.json"}
+> "What's your personality type? (2) Some personality types get along with each other better than others, so (1) it's important to know a new acquaintance's personality type right away."
+:::
+
+*The drawing board was made by Simon Cullen and is used with his permission.*
