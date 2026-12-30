@@ -1,0 +1,94 @@
+{
+  "steps": [
+    "Draw",
+    "Evaluate"
+  ],
+  "together": false,
+  "claims": {
+    "c1": {
+      "text": "1) The government should control the information that citizens receive."
+    },
+    "c2": {
+      "text": "2) Ordinary people don’t have the time to think through important issues."
+    },
+    "c3": {
+      "text": "3) Ordinary people are apt to be confused by an abundance of conflicting information."
+    }
+  },
+  "map": [
+    "c1",
+    [
+      "reason",
+      [
+        "c3",
+        [
+          "reason",
+          "c2"
+        ]
+      ]
+    ]
+  ],
+  "shelf": [
+    "c1",
+    "c2",
+    "c3"
+  ],
+  "right": "That’s the argument. Claim 1 is the ultimate conclusion, Claim 3 is a subconclusion, and Claim 2 is the premise. The word “so” is a conclusion indicator, so it introduces Claim 3, which follows from Claim 2. The words “this is because” tell us that this whole chain of reasoning, from Claim 2 to Claim 3, supports Claim 1.",
+  "parts": [
+    {
+      "kind": "draw",
+      "how": "<p>Starting at the beginning of the passage, map the argument as you read, thinking about only two things at a time. (It’s a good idea to avoid mapping the ultimate conclusion prematurely.)</p>"
+    },
+    {
+      "kind": "choose",
+      "title": "Evaluate the argument",
+      "questions": [
+        {
+          "about": [],
+          "ask": "If someone says, “I don’t think that people will be confused by too much information,” what part of the argument is that person criticizing?",
+          "options": [
+            [
+              "Claim 1",
+              "Claim 1 says that the government should control the information that citizens receive. Someone could agree or disagree with that and still think that people won’t be confused by too much information. Which claim is about people being confused?"
+            ],
+            [
+              "Claim 2",
+              "Claim 2 says that ordinary people don’t have the time to think through important issues. Does this person say anything about how much time people have?"
+            ],
+            [
+              "Claim 3",
+              "Right. Claim 3 says that ordinary people are apt to be confused by an abundance of conflicting information, and this person doesn’t think that they will be.",
+              true
+            ]
+          ]
+        },
+        {
+          "about": [
+            "c3"
+          ],
+          "ask": "If someone disagrees with Claim 3, what should they do?",
+          "options": [
+            [
+              "Examine Claim 1 and the inference from Claim 3 to Claim 1",
+              "Claim 1 and that inference are above Claim 3. They tell us what Claim 3 is used to support, not why we should believe it. Where does the argument try to convince us that Claim 3 is true?"
+            ],
+            [
+              "Examine Claim 2 and the inference from Claim 2 to Claim 3",
+              "Right. Claim 3 is a subconclusion, so the argument is trying to convince us of it. If we aren’t convinced, we should look down at the reasoning that supports it and try to trace the problem to a premise (Claim 2) or an inference (the one from Claim 2 to Claim 3).",
+              true
+            ],
+            [
+              "Decide the argument is bad",
+              "Not yet. Claim 3 is a subconclusion, so the argument doesn’t just ask us to accept it. It gives us reasoning to convince us that it’s true. What should we inspect before we decide?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "end",
+      "title": "So is it a good argument?",
+      "how": "<p>That’s for you to decide. An argument is good if and only if all of its premises and inferences are good. This argument has one premise, Claim 2, and two inferences: the one from Claim 2 to Claim 3 and the one from Claim 3 to Claim 1. Is each of them good?</p><p>If you decide that the argument is bad, that doesn’t show that Claim 1 is false. It shows only that this argument doesn’t establish it.</p>"
+    }
+  ]
+}

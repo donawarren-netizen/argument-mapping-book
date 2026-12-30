@@ -189,6 +189,9 @@ base name), and any other images (e.g. flattened illustrations).
   ultimate conclusion: Dona almost always numbers it 1. From Chapter 2 on (the
   handbook where the idea is new), end them with Dona's "(It's a good idea to avoid
   mapping the ultimate conclusion prematurely.)".
+- Chapter 2 exercises: put `"together": false` in the JSON (no "Together" places;
+  their hints name dependent reasons, a Chapter 3 idea). Copy
+  exercises/ch02/censorship-pro.json.
 - Evaluation questions for simple (Chapter 1) arguments (Dona, Dec 30): students say
   where a criticism attacks, the premise or the inference (copy
   exercises/ch01/personality-type-pro.json). Dona supplies the criticisms.

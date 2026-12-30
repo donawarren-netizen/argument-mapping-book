@@ -1,0 +1,18 @@
+---
+toc: false
+page-layout: full
+---
+
+# Censorship {.web-only}
+
+In this exercise, you'll draw an argument map yourself and then evaluate the argument. You can check your map as often as you like. Nothing you do here is saved or graded.
+
+To draw a map, select a claim and then select a place for it, or drag the claim to where it belongs. If you're using a keyboard, press Tab to move from claim to claim and Enter to select.
+
+## Pro
+
+::: {.exercise #ex-2-censorship-pro name="Censorship: Pro" src="/exercises/ch02/censorship-pro.json"}
+> "Everyone acknowledges that the government has duties to its citizens, but there's widespread disagreement about the appropriate extent of governmental authority. Should the government control access to information, for instance? Clearly, (1) the government should control the information that citizens receive. This is because (2) ordinary people don't have the time to think through important issues so (3) they're apt to be confused by an abundance of conflicting information."
+:::
+
+*The drawing board was made by Simon Cullen and is used with his permission.*

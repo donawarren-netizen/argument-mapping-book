@@ -44,6 +44,9 @@ book:
         - chapters/ch02/02-07-example-7.qmd
         - chapters/ch02/02-08-constructing-arguments.qmd
         - chapters/ch02/02-09-handbook.qmd
+    - part: "Chapter 2: Exercises"
+      chapters:
+        - chapters/ch02/exercises/censorship.qmd
     - part: "Chapter 3: Dependent Reasons"
       chapters:
         - chapters/ch03/03-00-introduction.qmd

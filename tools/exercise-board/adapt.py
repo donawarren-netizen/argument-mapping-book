@@ -210,6 +210,10 @@ swap("Select a claim, then select a place for it, or drag it there.",
      "Select a claim, then select a place for it, or drag it there. "
      "You can start with any claim and connect it to other claims later.")
 
+# "together": false in an exercise's JSON leaves out the "Together" places, for
+# chapters before dependent reasons (Chapter 3), whose hints would name them.
+swap("P.build({join:!0,", "P.build({join:et.together!==!1,")
+
 # One page can hold several exercises: everything that looked for "the"
 # exercise on the page now looks inside its own .exercise block.
 swap("var et=JSON.parse(", "function startExercise(root){var et=JSON.parse(")

@@ -1,0 +1,58 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "The government should control the information that citizens receive.",
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "The government should control the information that citizens receive.",
+   "attr": {
+    "style": {
+     "width": 177.992
+    }
+   },
+   "ideas": {
+    "1": {
+     "id": 2,
+     "title": "group",
+     "attr": {
+      "group": "supporting",
+      "contentLocked": true
+     },
+     "ideas": {
+      "1": {
+       "id": 3,
+       "title": "Ordinary people are apt to be confused by an abundance of conflicting information.",
+       "attr": {
+        "style": {
+         "width": 173.996
+        }
+       },
+       "ideas": {
+        "1": {
+         "id": 4,
+         "title": "group",
+         "attr": {
+          "group": "supporting",
+          "contentLocked": true
+         },
+         "ideas": {
+          "1": {
+           "id": 5,
+           "title": "Ordinary people don't have the time to think through important issues.",
+           "attr": {
+            "style": {
+             "width": 169.991
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}
