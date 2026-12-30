@@ -214,7 +214,7 @@ body.quarto-dark [tabindex]:focus, body.quarto-dark .nav-link:focus {
 /* Map images open in a lightbox: make the link as big as the image it holds */
 a.lightbox { display: inline-block; }
 
-/* ---------- Fluid type (trial; Simon Cullen's suggestion, Dec 30) ----------
+/* ---------- Fluid type (Simon Cullen's suggestion; Dona, Dec 30) ----------
    Below 1400px wide nothing changes: text is 17px (106.25% of the reader's own
    browser setting). Above that it grows smoothly with the window (about 21px at
    1920, 25px at 2560, never more than 32px), limited by the window's height too.
