@@ -113,7 +113,7 @@ base name), and any other images (e.g. flattened illustrations).
   publishes the site. Until she approves, commit and push only to the working
   branch.
 
-## Handbook pages (one per chapter, its last section)
+## Handbook pages (one per chapter, its last section before any Exercises page)
 - Front matter `handbook: true` (first: 1.9 Chapter 1 Handbook). Under the
   title, an HTML-only box links `/downloads/Chapter-N-Handbook.docx`.
 - Structure (rebuilt Nov 10 from Dona's new handbooks): kinds of claims and
@@ -165,6 +165,29 @@ base name), and any other images (e.g. flattened illustrations).
   print-only "see the appendix, Figure N" line under each map. Check by
   printing to PDF (Playwright `page.pdf`), from dark mode too.
 
+## Exercises pages (website only)
+- Map-drawing exercises on Simon Cullen's drawing board, used with his permission
+  (Dona, Dec 30: "it's completely OK to use that code - that's why I shared it!").
+  First: `chapters/ch03/03-10-exercises.qmd`, after the handbook, built Dec 30 at
+  Dona's request. AWAITING HER APPROVAL; don't publish before it. Notes:
+  `notes/chapter-3-notes.md`.
+- To add one: a `## Exercise N: Title` and an `::: {.exercise #ex-3-N name=... src=...}`
+  block holding the passage with (1), (2)...; the claims, right map, questions and
+  replies go in `exercises/chNN/<name>.json` (copy animal-welfare.json).
+  filters/exercise.lua adds the board; look and layout: filters/exercise/exercise.css.
+  Dona's .mup and PDF go in `sources/exercises/`.
+- `tools/exercise-board/adapt.py` turns Simon's untouched files (`original/`) into
+  filters/exercise/board.js and board.css; make changes there, not in the output.
+- Not in the Word file at all (Dona, Dec 28): the page title carries `{.web-only}`,
+  which map-outline.lua drops up to the next `#` title. Check the Word file.
+- Limits: one right map per exercise, claims supplied, no So What Objections,
+  nothing saved or graded; the "Try" (topple) step's messages only fit two
+  independent lines of reasoning. Use only terms the chapter has covered
+  ("independent reasons" is Chapter 4: adapt.py removes it from a hint for every
+  page, so revisit that before Chapter 4 exercises).
+- Test keyboard-only, wrong maps, switching light/dark mid-exercise, and axe while
+  a claim is selected. Before publishing: Silktide and a screen reader user's trial.
+
 ## Ideas Dona is considering (not decided; don't build unasked)
 - "Listen" button (Dec 11): read-aloud on section pages using the browser's own
   speech voices (Web Speech API), with Pause/Stop and paragraph highlighting;
@@ -182,30 +205,6 @@ base name), and any other images (e.g. flattened illustrations).
   speed and starting partway through a page. Shelved in favor of a "Listening to
   This Book" section in the Preface (steps checked by web search Dec 28, from the
   makers' help pages where possible; menus change, so recheck now and then).
-- "Drawn by the student" exercises (Dec 28): Dona has old exercises to turn into
-  map-drawing pages using Simon Cullen's drawing board (draft:
-  live-maps-draft-7k3q.pages.dev/draw/4-4/). First trial, NOT published:
-  `tools/exercise-trial/` (animal-welfare.json = Dona's passage and map; the
-  numbering, questions and replies are Claude's drafts), maps in
-  `sources/exercises/`. `build.py` makes a one-file page to send her; it fetches
-  Simon's code (permission given Dec 30, see below). Limits: one right map per
-  exercise, claims supplied, no So What Objections, nothing saved or graded; the
-  "Try" step's messages only fit two independent lines of reasoning. Use only
-  terms the chapter has covered ("independent reasons" is Chapter 4). Test
-  keyboard-only, wrong maps, and axe while a claim is selected. Still to decide:
-  where exercises go (Claude suggests an "Exercises" page at the end of each
-  chapter). Before publishing: Silktide and a screen reader user's trial.
-  Website only: Dona doesn't want exercises in the Word file (Dec 28), so no
-  passage, title or link there. A page listed in `_quarto.yml` puts at least its
-  title in Word, so keep exercises (and any "Exercises" page) out of that list or
-  filter them out, and check the Word file.
-  Where things stand (end of Dec 28): Dona likes the trial ("This is great!").
-  Simon's go-ahead: received (Dona, Dec 30: "it's completely OK to use that
-  code - that's why I shared it!"), so his code may now be kept in this
-  repository. Original files: not mentioned.
-  Waiting on: her OK on Claude's wording (title, numbering,
-  questions and replies, ending); her OK on an "Exercises" page at the end of
-  Chapter 3, after the handbook. Next: build that page on the working branch.
 - Simon's draft "Dona Warren's guide" for AI assistants that use Because (Dec 30):
   https://ai.philmaps.com/guide/KCkFSXPgcW35UZCx8SlAug, AI-written from this book,
   for Dona to correct. Not part of the book. Follow it when mapping for her only

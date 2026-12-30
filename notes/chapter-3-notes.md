@@ -108,3 +108,10 @@ Companion to `textbook-platform-plan.md` (workflow, decisions, conventions). Ent
 
 ## Chapter title (Dec 15)
 - Dona: part name now "Chapter 3: Dependent Reasons" (was "Chapter 3: Arguments with Dependent Reasons"). See the Dec 15 entry in `notes/textbook-platform-plan.md`.
+
+## 3.10 Chapter 3 Exercises (Dec 30) - awaiting Dona's approval, not published
+- New website-only page after the handbook, with one map-drawing exercise: Dona's animal welfare passage and map (`sources/exercises/AnimalWelfarePro`). Built from the Dec 28 trial (`tools/exercise-trial/`, now removed; its content is `exercises/ch03/animal-welfare.json`).
+- Claude's wording, to be approved: page title and two opening paragraphs; exercise title; claim numbering; three evaluation questions with their replies; "So is it a good argument?" ending; credit line to Simon Cullen.
+- No right-hand contents list on this page, to give the board room.
+- styles.css: quotations printed from dark mode came out pale gray throughout the book; now black.
+- Checks: full render with no warnings; Word file has no trace of the page; keyboard-only and mouse runs with right and wrong maps; axe 0 violations at seven points in the exercise (light/dark, desktop/phone; tablet in light); no sideways scrolling; light/dark switch mid-exercise; two exercises on one page work separately (tested with a copy). Not yet done: Silktide, a real screen reader.

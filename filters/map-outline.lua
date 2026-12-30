@@ -222,7 +222,13 @@ function Pandoc(doc)
   handbook_file = doc.meta["handbook-file"] ~= nil
   handbook = doc.meta.handbook == true
     or (doc.meta.handbook and pandoc.utils.stringify(doc.meta.handbook) == "true")
+  local skipping = false
   for _, blk in ipairs(doc.blocks) do
+    -- Word: a page whose title has {.web-only} (Exercises) is left out whole.
+    if is_docx() and blk.t == "Header" and blk.level == 1 then
+      skipping = blk.classes:includes("web-only")
+    end
+    if skipping then goto continue end
     if blk.t == "Header" and blk.level == 1 then
       local text = pandoc.utils.stringify(blk.content)
       local ch, sec = text:match("^(%d+)%.(%d+)")
@@ -248,6 +254,7 @@ function Pandoc(doc)
     else
       result:insert(blk)
     end
+    ::continue::
   end
   if is_docx() and #pending > 0 then
     result:extend(appendix())

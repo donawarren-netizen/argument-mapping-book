@@ -1,0 +1,68 @@
+/* Exercises pages: the space around Simon Cullen's drawing board (board.css).
+   Colors follow the book's light/dark switch. */
+.exercise {
+  --ink: #1f262d; --soft: #505a64; --rule: #cfd7da; --paper: #ffffff;
+  --panel: #eff3f4; --raised: #ffffff; --focus: #1a56c4;
+  --lit: #ffdf6b; --said: #d9a900;
+  --am-green: #1d7a4c; --am-red: #c62a1c; --am-select: #1a56c4;
+  --am-shadow: 0 1px 2px rgb(20 30 40 / 0.16), 0 2px 6px -2px rgb(20 30 40 / 0.18);
+  container-type: inline-size;
+  margin: 1rem 0 3rem;
+}
+body.quarto-dark .exercise {
+  --ink: #eaedf0; --soft: #b3bcc5; --rule: #5a636c; --paper: #222222;
+  --panel: #2a2f34; --raised: #353b42; --focus: #9cc0ff; --lit: #7a5c00;
+  --am-green: #5cc792; --am-red: #ff8f80; --am-select: #9cc0ff;
+}
+.exercise-work {
+  --am-paper: var(--raised); --am-ink: var(--ink); --am-border: var(--soft);
+  --am-canvas: var(--panel);
+  --font-map: var(--bs-body-font-family, sans-serif); --font-ui: var(--font-map);
+  --paper-raised: var(--raised); --hairline-strong: var(--soft);
+  --muted: var(--soft); --space-4: 1.2rem; --text-caption: 0.9rem;
+  --brand-wash: color-mix(in srgb, #1d7a4c 9%, var(--panel));
+  --cr-lit: var(--lit); --cr-unsaid: var(--soft);
+  display: grid; gap: 1.25rem; color: var(--ink);
+}
+.exercise .bd-wrap {
+  position: relative; height: 38rem; max-height: 85vh;
+  border: 1px solid var(--soft); border-radius: 6px; overflow: hidden;
+  background: var(--panel);
+}
+.exercise .bd-wrap.is-bare::before {
+  content: 'Your map goes here'; position: absolute; inset: 2.5rem 0 auto;
+  text-align: center; color: var(--soft);
+}
+.exercise .parts { display: flex; gap: 0.4rem; margin: 0 0 1rem; padding: 0; list-style: none; font-size: 0.9rem; color: var(--soft); }
+.exercise .parts li { flex: 1; margin: 0; padding-top: 0.35rem; border-top: 3px solid var(--rule); }
+.exercise .parts li.is-done { border-color: var(--soft); }
+.exercise .parts li.is-now { border-color: var(--ink); color: var(--ink); font-weight: 700; }
+.exercise-part h3 { margin: 0 0 0.5rem; font-size: 1.25rem; }
+.exercise-part p { margin: 0 0 0.8rem; }
+.exercise-part .how { color: var(--soft); }
+.exercise-part .row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0; }
+.exercise-part .row:empty, .exercise-part .said:empty { display: none; }
+.exercise-part .btn {
+  min-height: 2.5rem; padding: 0.35rem 1rem; border: 1.5px solid var(--ink);
+  border-radius: 6px; background: var(--raised); color: var(--ink); font-weight: 600;
+}
+.exercise-part .btn--main, .exercise-part .btn:hover { background: var(--ink); color: var(--paper); }
+.exercise-part .btn--main:hover { background: var(--raised); color: var(--ink); }
+.exercise-part .btn:disabled { opacity: 0.45; }
+.exercise-part .said { padding: 0.8rem 1rem; border-left: 4px solid var(--said); background: var(--panel); }
+.exercise-part .said p:last-child { margin: 0; }
+.exercise-part fieldset { margin: 0 0 1rem; padding: 0; border: 0; min-width: 0; }
+.exercise-part legend { float: none; padding: 0; margin-bottom: 0.6rem; font-size: 1rem; line-height: 1.5; font-weight: 600; }
+.exercise-part label {
+  display: flex; gap: 0.6rem; align-items: baseline; padding: 0.55rem 0.8rem;
+  margin-bottom: 0.45rem; border: 1px solid var(--soft); border-radius: 6px; cursor: pointer;
+}
+.exercise-part label:hover { background: var(--panel); }
+.exercise-part label:has(:checked) { outline: 2px solid var(--ink); }
+@media (prefers-reduced-motion: reduce) { .exercise * { transition: none !important; } }
+@container (min-width: 50rem) {
+  .exercise-work { grid-template-columns: minmax(17rem, 23rem) minmax(0, 1fr); gap: 1.75rem; }
+  .exercise .bd-wrap.is-bare::before { top: 24%; }
+}
+/* On paper: the passage only */
+@media print { .exercise-work { display: none !important; } }

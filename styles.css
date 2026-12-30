@@ -151,7 +151,7 @@ body.quarto-dark .nav-page-text {
     display: block !important;
   }
   html, body, main, p, li, h1, h2, h3, h4, h5, h6,
-  blockquote, figcaption, .figure-caption {
+  blockquote, blockquote p, figcaption, .figure-caption {
     color: #000 !important;
     background: #fff !important;
   }
