@@ -1,0 +1,46 @@
+{
+ "formatVersion": 3,
+ "id": "root",
+ "title": "Censorship should be strongly resisted.",
+ "ideas": {
+  "1": {
+   "id": 1,
+   "title": "Censorship should be strongly resisted.",
+   "attr": {},
+   "ideas": {
+    "1": {
+     "id": 2,
+     "title": "group",
+     "attr": {
+      "group": "supporting",
+      "contentLocked": true
+     },
+     "ideas": {
+      "1": {
+       "id": 3,
+       "title": "In a democracy, it is important that everyone be as well-informed as possible.",
+       "attr": {},
+       "ideas": {
+        "1": {
+         "id": 4,
+         "title": "group",
+         "attr": {
+          "group": "supporting",
+          "contentLocked": true
+         },
+         "ideas": {
+          "1": {
+           "id": 5,
+           "title": "If people don't know the facts then they won't vote effectively.",
+           "attr": {}
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+  "steps": [
+    "Draw",
+    "Evaluate"
+  ],
+  "together": false,
+  "claims": {
+    "c1": {
+      "text": "1) Censorship should be strongly resisted."
+    },
+    "c2": {
+      "text": "2) In a democracy, it is important that everyone be as well-informed as possible."
+    },
+    "c3": {
+      "text": "3) If people don’t know the facts then they won’t vote effectively."
+    }
+  },
+  "map": [
+    "c1",
+    [
+      "reason",
+      [
+        "c2",
+        [
+          "reason",
+          "c3"
+        ]
+      ]
+    ]
+  ],
+  "shelf": [
+    "c1",
+    "c2",
+    "c3"
+  ],
+  "right": "That’s the argument. Claim 1 is the ultimate conclusion, Claim 2 is a subconclusion, and Claim 3 is the premise. The word “because” is a reason indicator, so it introduces Claim 3, which supports Claim 2. The word “therefore” tells us that this whole chain of reasoning, from Claim 3 to Claim 2, supports Claim 1.",
+  "parts": [
+    {
+      "kind": "draw",
+      "how": "<p>Starting at the beginning of the passage, map the argument as you read, thinking about only two things at a time. (It’s a good idea to avoid mapping the ultimate conclusion prematurely.)</p>"
+    },
+    {
+      "kind": "choose",
+      "title": "Evaluate the argument",
+      "questions": [
+        {
+          "about": [],
+          "ask": "If someone says, “Sure, it’s important for everyone to be well-informed, but that doesn’t mean we should resist censorship. Without some sort of censorship, misinformation can crowd out the good information,” what part of the argument is that person criticizing?",
+          "options": [
+            [
+              "Claim 2",
+              "Look at how this person begins: “Sure, it’s important for everyone to be well-informed ….” Is that disagreeing with Claim 2, or agreeing with it?"
+            ],
+            [
+              "Claim 3",
+              "Claim 3 says that if people don’t know the facts then they won’t vote effectively. Does this person say anything about voting?"
+            ],
+            [
+              "The inference from Claim 2 to Claim 1",
+              "Right. This person agrees with Claim 2 but doesn’t think that Claim 1 follows from it. We could say, “Even if it’s important that everyone be as well-informed as possible, it wouldn’t follow that censorship should be strongly resisted, because without some sort of censorship, misinformation can crowd out the good information.”",
+              true
+            ],
+            [
+              "The inference from Claim 3 to Claim 2",
+              "A criticism of this inference would try to show that Claim 2 could be false even if Claim 3 is true. Does this person suggest that Claim 2 could be false?"
+            ]
+          ]
+        },
+        {
+          "about": [
+            "c1",
+            "c2"
+          ],
+          "ask": "If someone decides that the inference from Claim 2 to Claim 1 is bad, should they decide that the argument is bad?",
+          "options": [
+            [
+              "Yes, because that’s enough to show that the ultimate conclusion isn’t supported",
+              "Right. An argument is good if and only if all of its premises and inferences are good, so one bad inference is enough to make the argument bad.",
+              true
+            ],
+            [
+              "No, because the other inference could be good",
+              "The inference from Claim 3 to Claim 2 could be good, but that would give us a reason to believe only Claim 2. If the inference from Claim 2 to Claim 1 is bad, does the argument give us a good reason to believe Claim 1?"
+            ],
+            [
+              "No, because the premise could be true",
+              "Claim 3 could be true, but an argument needs more than true premises. What else has to be good?"
+            ],
+            [
+              "No, because the ultimate conclusion could be true",
+              "Claim 1 could be true, but that isn’t what we’re asking when we ask whether the argument is good. Does this argument succeed in establishing that Claim 1 is probably true?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "end",
+      "title": "So is it a good argument?",
+      "how": "<p>That’s for you to decide. An argument is good if and only if all of its premises and inferences are good. This argument has one premise, Claim 3, and two inferences: the one from Claim 3 to Claim 2 and the one from Claim 2 to Claim 1. Is each of them good?</p><p>If you decide that the argument is bad, that doesn’t show that Claim 1 is false. It shows only that this argument doesn’t establish it.</p>"
+    }
+  ]
+}
