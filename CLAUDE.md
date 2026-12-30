@@ -180,6 +180,13 @@ base name), and any other images (e.g. flattened illustrations).
   replies go in `exercises/chNN/<topic>-pro.json` (copy animal-welfare-pro.json).
   filters/exercise.lua adds the board; look and layout: filters/exercise/exercise.css.
   Dona's .mup and PDF go in `sources/exercises/`.
+- Never make or tell students to map the ultimate conclusion first (Dona, Dec 30:
+  "very important to my approach"). The board lets a claim go on its own, above
+  another as its conclusion, or below as a reason, in several small maps that get
+  joined later (adapt.py, "Start with any claim"). Instructions follow the
+  handbooks: Chapter 1 "Identify the ultimate conclusion, if you can. Then map...
+  as you read"; from Chapter 2 on, "but don't map it right away... only two
+  things at a time."
 - Evaluation questions for simple (Chapter 1) arguments (Dona, Dec 30): students say
   where a criticism attacks, the premise or the inference (copy
   exercises/ch01/personality-type-pro.json). Dona supplies the criticisms.

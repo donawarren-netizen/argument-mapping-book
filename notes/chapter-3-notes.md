@@ -134,3 +134,18 @@ Companion to `textbook-platform-plan.md` (workflow, decisions, conventions). Ent
 - Claude's wording, approved by Dona Dec 30: the "That's the argument" message, three evaluation questions with their replies. Instructions and ending are the Pro exercise's.
 - Checks: keyboard runs with right and wrong maps, all answers, light/dark, phone, 2560px; axe 0 violations; Pro unaffected.
 - Full render clean; nothing from the exercise in the Word file. Mentioned to Dona, left as is: the two conclusions (don't use animals / animals don't have rights) aren't exact opposites.
+
+## Exercises: start with any claim (Dec 30)
+- Dona: students must NOT have to map the ultimate conclusion right away; the old
+  instructions ("Put the ultimate conclusion at the top...") and Simon's board both
+  forced it. Board changed for all exercises: "Put it here" for the first claim,
+  then "Reason", "Together", "Conclusion" (on top of a claim) and "On its own".
+  "At the top instead" is gone. Dropping a claim on an empty part of the board puts
+  it there on its own.
+- Check my map works on unfinished and separate small maps, no longer comments on
+  a wrong claim at the top, and doesn't count an unfinished map as a wrong try.
+- New instructions, adapted by Claude from the Chapter 1, 2 and 3 handbooks.
+- Checks: keyboard and mouse dragging (desktop, phone width), wrong maps, 350 random
+  moves in five setups (with and without Not So Objections), axe 0 violations
+  light/dark/phone/2560px, full render clean, nothing in the Word file.
+- Waiting for Dona's approval.

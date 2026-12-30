@@ -24,8 +24,7 @@ def swap(old, new, times=1):
     js = js.replace(old, new)
 
 # Accessibility and wording
-# 1. The button's spoken name includes its visible words (WCAG 2.5.3).
-swap("`Put it at the top, in place of ", "`At the top instead: put it in place of ")
+# 1. (The button this renamed is gone: see "Start with any claim".)
 # 2. Placement buttons are at least 24px on narrow screens (WCAG 2.5.8).
 swap("thick:Math.round(e*1.3)+7", "thick:Math.max(24,Math.round(e*1.3)+7)")
 # 3. No "independent reasons" in the hint: that term arrives in Chapter 4.
@@ -94,6 +93,122 @@ swap("function _(s){G.empty(),_t()",
 swap("I=t=>t.slice(1),pt=t=>{let e=t.map(I).sort((n,o)=>n-o);",
      'I=t=>t.slice(1)+(et.claims[t].away?" r2":""),pt=t=>{let e=t.map(I).sort((n,o)=>parseInt(n)-parseInt(o));')
 swap(r'replace(/^\w+\)\s*/,"")', r'replace(/^\w+( r2)?\)\s*/,"")')
+
+# Start with any claim (Dona, Dec 30). Her students don't map the ultimate
+# conclusion right away: they map as they read, two things at a time, and join
+# small maps later (Sections 2.2 and 3.6, handbooks). Simon's board had to have
+# its top claim first. Now a map can have several tops ("tops"), each the top of
+# a small map of its own. A claim can go on its own, above a top as its
+# conclusion, or below a claim as before.
+def between(start, end, new):
+    """Replace everything from start up to (not including) end."""
+    global js
+    assert js.count(start) == 1, f"Simon's code has changed: {js.count(start)} x {start!r}"
+    i = js.index(start)
+    j = js.index(end, i)
+    js = js[:i] + new + js[j:]
+
+# 1. The map itself: walking it, removing a claim, placing one, listing places.
+#    "top" is set only when there is exactly one top.
+between("function st(t)", "var Vt=",
+    "var tp=t=>t.tops||(t.top?[t.top]:[]),"
+    "mk=(tops,brackets)=>({tops,top:tops.length===1?tops[0]:null,brackets});"
+    "function st(t){let e=[],n=o=>{e.push(o),Z(t,o).forEach(a=>a.claims.forEach(n))};return tp(t).forEach(n),e}"
+    "var X=(t,e)=>tp(t).includes(e)||t.brackets.some(n=>n.claims.includes(e));"
+    "function ut(t,e){return st({top:e,brackets:t.brackets})}"
+    "function Ht(t,e){let n=new Set(ut(t,e));return mk(tp(t).filter(o=>!n.has(o)),"
+    "t.brackets.filter(o=>!n.has(o.under)).map(o=>({...o,claims:o.claims.filter(a=>!n.has(a))})).filter(o=>o.claims.length))}")
+between("function Ee(t,e,n)", "function Jt(t)",
+    "function Kt(t,e,n){let on=X(t,e),o=on?t.brackets.filter(h=>ut(t,e).includes(h.under)):[],a=on?Ht(t,e):t,"
+    "fresh={id:Vt(t.brackets),kind:n.kind||'reason',under:n.under,claims:[e]};"
+    "if(n.alone)return mk([...tp(a),e],[...a.brackets,...o]);"
+    "if(n.over)return mk(tp(a).map(h=>h===n.over?e:h),[...a.brackets,...o,{...fresh,under:e,claims:[n.over]}]);"
+    "if(n.join)return mk(tp(a),[...a.brackets.map(h=>h.id===n.join?{...h,claims:[...h.claims,e]}:h),...o]);"
+    "return mk(tp(a),[...a.brackets,fresh,...o])}"
+    "function Qt(t,e,{join:n=!0,objections:o=!1}={}){"
+    "let r=new Set(X(t,e)?ut(t,e):[e]),d=Q(t,e),y=[];"
+    "st(t).filter(g=>!r.has(g)).forEach(g=>{"
+    "let p=u=>d&&d.under===g&&d.kind===u&&d.claims.length===1;"
+    "p('reason')||y.push({under:g,kind:'reason'}),o&&!p('objection')&&y.push({under:g,kind:'objection'}),"
+    "Z(t,g).forEach(u=>{n&&u!==d&&!u.claims.every(i=>r.has(i))&&y.push({join:u.id,under:g,kind:u.kind})}),"
+    "tp(t).includes(g)&&y.push({over:g})});"
+    "return tp(t).includes(e)||y.push({alone:!0}),y}")
+swap("return t.top&&a(t.top),{claims:n,brackets:o}", "return tp(t).forEach(a),{claims:n,brackets:o}")
+
+# 2. Where the buttons go. "On its own" and "Take it off" have a strip to
+#    themselves at the top of the board; "Conclusion" sits on top of a claim.
+swap('["top","instead","off","join"].find', '["alone","over","off","join"].find')
+between("if(f.top)r(w,", "else if(f.join)",
+    "if(f.alone)tp(u).length?r(w,i.left+12,10,w.w,w.h):"
+    "r(w,i.left+(i.width-w.w)/2,Math.max(i.top,(i.shelf-w.h)*.32),w.w,w.h);"
+    "else if(f.over){let k=g.get(f.over);r(w,k.x,k.y-n+1,k.w,n)}")
+swap("y:i.above+12,w:m.w", "y:i.above+10,w:m.w")
+swap("f=[g.get(u.top),e.find(T=>T.place.instead)?.box].filter(Boolean)",
+     "f=[...tp(u).map(T=>g.get(T)),...e.filter(T=>T.place.over||T.place.alone).map(T=>T.box)].filter(Boolean)")
+swap("m=e.filter(f=>i&&f.place.under===i&&!f.place.join);",
+     "m=e.filter(f=>i&&f.place.under===i&&!f.place.join),v=i&&e.find(f=>f.place.over===i);"
+     "if(v&&g.y<x.y+x.h*.35)return v.place;")
+swap('"Take it off<i><br>the map</i>"', '"Take it off"')
+between('if(s.top)return{text:"At the top"', "if(s.join)return{text:",
+    "if(s.alone)return tp(u).length?{text:'On its own',label:'On its own: put it on the map by itself'}:"
+    "{text:'Put it here',label:'Put it here, to start the map'};"
+    "if(s.over)return{text:'Conclusion',label:`Conclusion: put it above ${yt(e[s.over].text)}`};")
+
+# 3. Drawing several small maps: side by side, in rows if they don't fit.
+between("L=u.top?It(v(u.top),E):", ",$=[];i.forEach",
+    "tops=tp(u),strip=x&&tops.length?ne(s[0]).text*2+16:0;"
+    "x&&(E.pad=Math.max(E.pad,b));"
+    "let L=tops.length?forest(tops.map(j=>It(v(j),E)),c-2*Math.max(E.pad,b),E.family*1.4,"
+    "Math.max(E.drop,...st(u).map(M))+E.pad+8):{w:0,h:x?70:0,boxes:[],bars:[]}")
+swap("var ve=(t,e)=>",
+    "function forest(trees,wide,gap,below){if(trees.length===1)return trees[0];let rows=[];"
+    "trees.forEach(t=>{let r=rows.at(-1);(!r||r.w+gap+t.w>wide)&&rows.push(r={w:-gap,h:0,items:[]}),"
+    "r.items.push({t,x:r.w+gap}),r.w+=gap+t.w,r.h=Math.max(r.h,t.h)});"
+    "let w=Math.max(...rows.map(r=>r.w)),y=0,boxes=[],bars=[];"
+    "rows.forEach(r=>{r.items.forEach(({t,x})=>{let to=o=>({...o,x:o.x+x+(w-r.w)/2,y:o.y+y});"
+    "boxes.push(...t.boxes.map(to)),bars.push(...t.bars.map(to))}),y+=r.h+below});"
+    "return{w,h:y-below,boxes,bars}}var ve=(t,e)=>")
+swap("shelfH:R,w:L.w+2*Math.max(E.pad,b),h:E.pad+L.h+q+R}",
+     "shelfH:R,strip,w:L.w+2*Math.max(E.pad,b),h:strip+E.pad+L.h+q+R}")
+swap("head:C,shelfH:R}=l;", "head:C,shelfH:R,strip}=l;")
+swap("j=Math.max(v.pad,(b-R-$.h)*.32)", "j=strip+Math.max(v.pad,(b-R-$.h-strip)*.32)")
+swap('(c==="map"?u.top:c)', '(c==="map"?tp(u)[0]:c)')
+
+# 4. What a screen reader hears about a claim's place.
+swap('$=u.top===l?"At the top of the map.":',
+     "$=tp(u).includes(l)?u.top?'At the top of the map.':Z(u,l).length?"
+     "'At the top of a separate small map.':'On the map by itself.':")
+
+# 5. Placing and dragging. Dropped on an empty part of the board, a claim goes there on its own.
+swap("let b=u.top;u=Kt(u,c,s),i=i.filter(l=>!X(u,l)),s.instead&&!X(u,b)&&i.push(b),",
+     "u=Kt(u,c,s),i=i.filter(l=>!X(u,l)),")
+swap("b?St(b):c&&At(s.id,s.at)?gt(s.id):(m=null,_())",
+     "b?St(b):c&&At(s.id,s.at)?gt(s.id):"
+     "c&&!tp(u).includes(s.id)&&(!i.length||s.at.y<J.shelf)&&!ie(home,s.at)?St({alone:!0}):(m=null,_())")
+swap("release(s,c){", "release(s,c){let home=S.claims.get(s.id);")
+swap("if(s.off)return null;let b=y.box(s)", "if(s.off||s.alone)return null;let b=y.box(s)")
+swap("return(s.join||s.instead)&&M<=l?{x:M,y:s.join?b.y+ht:b.y}:",
+     "return s.over?{x:Math.max(o.scrollLeft+5,Math.min(l,b.x+(b.w-c.w)/2)),y:Math.max(5,b.y-c.h-4)}:"
+     "s.join&&M<=l?{x:M,y:b.y+ht}:")
+
+# 6. Checking. Any part of the map can be checked, in any order, and an
+#    unfinished map isn't counted as a wrong try.
+between("if(t.top&&t.top!==V.top)return", "for(let n of st(V)", "")
+swap("for(let n of st(V).slice(1))", "for(let n of st(V))")
+swap("if(o.under!==a.under)return", "if(o.under!==a?.under)return")
+swap("filter(d=>Q(t,d)&&Q(t,d)!==o)", "filter(d=>Q(t,d)&&Q(t,d)!==o&&Q(t,d).under===o.under)")
+between("return e.length?{about:e,", "}function kt(",
+    "return e.length?{soFar:!0,about:e,say:`So far, so good. ${pt(e)} ${e.length>1?'aren\u2019t':'isn\u2019t'} on the map yet.`}:"
+    "tp(t).length>1?{about:tp(t),say:`So far, so good. Every claim is on the map, but the map is in ${tp(t).length} separate parts. "
+    "How do the claims at the top of those parts, ${pt(tp(t))}, fit together?`}:null")
+swap('toggle("is-bare",!t.top)', 'toggle("is-bare",!tp(t).length)')
+swap("if(!d.top){", "if(!tp(d).length){")
+swap("Nothing is on the map yet. Start with the ultimate conclusion.",
+     "Nothing is on the map yet. You can start with any claim.")
+swap("++h===2&&", "p.soFar||++h===2&&")
+swap("Select a claim, then select a place for it, or drag it there.",
+     "Select a claim, then select a place for it, or drag it there. "
+     "You can start with any claim and connect it to other claims later.")
 
 # One page can hold several exercises: everything that looked for "the"
 # exercise on the page now looks inside its own .exercise block.

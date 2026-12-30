@@ -59,6 +59,9 @@ body.quarto-dark .exercise {
 }
 .exercise-part label:hover { background: var(--panel); }
 .exercise-part label:has(:checked) { outline: 2px solid var(--ink); }
+/* Start with any claim: a tab on top of a claim, and a button for a claim on its own */
+.exercise .bd-place--over { border-radius: 6px 6px 0 0; transform-origin: bottom; }
+.exercise .bd-place--alone { padding: 0.35em 0.9em; border-style: dashed; border-radius: 7px; }
 /* Objections: the play named beside the red line, and the visiting team's gray boxes */
 .exercise .bd-play {
   fill: var(--am-red); font-family: var(--font-map); font-weight: 700;
