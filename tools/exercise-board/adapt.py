@@ -79,17 +79,21 @@ swap("so each is supposed to support Claim ${I(o.under)} without the other.",
      'so each is supposed to ${a.kind==="reason"?"support":"be a reason to reject"} Claim ${I(o.under)} without the other.')
 swap("be enough, on its own, to support Claim ${I(o.under)}?",
      'be enough, on its own, to ${a.kind==="reason"?"support":"make us reject"} Claim ${I(o.under)}?')
-# 3. The visiting team: a claim marked "role2": true in the JSON gets "r2" after
-#    its number and a gray box, but only after the student has found it (at the
-#    "pick" step, or once the map is right if there is no such step).
-swap('dt=(t,e,n,o)=>{let a=document.createElement("button")',
-     'role2=on=>me.forEach(k=>{let c=et.claims[k];if(!c.role2)return;c.plain??=c.text;'
-     'c.text=on?c.plain.replace(/^(\\w+)\\)/,"$1 r2)"):c.plain;'
-     'P.element(k).classList.toggle("is-role2",on);P.reword(k)}),'
-     'dt=(t,e,n,o)=>{let a=document.createElement("button")')
-swap("g=p=>{r(),", 'g=p=>{r(),et.parts.some(u=>u.kind==="pick")||role2(!0),')
-swap("y=()=>{r?.(),", "y=()=>{role2(!1),r?.(),")
-swap("p===a&&(P.ask(null),", "p===a&&(role2(!0),P.ask(null),")
+# 3. The visiting team (Dona, Dec 30: as soon as a claim is mapped). Teams come
+#    from the student's own map: an objection plays for the other team than the
+#    claim above it, a reason for the same team. Visiting claims get "r2" after
+#    their number and a gray box; it goes away if they're moved. This rule fits
+#    every claim in the book's maps.
+swap("function _(s){G.empty(),_t()",
+     "function teams(){let away=new Set;"
+     "st(u).forEach(l=>{let q=Q(u,l);q&&(q.kind==='objection')!==away.has(q.under)&&away.add(l)});"
+     "Object.keys(e).forEach(l=>{let v=e[l],on=away.has(l);v.plain??=v.text;if(!!v.away===on)return;v.away=on;"
+     "v.text=on?v.plain.replace(/^(\\w+)\\)/,'$1 r2)'):v.plain;"
+     "lt(l).classList.toggle('is-role2',on);zt(l)})}"
+     "function _(s){teams(),G.empty(),_t()")
+swap("I=t=>t.slice(1),pt=t=>{let e=t.map(I).sort((n,o)=>n-o);",
+     'I=t=>t.slice(1)+(et.claims[t].away?" r2":""),pt=t=>{let e=t.map(I).sort((n,o)=>parseInt(n)-parseInt(o));')
+swap(r'replace(/^\w+\)\s*/,"")', r'replace(/^\w+( r2)?\)\s*/,"")')
 
 # One page can hold several exercises: everything that looked for "the"
 # exercise on the page now looks inside its own .exercise block.

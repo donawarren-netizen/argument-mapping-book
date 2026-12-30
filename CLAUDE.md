@@ -185,10 +185,12 @@ base name), and any other images (e.g. flattened illustrations).
 - Not in the Word file at all (Dona, Dec 28): the page title carries `{.web-only}`,
   which map-outline.lua drops up to the next `#` title. Check the Word file.
 - Not So Objections (Dona, Dec 30; for Chapter 6): put `"objections": true` in the
-  JSON, `["objection", ...]` in its map, and `"role2": true` on the visiting team's
-  claims: these get "r2" and a gray box once the student finds them (a `"pick"`
-  step) or, without that step, once the map is right. Tested with 6.1's argument;
-  no exercise in the book uses it yet. The "Try" (topple) step ignores objections.
+  JSON and `["objection", ...]` in its map. The visiting team's claims get "r2" and
+  a gray box as soon as they're mapped (Dona), worked out from the student's own
+  map: an objection is on the other team from the claim above it, a reason on the
+  same team (true of every map in the book). So passages keep plain numbers, "(4)",
+  and replies say "Claim 4 r2". Tested with 6.1's argument; no exercise in the book
+  uses it yet. The "Try" (topple) step ignores objections.
 - Limits: one right map per exercise, claims supplied, no So What Objections,
   nothing saved or graded; the "Try" (topple) step's messages only fit two
   independent lines of reasoning. Use only terms the chapter has covered
