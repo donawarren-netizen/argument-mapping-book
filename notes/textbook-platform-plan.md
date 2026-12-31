@@ -47,7 +47,7 @@ The book is **published** at https://donawarren-netizen.github.io/argument-mappi
 - Terminology (Nov 5, Dona): "subconclusion", one word, no hyphen.
 - Terminology (Oct 30, Dona): always "Gully Test" (not "Gully Method"). "I.Q." with periods, plural "I.Q.'s" (Claude's choice, delegated by Dona; matches the maps and passages, so no map changes needed).
 - Capital C when referring to a specific claim ("Claim 2"), book-wide (Nov 4, Dona).
-- License: CC BY-NC-SA 4.0, © 2026 Dona Warren, for the book and the converter (preface, web footer, LICENSE.md, tools/MapConverter/LICENSE.md).
+- License: CC BY-NC-SA 4.0, © 2026 Dona Warren, for the book (preface, web footer, LICENSE.md). The converter is under the MIT License since Dec 31 (Dona, after a question from Simon Cullen; tools/MapConverter/LICENSE.md); before, it had the book's license.
 - The converter lives in the repo, so Dona no longer uploads MapConverter.zip; the repo copy is the current version.
 
 ## What's in the repo

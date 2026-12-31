@@ -5,7 +5,8 @@ into a website and a single Word file.
 
 **Read it:** https://donawarren-netizen.github.io/argument-mapping-book/
 
-Licensed under CC BY-NC-SA 4.0 — see [LICENSE.md](LICENSE.md).
+The book is licensed under CC BY-NC-SA 4.0, and the map converter in
+`tools/MapConverter/` under the MIT License — see [LICENSE.md](LICENSE.md).
 
 ## Where things are
 
